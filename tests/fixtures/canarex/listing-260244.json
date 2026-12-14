@@ -1,0 +1,658 @@
+{
+ "listing": {
+  "id": 455,
+  "index": 260244,
+  "cena_v_eur": 265000,
+  "loznice": 2,
+  "koupelny": 2,
+  "velikost": 76,
+  "reprezentativni": true,
+  "datum_vytvoreni": "2026-12-08T20:38:11.468Z",
+  "statusy_id": 1,
+  "typy_nemovitosti_id": 1,
+  "datum_zmeny": "2026-12-11T14:48:21.536Z",
+  "inzeraty_preklady": [
+   {
+    "titulek": "Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago",
+    "popis": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hledáte ideální místo pro celoroční odpočinek u oceánu nebo chytrou investici v jedné z nejžádanějších lokalit jižního Tenerife? Tento světlý a velkoryse řešený apartmán v oblíbeném a pečlivě udržovaném rezidenčním komplexu "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "Club La Mar"
+        },
+        {
+         "type": "text",
+         "text": " nabízí dokonalou kombinaci prostoru, pohodlí a bezkonkurenční polohy přímo v centru dění v "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "Puerto de Santiago"
+        },
+        {
+         "type": "text",
+         "text": "."
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Stačí vyjít ze dveří a během několika minut se ocitnete na proslulé "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "Playa de La Arena"
+        },
+        {
+         "type": "text",
+         "text": ", která okouzlí svým jemným sopečným pískem, tyrkysovou vodou a živou promenádou plnou vyhlášených restaurací, kaváren a obchodů. Na dosah ruky máte také malebné zátoky Puerto de Santiago i ikonické útesy "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "Los Gigantes"
+        },
+        {
+         "type": "text",
+         "text": ", kam se pohodlně dostanete příjemnou procházkou podél pobřeží."
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Samotný byt o celkové ploše "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "76 m²"
+        },
+        {
+         "type": "text",
+         "text": " je navržen s důrazem na vzdušnost a praktičnost. Srdcem domova je prosluněný obývací pokoj, ze kterého se přímo vstupuje na útulnou "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "terasu (6 m²)"
+        },
+        {
+         "type": "text",
+         "text": " – perfektní místo pro ranní kávu na čerstvém vzduchu nebo večerní sklenku vína v příjemném kanárském klimatu, které si zde užijete 365 dní v roce. Samostatná, plně vybavená kuchyně potěší každého, kdo rád vaří, a díky prodeji "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "včetně kompletního nábytku"
+        },
+        {
+         "type": "text",
+         "text": " se můžete ihned nastěhovat nebo začít nemovitost pronajímat bez jakýchkoli dalších starostí. "
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Dispozici doplňují dvě klidné ložnice vybavené praktickými vestavěnými skříněmi a dvě plnohodnotné koupelny, přičemž jedna z nich navazuje přímo na hlavní ložnici (en-suite) a zajišťuje tak maximální soukromí. K bytu navíc náleží vlastní skladovací komora."
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Rezidenční komplex Club La Mar myslí na vaše každodenní pohodlí – v zadní části budovy se nachází klidný "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "společný bazén"
+        },
+        {
+         "type": "text",
+         "text": " pro osvěžení v horkých dnech a bezbariérový pohyb po všech patrech zajišťují moderní výtahy. Ať už toužíte po vlastním druhém domově u moře, trvalém bydlení nebo spolehlivé investici s vysokým potenciálem výnosu, tato nemovitost splní všechna vaše očekávání."
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      }
+     ]
+    },
+    "detaily": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "bulletList",
+       "content": [
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Komplex:"
+            },
+            {
+             "type": "text",
+             "text": " Club La Mar"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Celková plocha:"
+            },
+            {
+             "type": "text",
+             "text": " 76 m² (z toho 70 m² obytná plocha a 6 m² terasa)"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Dispozice:"
+            },
+            {
+             "type": "text",
+             "text": " 2 ložnice, obývací pokoj se vstupem na terasu, samostatná kuchyně"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Koupelny:"
+            },
+            {
+             "type": "text",
+             "text": " 2 kompletní koupelny (jedna z nich en-suite přímo u ložnice)"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Úložné prostory:"
+            },
+            {
+             "type": "text",
+             "text": " 2 vestavěné skříně + vlastní komora (trastero)"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Vybavení:"
+            },
+            {
+             "type": "text",
+             "text": " Prodává se kompletně zařízený a připravený k okamžitému užívání"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Vybavení komplexu:"
+            },
+            {
+             "type": "text",
+             "text": " Společný bazén, výtahy, pečlivě udržované společné prostory"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Okolí:"
+            },
+            {
+             "type": "text",
+             "text": " Pěší dostupnost na pláž Playa de La Arena, veškerá občanská vybavenost, restaurace i přístav Los Gigantes v těsné blízkosti"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "attrs": {
+        "textAlign": null
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "adresy": {
+   "ulice": "Avenida Marítima Puerto de Santiago",
+   "cislo_popisne": "15A",
+   "lokace": "Puerto Santiago",
+   "mesto": null,
+   "smerovaci_cislo": "38683",
+   "lat": "28.2347057",
+   "lng": "-16.8414303",
+   "cela_adresa": "Avenida Marítima Puerto de Santiago 25, 38683 Puerto de Santiago, Santa Cruz de Tenerife, Španělsko",
+   "staty": {
+    "kod": "ES",
+    "stat_preklady": [
+     {
+      "nazev": "Španělsko"
+     }
+    ]
+   }
+  },
+  "statusy": {
+   "kod": "na-prodej",
+   "statusy_preklady": [
+    {
+     "nazev": "NA PRODEJ"
+    }
+   ]
+  },
+  "typy_nemovitosti": {
+   "kod": "apartman",
+   "typy_nemovitosti_preklady": [
+    {
+     "nazev": "Apartmán"
+    }
+   ]
+  },
+  "obrazky": [
+   {
+    "id": 7332,
+    "poradi": 0,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/aa11906c-ae81-4984-9910-66c5a8a68f46.jpg"
+   },
+   {
+    "id": 7333,
+    "poradi": 1,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/5816c211-c753-4ff8-b449-acd001745fb2.jpg"
+   },
+   {
+    "id": 7344,
+    "poradi": 2,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/339219a5-7b5b-41bf-97df-6df72f726219.jpg"
+   },
+   {
+    "id": 7339,
+    "poradi": 3,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/db7d55e7-b847-410b-8440-d5b5e1acc7df.jpg"
+   },
+   {
+    "id": 7345,
+    "poradi": 4,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/3cbce24c-5f73-44a2-b6bd-c4a0b6e4482b.jpg"
+   },
+   {
+    "id": 7338,
+    "poradi": 5,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/d3346d51-a6ff-40d6-9122-b1948bf05aa6.jpg"
+   },
+   {
+    "id": 7352,
+    "poradi": 6,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/35539138-3809-417f-83dc-94b60aaa3528.jpg"
+   },
+   {
+    "id": 7337,
+    "poradi": 7,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/4ddc2095-9fdb-451c-ada6-8a7812126bf2.jpg"
+   },
+   {
+    "id": 7340,
+    "poradi": 8,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/2c15baf8-286a-4ca5-b149-591772b33cbd.jpg"
+   },
+   {
+    "id": 7350,
+    "poradi": 9,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/ffb1e9b0-f6d6-4420-a5ad-2ff334a82c0c.jpg"
+   },
+   {
+    "id": 7343,
+    "poradi": 10,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/f853a16a-441b-43c5-a314-e7101cd3fc05.jpg"
+   },
+   {
+    "id": 7336,
+    "poradi": 11,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/e94333f7-00dc-4902-967c-a49f4118e161.jpg"
+   },
+   {
+    "id": 7342,
+    "poradi": 12,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/c1ccd807-fb0d-453a-8848-9c40d30a2430.jpg"
+   },
+   {
+    "id": 7346,
+    "poradi": 13,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/8beff50a-dcf9-41eb-a9cd-3fe8ab622d4d.jpg"
+   },
+   {
+    "id": 7351,
+    "poradi": 14,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/7c29fe20-2290-4827-b378-b8faecc32ac9.jpg"
+   },
+   {
+    "id": 7341,
+    "poradi": 15,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/658238cf-f62e-4993-a7d8-668dd2a015a0.jpg"
+   },
+   {
+    "id": 7347,
+    "poradi": 16,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/86167d6d-199a-4336-be10-cfe178fa2e07.jpg"
+   },
+   {
+    "id": 7334,
+    "poradi": 17,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/f90173e1-78ab-4d22-9888-d4f5daef1acb.jpg"
+   },
+   {
+    "id": 7348,
+    "poradi": 18,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/e255fa24-8c0f-4953-80c7-9a6021227190.jpg"
+   },
+   {
+    "id": 7349,
+    "poradi": 19,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/946b5ce0-3d48-4a83-920c-aea9c5a85f63.jpg"
+   },
+   {
+    "id": 7335,
+    "poradi": 20,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260244/ee21f966-4952-46cb-803e-89a544174c09.jpg"
+   }
+  ],
+  "inzeraty_piktogramy": [
+   {
+    "id": 1,
+    "name": "ložnice",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 2,
+    "name": "koupelny",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 3,
+    "name": "velikost",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 4,
+    "name": "terasa",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 9,
+    "name": "vybavení",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 13,
+    "name": "blízko pláže",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 15,
+    "name": "komunitní bazén",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   }
+  ],
+  "is_favorite": false
+ }
+}

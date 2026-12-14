@@ -9,3 +9,8 @@ _claude-projekt.txt
 instance/
 *.sqlite3
 node_modules/
+dist/
+.astro/
+# mezipaměť dat z API Canarex (při testech a smoke)
+tenerife-data/
+.smoke-data/

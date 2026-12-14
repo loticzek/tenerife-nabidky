@@ -1,0 +1,675 @@
+{
+ "listing": {
+  "id": 454,
+  "index": 260255,
+  "cena_v_eur": 325000,
+  "loznice": 2,
+  "koupelny": 2,
+  "velikost": 90,
+  "reprezentativni": true,
+  "datum_vytvoreni": "2026-12-08T20:31:23.270Z",
+  "statusy_id": 1,
+  "typy_nemovitosti_id": 1,
+  "datum_zmeny": "2026-12-11T14:48:23.673Z",
+  "inzeraty_preklady": [
+   {
+    "titulek": "Mezonetový apartmán s výhledem na oceán a Montaña Amarilla",
+    "popis": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hledáte slunné útočiště u moře, kde si budete moci vychutnávat ranní kávu s výhledem na oceán a odpolední relaxaci u bazénu? Tento "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "prosvětlený mezonetový apartmán o celkové ploše 90 m²"
+        },
+        {
+         "type": "text",
+         "text": " v oblíbeném přímořském komplexu "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "Amarilla Bay"
+        },
+        {
+         "type": "text",
+         "text": " v letovisku Costa del Silencio spojuje pohodlí domova, promyšlené členění do dvou podlaží a skvělou polohu jen kousek od pobřeží."
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Na "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "prvním podlaží"
+        },
+        {
+         "type": "text",
+         "text": " vás přivítá útulný obývací pokoj plynule propojený s jídelním koutem a plně vybavenou otevřenou kuchyní. Odtud je přímý vstup na "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "dvě příjemné terasy"
+        },
+        {
+         "type": "text",
+         "text": ", které rozšiřují obytný prostor ven. Praktickým prvkem tohoto patra je také koupelna, takže hosté i rodina mají při trávení času v přízemí či na terasách plný komfort."
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "Horní patro"
+        },
+        {
+         "type": "text",
+         "text": " je věnováno klidnému odpočinku. Najdete zde "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "dvě ložnice"
+        },
+        {
+         "type": "text",
+         "text": ", druhou koupelnu a"
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": " další dvě terasy"
+        },
+        {
+         "type": "text",
+         "text": ". Právě z horních venkovních prostor se otevírají působivé "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "výhledy na Atlantský oceán, přírodní dominantu Montaña Amarilla i společný bazén"
+        },
+        {
+         "type": "text",
+         "text": ". Díky dvojici teras v každém patře si snadno vyberete místo na slunci i ve stínu během celého dne."
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Apartmán se nachází v "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "klidném a dobře udržovaném rezidenčním komplexu přímo u moře"
+        },
+        {
+         "type": "text",
+         "text": ". Areál nabízí "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "společný bazén"
+        },
+        {
+         "type": "text",
+         "text": ", upravené "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "zelené plochy"
+        },
+        {
+         "type": "text",
+         "text": " a "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "možnost parkování"
+        },
+        {
+         "type": "text",
+         "text": ". Budova je bez výtahu a byt se nachází v 1. patře, což podtrhuje komornější atmosféru celé rezidence. Nemovitost se prodává "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "vybavená"
+        },
+        {
+         "type": "text",
+         "text": " a je osazena "
+        },
+        {
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ],
+         "text": "klimatizací"
+        },
+        {
+         "type": "text",
+         "text": ", takže se můžete ihned nastěhovat, trávit zde vlastní dovolenou nebo byt využít jako zajímavou investiční příležitost na jižním Tenerife."
+        }
+       ],
+       "attrs": {
+        "textAlign": null
+       }
+      }
+     ]
+    },
+    "detaily": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "bulletList",
+       "content": [
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Typ nemovitosti:"
+            },
+            {
+             "type": "text",
+             "text": " mezonetový apartmán / duplex (1. patro, budova bez výtahu)"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "Komplex: Amarilla Bay, Costa del Silencio"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Dispozice:"
+            },
+            {
+             "type": "text",
+             "text": " 2 ložnice, obývací pokoj s jídelnou a otevřenou kuchyní, 2 koupelny, celkem 4 terasy (2 v přízemí, 2 v patře)"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Plocha:"
+            },
+            {
+             "type": "text",
+             "text": " 90 m² celková plocha / 65 m² užitná plocha"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Výhledy:"
+            },
+            {
+             "type": "text",
+             "text": " výhled na oceán, Montaña Amarilla a bazén"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Vybavení a prvky:"
+            },
+            {
+             "type": "text",
+             "text": " zařízeno, plně vybavená kuchyně, klimatizace, vestavěné skříně, balkon / terasy, schodiště, světlý interiér"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Zázemí komplexu:"
+            },
+            {
+             "type": "text",
+             "text": " společný bazén, zahrady / zelené plochy, parkování, poloha u moře"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        },
+        {
+         "type": "listItem",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Provozní a místní poplatky:"
+            },
+            {
+             "type": "text",
+             "text": " daň z nemovitosti (IBI) 270 € / rok, poplatky za správu budovy (společenství) 125 € / měsíc"
+            }
+           ],
+           "attrs": {
+            "textAlign": null
+           }
+          }
+         ],
+         "attrs": {
+          "textAlign": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "attrs": {
+        "textAlign": null
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "adresy": {
+   "ulice": "Calle de la Té",
+   "cislo_popisne": null,
+   "lokace": "Costa del Silencio",
+   "mesto": "Arona",
+   "smerovaci_cislo": "38630",
+   "lat": "28.0067041",
+   "lng": "-16.6435766",
+   "cela_adresa": "Calle de la Te 2, 38630 Costa del Silencio, Santa Cruz de Tenerife, Španělsko",
+   "staty": {
+    "kod": "ES",
+    "stat_preklady": [
+     {
+      "nazev": "Španělsko"
+     }
+    ]
+   }
+  },
+  "statusy": {
+   "kod": "na-prodej",
+   "statusy_preklady": [
+    {
+     "nazev": "NA PRODEJ"
+    }
+   ]
+  },
+  "typy_nemovitosti": {
+   "kod": "apartman",
+   "typy_nemovitosti_preklady": [
+    {
+     "nazev": "Apartmán"
+    }
+   ]
+  },
+  "obrazky": [
+   {
+    "id": 7328,
+    "poradi": 0,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/65fbcd0f-decf-47c2-ab69-cde6bd24f262.jpg"
+   },
+   {
+    "id": 7324,
+    "poradi": 1,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/a31b8b7d-e4af-4928-9935-ecc763d0c20d.jpg"
+   },
+   {
+    "id": 7326,
+    "poradi": 2,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/a03d01bc-cbc9-4297-9f85-b79cd59cdcc3.jpg"
+   },
+   {
+    "id": 7321,
+    "poradi": 3,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/9fcd68e7-4c08-43da-9089-e11f431cde4a.jpg"
+   },
+   {
+    "id": 7327,
+    "poradi": 4,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/cd66ae59-f923-4ed8-bbee-4a6ec81e6e1b.jpg"
+   },
+   {
+    "id": 7319,
+    "poradi": 5,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/269c1655-0f7a-4b66-b733-f19fbcf8422c.jpg"
+   },
+   {
+    "id": 7323,
+    "poradi": 6,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/7230ac46-1a5b-457f-af09-1b63248ac131.jpg"
+   },
+   {
+    "id": 7330,
+    "poradi": 7,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/6e6832e5-cad1-4b2a-ab3a-87ee6d523a7e.jpg"
+   },
+   {
+    "id": 7322,
+    "poradi": 8,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/7f146763-449a-4119-8114-5f017bccb972.jpg"
+   },
+   {
+    "id": 7320,
+    "poradi": 9,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/449aee46-c62f-48d9-a8d4-3de39ded7c23.jpg"
+   },
+   {
+    "id": 7325,
+    "poradi": 10,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/690f84c3-8659-42c4-8081-9490953eb627.jpg"
+   },
+   {
+    "id": 7331,
+    "poradi": 11,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/28d371dc-b3ba-465e-a3f3-6939d913e550.jpg"
+   },
+   {
+    "id": 7329,
+    "poradi": 12,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260255/c2a80685-e8ef-4dac-87b4-867c4a6f48bf.jpg"
+   }
+  ],
+  "inzeraty_piktogramy": [
+   {
+    "id": 1,
+    "name": "ložnice",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 2,
+    "name": "koupelny",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 3,
+    "name": "velikost",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 14,
+    "name": "parkování",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 4,
+    "name": "terasa",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 5,
+    "name": "bazén",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 10,
+    "name": "výhled na oceán",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 11,
+    "name": "výhled na hory",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 13,
+    "name": "blízko pláže",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 15,
+    "name": "komunitní bazén",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 16,
+    "name": "komunitní zahrada",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   }
+  ],
+  "is_favorite": false
+ }
+}

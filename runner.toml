@@ -1,10 +1,10 @@
-# Nastaveni runneru pro tento projekt
+# Nastavení runneru pro tenerife-nabidky (Claude 2026-12-14, podle realitnisuperhrdina)
 model = "gemma4:12b"
 base_branch = "main"
-path_prepend = [".venv/Scripts"]   # python a pytest z venv projektu
+worktree_root = "C:/Programming/tenerife-nabidky-worktrees"
+full_test = "npm test -- --run && npm run check"
 max_pokusu = 2
 max_minut = 20
-full_test = "python -m pytest -q tests"
-# B2: zelenou davku bez nalezu runner sam slouci do base_branch a odesle na GitHub (vychozi zapnuto)
+# B2: zelenou dávku runner sám sloučí do main a odešle na GitHub (výchozí zapnuto, PO 22. 11.)
 # auto_merge = false
 # auto_push = false

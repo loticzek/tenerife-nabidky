@@ -1,0 +1,20 @@
+{
+  "name": "tenerife-nabidky",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "test": "vitest",
+    "build": "astro build",
+    "build:staging": "node scripts/build-staging.mjs",
+    "verify:staging": "node scripts/verify-staging-build.mjs"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "astro": "^7.3.5",
+    "typescript": "^5.9.2",
+    "vitest": "^5.0.3"
+  }
+}

@@ -15,7 +15,8 @@ přes ATLAS runner; ty píšeš zadání, akceptační testy, review a nasazovac
 - Pravidla: `C:\Programming\ATLAS\repos\vibe-runner\PLAYBOOK.md` (povinné; zadání úkolů, testy, selhání, merge/push).
 - Produkt: `C:\Programming\tenerife-nabidky` — `PRODUCT.md` (co a proč), `CLAUDE.md` (pravidla pro agenta), `DECISIONS.md`, `tasks/<stav>/`, `reports/`, `_podklady/` (vstupy od Martina, mimo git).
 - Ovládání: dashboard http://127.0.0.1:5050, Telegram (/status, /run, /retry, /stop).
-- Nasazení: webhosting FORPSI přes FTPS, sada `_nasazeni\` (jen lokálně), spouští Martin ikonou.
+- Nasazení: staging FORPSI přes FTPS, ostrý web Active24 (až Robert dodá doménu), sada `_nasazeni\` (jen lokálně), spouští Martin ikonou.
+- Vzor: `C:\Programming\realitnisuperhrdina` (RSH, hotový web pro stejného klienta a hosting). Kostru, formulář, správu kontaktů, nasazení a testy převzít a upravit, ne psát znovu; co převzít a co ne: `_podklady\zadani-2026-12-14.md`, část „Co převzít z RSH“.
 
 ## Start konverzace
 Přečti PLAYBOOK.md, DECISIONS.md a nejnovější `reports/digest-*.md` (jediný soubor pro review; logy a `journal.jsonl` nečti,

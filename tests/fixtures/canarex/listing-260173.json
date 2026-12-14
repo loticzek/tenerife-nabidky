@@ -1,0 +1,920 @@
+{
+ "listing": {
+  "id": 365,
+  "index": 260173,
+  "cena_v_eur": 490000,
+  "loznice": 2,
+  "koupelny": 2,
+  "velikost": 190,
+  "reprezentativni": true,
+  "datum_vytvoreni": "2026-09-09T16:50:15.000Z",
+  "statusy_id": 2,
+  "typy_nemovitosti_id": 3,
+  "datum_zmeny": "2026-12-10T17:29:54.664Z",
+  "inzeraty_preklady": [
+   {
+    "titulek": "Exkluzivní samostatně stojící vila v prestižní lokalitě Torviscas Alto, Adeje",
+    "popis": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "attrs": {
+        "textAlign": null
+       },
+       "content": [
+        {
+         "text": "Objevte výjimečné bydlení v jedné z nejžádanějších a nejexkluzivnějších rezidenčních oblastí na jihu Tenerife. Tato nádherná samostatně stojící vila v uznávané urbanizaci ",
+         "type": "text"
+        },
+        {
+         "text": "Las Mimosas",
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "text": " nabízí dokonalé spojení klidu, soukromí a prémiové lokality jen pár minut od Costa Adeje.",
+         "type": "text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "attrs": {
+        "textAlign": null
+       },
+       "content": [
+        {
+         "text": "Užijte si prostorný dům se zalitým přírodním světlem, vlastní zahradou, výhledem na moře a skvělým zázemím – ideální jako trvalé bydlení, druhý domov u moře nebo výnosná investice.",
+         "type": "text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "attrs": {
+        "textAlign": null
+       },
+       "content": [
+        {
+         "text": "Hlavní charakteristiky nemovitosti:",
+         "type": "text",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "bulletList",
+       "content": [
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "text": "· ",
+             "type": "text"
+            },
+            {
+             "text": "Prémiová lokalita:",
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ]
+            },
+            {
+             "text": " Prestižní a klidná čtvrť Torviscas Alto (Costa Adeje) s veškerou občanskou vybaveností, plážemi, nákupními centry a restauracemi v těsné blízkosti.",
+             "type": "text"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "text": "· ",
+             "type": "text"
+            },
+            {
+             "text": "Prosluněné a světlé prostory:",
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ]
+            },
+            {
+             "text": " Dvě podlaží s velkými okny, která do celého domu přivádí dostatek denního světla a vytváří příjemnou atmosféru.",
+             "type": "text"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "text": "· ",
+             "type": "text"
+            },
+            {
+             "text": "Prostorná terasa a soukromá zahrada:",
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ]
+            },
+            {
+             "text": "Hlavní obývací pokoj s jídelnou má přímý vstup na terasu a zahradu – ideální místo pro relaxaci, grilování či posezení s rodinou po celý rok.",
+             "type": "text"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "text": "· ",
+             "type": "text"
+            },
+            {
+             "text": "Úchvatný výhled na oceán:",
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ]
+            },
+            {
+             "text": " Hlavní ložnice v patře disponuje vlastní soukromou terasou s krásným výhledem na oceán a okolní zelené zahrady.",
+             "type": "text"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "text": "· ",
+             "type": "text"
+            },
+            {
+             "text": "Pracovna pro teleworking:",
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ]
+            },
+            {
+             "text": " Samostatný, plně uzpůsobený prostor využitelný jako pracovna nebo kancelář pro pohodlnou práci z domova.",
+             "type": "text"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "text": "· ",
+             "type": "text"
+            },
+            {
+             "text": "Kompletní vybavení:",
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ]
+            },
+            {
+             "text": " Samostatná plně vybavená kuchyně, dům se prodává zařízený a je připraven k okamžitému nastěhování.",
+             "type": "text"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "text": "· ",
+             "type": "text"
+            },
+            {
+             "text": "Garance pohodlí:",
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ]
+            },
+            {
+             "text": " Vlastní garážové stání v ceně a přístup ke krásnému komunitnímu bazénu s udrženými zahradami.",
+             "type": "text"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "detaily": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "bulletList",
+       "content": [
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Technické parametry a detaily:"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Prodejní cena:"
+            },
+            {
+             "type": "text",
+             "text": " 490 000 €"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Užitná plocha:"
+            },
+            {
+             "type": "text",
+             "text": " 86 m²"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Zastavěná plocha:"
+            },
+            {
+             "type": "text",
+             "text": " 190 m²"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Terasa / Zahrada:"
+            },
+            {
+             "type": "text",
+             "text": " 104 m²"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Dispozice:"
+            },
+            {
+             "type": "text",
+             "text": " 2 ložnice + samostatná pracovna, 2 koupelny"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Rok výstavby:"
+            },
+            {
+             "type": "text",
+             "text": " 1996"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Parkování:"
+            },
+            {
+             "type": "text",
+             "text": " 1× soukromé garážové stání"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Vybavení:"
+            },
+            {
+             "type": "text",
+             "text": " Komunitní bazén, venkovní hliníková okna, podlahy z keramické dlažby, kompletně zařízeno"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Měsíční poplatky (Comunidad):"
+            },
+            {
+             "type": "text",
+             "text": " 200 € / měsíc"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Daň z nemovitosti (IBI):"
+            },
+            {
+             "type": "text",
+             "text": " cca 400 € / rok"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "listItem",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "type": "paragraph",
+           "attrs": {
+            "textAlign": null
+           },
+           "content": [
+            {
+             "type": "text",
+             "marks": [
+              {
+               "type": "bold"
+              }
+             ],
+             "text": "Energetická třída:"
+            },
+            {
+             "type": "text",
+             "text": " G"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "adresy": {
+   "ulice": "Calle Baleares",
+   "cislo_popisne": null,
+   "lokace": "Costa Adeje",
+   "mesto": "Adeje",
+   "smerovaci_cislo": "38660",
+   "lat": "28.0874662",
+   "lng": "-16.7222669",
+   "cela_adresa": "Calle Baleares, San Eugenio Alto, Miraverde, Adeje, Santa Cruz de Tenerife, Canary Islands, 38660, Spain",
+   "staty": {
+    "kod": "ES",
+    "stat_preklady": [
+     {
+      "nazev": "Španělsko"
+     }
+    ]
+   }
+  },
+  "statusy": {
+   "kod": "prodano",
+   "statusy_preklady": [
+    {
+     "nazev": "PRODÁNO"
+    }
+   ]
+  },
+  "typy_nemovitosti": {
+   "kod": "vila",
+   "typy_nemovitosti_preklady": [
+    {
+     "nazev": "Vila"
+    }
+   ]
+  },
+  "obrazky": [
+   {
+    "id": 5199,
+    "poradi": 0,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [
+     {
+      "alt_text": "vila prodej Tenerife jih, samostatná vila levná Tenerife, Vila Costa Adeje."
+     }
+    ],
+    "url": "https://media.canarexreal.com/properties/260173/9ccadeff-01a0-4f06-bb8f-09235835593a.jpeg"
+   },
+   {
+    "id": 5200,
+    "poradi": 1,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/170fc8fb-7ae3-4088-9bce-cf6602493347.jpeg"
+   },
+   {
+    "id": 5201,
+    "poradi": 2,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/ed97b31c-0dbc-47d3-9b64-3f9d225127da.jpeg"
+   },
+   {
+    "id": 5202,
+    "poradi": 3,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/892650c5-d506-4b7d-97e3-f6b5a7bbaf54.jpeg"
+   },
+   {
+    "id": 5203,
+    "poradi": 4,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/22466d0d-1b9b-4145-9ce9-b11c1bc3a161.jpeg"
+   },
+   {
+    "id": 5204,
+    "poradi": 5,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/620f03a0-431b-48f6-b96d-d03958f4a17e.jpeg"
+   },
+   {
+    "id": 5205,
+    "poradi": 6,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/f412abb3-fb66-48c4-a287-96a1b7b657d9.jpeg"
+   },
+   {
+    "id": 5206,
+    "poradi": 7,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/10909f07-8bb1-4cb0-bbf2-56def34f0d57.jpeg"
+   },
+   {
+    "id": 5207,
+    "poradi": 8,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/42db9cbf-8e83-4146-9ade-cc600b3bab06.jpeg"
+   },
+   {
+    "id": 5208,
+    "poradi": 9,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/9708bed0-48b8-4fc0-b26a-05701659ce3c.jpeg"
+   },
+   {
+    "id": 5209,
+    "poradi": 10,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/fdeaa255-2021-465a-a70c-2569a05bc200.jpeg"
+   },
+   {
+    "id": 5210,
+    "poradi": 11,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/8c133fb0-36c0-494d-a46d-8c0500f5b295.jpeg"
+   },
+   {
+    "id": 5211,
+    "poradi": 12,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/bd23d783-45bc-4070-8a6b-3a988f7652c3.jpeg"
+   },
+   {
+    "id": 5212,
+    "poradi": 13,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/a838bb84-380b-473f-80c9-f4234387304b.jpeg"
+   },
+   {
+    "id": 5213,
+    "poradi": 14,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/4a0fe004-9f0c-41c8-a9f5-d6311ac153a0.jpeg"
+   },
+   {
+    "id": 5214,
+    "poradi": 15,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/e5e7f6b7-c3e3-45a0-a235-9b5fd378dadf.jpeg"
+   },
+   {
+    "id": 5215,
+    "poradi": 16,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/d6239a83-ef13-4d8d-aeb1-08aedd6e783e.jpeg"
+   },
+   {
+    "id": 5216,
+    "poradi": 17,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/3d65f2e4-af32-444a-947c-b511cf21ca42.jpeg"
+   },
+   {
+    "id": 5217,
+    "poradi": 18,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/e969fee1-3bae-42ef-a417-c46b15fae2f8.jpeg"
+   },
+   {
+    "id": 5218,
+    "poradi": 19,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/74478ebc-b6c3-46a0-ae06-aab53e0f664b.jpeg"
+   },
+   {
+    "id": 5219,
+    "poradi": 20,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/1fa748ef-d651-463d-b192-395754f64689.jpeg"
+   },
+   {
+    "id": 5220,
+    "poradi": 21,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/d0a83cb5-ca40-4418-bd4e-f5b3a23fe807.jpeg"
+   },
+   {
+    "id": 5221,
+    "poradi": 22,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/52d18ae6-0c6e-4e4f-90fb-8cf53dc1c88d.jpeg"
+   },
+   {
+    "id": 5222,
+    "poradi": 23,
+    "mime_typ": "image/jpeg",
+    "obrazky_preklady": [],
+    "url": "https://media.canarexreal.com/properties/260173/5769c967-6a50-401a-8969-06bbaba3e3f6.jpeg"
+   }
+  ],
+  "inzeraty_piktogramy": [
+   {
+    "id": 1,
+    "name": "ložnice",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 2,
+    "name": "koupelny",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 3,
+    "name": "velikost",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 14,
+    "name": "parkování",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 4,
+    "name": "terasa",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 9,
+    "name": "vybavení",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 11,
+    "name": "výhled na hory",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   },
+   {
+    "id": 15,
+    "name": "komunitní bazén",
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+   }
+  ],
+  "is_favorite": false
+ }
+}

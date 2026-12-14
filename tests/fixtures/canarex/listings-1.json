@@ -1,0 +1,741 @@
+{
+ "thumbnails": [
+  {
+   "id": 455,
+   "index": 260244,
+   "cena_v_eur": 265000,
+   "loznice": 2,
+   "koupelny": 2,
+   "velikost": 76,
+   "statusy_id": 1,
+   "poradi": 256,
+   "obrazky": [
+    {
+     "id": 7332,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260244/aa11906c-ae81-4984-9910-66c5a8a68f46.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Puerto Santiago",
+    "mesto": null,
+    "lat": "28.2347057",
+    "lng": "-16.8414303"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 454,
+   "index": 260255,
+   "cena_v_eur": 325000,
+   "loznice": 2,
+   "koupelny": 2,
+   "velikost": 90,
+   "statusy_id": 1,
+   "poradi": 255,
+   "obrazky": [
+    {
+     "id": 7328,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260255/65fbcd0f-decf-47c2-ab69-cde6bd24f262.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Costa del Silencio",
+    "mesto": "Arona",
+    "lat": "28.0067041",
+    "lng": "-16.6435766"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Mezonetový apartmán s výhledem na oceán a Montaña Amarilla"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 453,
+   "index": 260254,
+   "cena_v_eur": 329000,
+   "loznice": 3,
+   "koupelny": 2,
+   "velikost": 88,
+   "statusy_id": 1,
+   "poradi": 254,
+   "obrazky": [
+    {
+     "id": 7299,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260254/b8e2a652-5120-4054-9c1c-60e8516aa972.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Adeje",
+    "mesto": "Adeje",
+    "lat": "28.1213254",
+    "lng": "-16.7290882"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Prostorný zrekonstruovaný byt s výhledem na moře i hory v srdci Adeje"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 452,
+   "index": 260253,
+   "cena_v_eur": 285000,
+   "loznice": 1,
+   "koupelny": 1,
+   "velikost": 49,
+   "statusy_id": 1,
+   "poradi": 253,
+   "obrazky": [
+    {
+     "id": 7263,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260253/95d45b5a-c2c4-4984-bb5e-173b3a192a41.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Playa de las Américas",
+    "mesto": "Adeje",
+    "lat": "28.0706661",
+    "lng": "-16.7293426"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Apartmán s výhledem na oceán v Playa de las Américas"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 451,
+   "index": 260252,
+   "cena_v_eur": 249000,
+   "loznice": 1,
+   "koupelny": 1,
+   "velikost": 69,
+   "statusy_id": 1,
+   "poradi": 252,
+   "obrazky": [
+    {
+     "id": 7252,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260252/f157fdfc-7f50-41c6-8946-b449b0c2bee5.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Los Gigantes",
+    "mesto": null,
+    "lat": "28.2385667",
+    "lng": "-16.8420973"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Apartmán s panoramatickým výhledem na oceán v Los Gigantes"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 449,
+   "index": 260243,
+   "cena_v_eur": 210000,
+   "loznice": 1,
+   "koupelny": 1,
+   "velikost": 67,
+   "statusy_id": 1,
+   "poradi": 251,
+   "obrazky": [
+    {
+     "id": 7246,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260243/ff753998-c759-4da5-ab06-60484434436a.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Playa Paraíso",
+    "mesto": "Adeje",
+    "lat": "28.1258748",
+    "lng": "-16.7725551"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Prosluněný moderní apartmán po kompletní rekonstrukci s výhledem na oceán"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 441,
+   "index": 260241,
+   "cena_v_eur": 249000,
+   "loznice": 2,
+   "koupelny": 1,
+   "velikost": 78,
+   "statusy_id": 1,
+   "poradi": 244,
+   "obrazky": [
+    {
+     "id": 6932,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260241/77522782-66f7-474a-b7b8-3c7a27cf107b.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Puerto de Santiago",
+    "mesto": null,
+    "lat": "28.2385667",
+    "lng": "-16.8420973"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Prodej exkluzivního apartmánu 3+kk s úchvatným výhledem na oceán a garáží"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 439,
+   "index": 260239,
+   "cena_v_eur": 414000,
+   "loznice": 3,
+   "koupelny": 3,
+   "velikost": 102,
+   "statusy_id": 1,
+   "poradi": 242,
+   "obrazky": [
+    {
+     "id": 6891,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260239/9c47070b-74ff-4122-a611-410806c438f0.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Dům"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "El Madroñal",
+    "mesto": "Adeje",
+    "lat": "28.0913571",
+    "lng": "-16.7118046"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Prostorný mezonetový dům s výhledem na oceán v rezidenci Mirador del Roque"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 436,
+   "index": 260237,
+   "cena_v_eur": 595000,
+   "loznice": 2,
+   "koupelny": 2,
+   "velikost": 126,
+   "statusy_id": 1,
+   "poradi": 240,
+   "obrazky": [
+    {
+     "id": 6827,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260237/73f186fa-3e60-4d9d-9e3a-4fa3f92b029a.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Los Gigantes",
+    "mesto": null,
+    "lat": "28.2404663",
+    "lng": "-16.8393096"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Exkluzivní rohový apartmán s dechberoucím výhledem na oceán a útesy Los Gigantes"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 393,
+   "index": 260201,
+   "cena_v_eur": 350000,
+   "loznice": 1,
+   "koupelny": 1,
+   "velikost": 80,
+   "statusy_id": 2,
+   "poradi": 239,
+   "obrazky": [
+    {
+     "id": 5779,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [
+      {
+       "alt_text": "apartmán, oceán, výhled, terasa"
+      }
+     ],
+     "url": "https://media.canarexreal.com/properties/260201/50bb3bab-6d16-4b55-a11b-efa85cb0bd42.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "PRODÁNO"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Torviscas Alto",
+    "mesto": "Adeje",
+    "lat": "28.0889979",
+    "lng": "-16.7219687"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Slunný apartmán s panoramatickým výhledem na oceán, velkou terasou a garáží v Torviscas Alto"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 427,
+   "index": 260230,
+   "cena_v_eur": 449000,
+   "loznice": 3,
+   "koupelny": 2,
+   "velikost": 98,
+   "statusy_id": 1,
+   "poradi": 230,
+   "obrazky": [
+    {
+     "id": 6494,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260230/4ed14f3f-7b8f-449f-9c70-9721c836d988.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Los Cristianos",
+    "mesto": "Arona",
+    "lat": "28.0520456",
+    "lng": "-16.7095514"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Prostorný mezonet s dechberoucím výhledem na oceán v Los Cristianos "
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 365,
+   "index": 260173,
+   "cena_v_eur": 490000,
+   "loznice": 2,
+   "koupelny": 2,
+   "velikost": 190,
+   "statusy_id": 2,
+   "poradi": 221,
+   "obrazky": [
+    {
+     "id": 5199,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [
+      {
+       "alt_text": "vila prodej Tenerife jih, samostatná vila levná Tenerife, Vila Costa Adeje."
+      }
+     ],
+     "url": "https://media.canarexreal.com/properties/260173/9ccadeff-01a0-4f06-bb8f-09235835593a.jpeg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "PRODÁNO"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Vila"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Costa Adeje",
+    "mesto": "Adeje",
+    "lat": "28.0874662",
+    "lng": "-16.7222669"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Exkluzivní samostatně stojící vila v prestižní lokalitě Torviscas Alto, Adeje"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 437,
+   "index": 250330,
+   "cena_v_eur": 880000,
+   "loznice": 2,
+   "koupelny": 2,
+   "velikost": 258,
+   "statusy_id": 3,
+   "poradi": 213,
+   "obrazky": [
+    {
+     "id": 6860,
+     "poradi": 0,
+     "mime_typ": "image/png",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/250330/d46328c0-8a38-45c7-bb81-64da807e58e7.png"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "REZERVOVÁNO"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Vila"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "San Eugenio Alto",
+    "mesto": "Adeje",
+    "lat": "28.0776757",
+    "lng": "-16.7275991"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Luxusní vila se soukromým bazénem, garáží a dechberoucím výhledem na oceán v San Eugenio Alto"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 400,
+   "index": 260207,
+   "cena_v_eur": 1590000,
+   "loznice": 3,
+   "koupelny": 4,
+   "velikost": 152,
+   "statusy_id": 1,
+   "poradi": 203,
+   "obrazky": [
+    {
+     "id": 5909,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [],
+     "url": "https://media.canarexreal.com/properties/260207/11c73a5c-37a8-4d22-ac6e-3566438e5318.jpeg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "NA PRODEJ"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Vila"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Avenida las Américas",
+    "mesto": "Arona",
+    "lat": "28.0551437",
+    "lng": "-16.733236"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Luxusní třípodlažní vila 50 metrů od pláže v Parque Santiago 3, Playa de las Américas"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 331,
+   "index": 260139,
+   "cena_v_eur": 294000,
+   "loznice": 1,
+   "koupelny": 1,
+   "velikost": 55,
+   "statusy_id": 2,
+   "poradi": 138,
+   "obrazky": [
+    {
+     "id": 4590,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [
+      {
+       "alt_text": "Apartmán na prodej v komplexu Honda Playa de las Américas Tenerife s výhledem na moře, soukromou terasou, bazénem a licencí Vivienda Vacacional. Moderní apartmán s 1 ložnicí v lokalitě Arona, Los Cristianos a Playa de las Américas, ideální jako investiční nemovitost, rekreační bydlení nebo druhý domov na Tenerife. CanarexReal realitní kancelář se specializací na prodej nemovitostí na Tenerife."
+      }
+     ],
+     "url": "https://media.canarexreal.com/properties/260139/3c61ec9f-6ba2-44e2-8580-5d75669aebc2.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "PRODÁNO"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Apartmán"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Playa de las América",
+    "mesto": "Arona",
+    "lat": "28.0593998",
+    "lng": "-16.7299022"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Apartmán na prodej v komplexu Playa la Honda – Playa de las Américas"
+    }
+   ],
+   "is_favorite": false
+  },
+  {
+   "id": 232,
+   "index": 260040,
+   "cena_v_eur": 89000,
+   "loznice": 0,
+   "koupelny": 0,
+   "velikost": 2678,
+   "statusy_id": 2,
+   "poradi": 39,
+   "obrazky": [
+    {
+     "id": 2624,
+     "poradi": 0,
+     "mime_typ": "image/jpeg",
+     "obrazky_preklady": [
+      {
+       "alt_text": "pozemek Tenerife Alcalá Guía de Isora 2678 m2 výhled oceán La Gomer"
+      }
+     ],
+     "url": "https://media.canarexreal.com/properties/260040/6b05ee00-a59a-4a16-820c-a8ebab540cb6.jpg"
+    }
+   ],
+   "statusy": {
+    "statusy_preklady": [
+     {
+      "nazev": "PRODÁNO"
+     }
+    ]
+   },
+   "typy_nemovitosti": {
+    "typy_nemovitosti_preklady": [
+     {
+      "nazev": "Pozemek"
+     }
+    ]
+   },
+   "adresy": {
+    "lokace": "Alcalá",
+    "mesto": "Guía de Isora",
+    "lat": "28.2038367",
+    "lng": "-16.8279066"
+   },
+   "inzeraty_preklady": [
+    {
+     "titulek": "Zemědělský pozemek s výhledem na oceán a La Gomeru – Alcalá"
+    }
+   ],
+   "is_favorite": false
+  }
+ ],
+ "total": 16
+}
