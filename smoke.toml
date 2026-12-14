@@ -1,0 +1,12 @@
+# Kopie do kořene produktu jako smoke.toml. Spuštění: python C:\Programming\ATLAS\repos\vibe-runner\smoke.py <projekt>
+url = "http://127.0.0.1:5000"
+start = "python app.py"        # volitelné; bez něj musí server už běžet
+start_timeout = 30
+# ignorovat = ["consentcdn.cookiebot.com"]   # volitelné: adresy třetích stran, které na 127.0.0.1 nefungují
+
+[[page]]
+path = "/"
+expect = ["h1"]                # selektory, které musí být na stránce
+text = []                      # texty, které musí být na stránce
+click = []                     # volitelné kliknutí; pak se kontroluje expect_after / text_after
+expect_after = []

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.aider*
+reports/logs/
+_nasazeni/
+_podklady/
+_claude-projekt.txt
+instance/
+*.sqlite3
+node_modules/

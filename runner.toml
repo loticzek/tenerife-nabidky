@@ -1,0 +1,10 @@
+# Nastaveni runneru pro tento projekt
+model = "gemma4:12b"
+base_branch = "main"
+path_prepend = [".venv/Scripts"]   # python a pytest z venv projektu
+max_pokusu = 2
+max_minut = 20
+full_test = "python -m pytest -q tests"
+# B2: zelenou davku bez nalezu runner sam slouci do base_branch a odesle na GitHub (vychozi zapnuto)
+# auto_merge = false
+# auto_push = false
