@@ -5,6 +5,7 @@ declare(strict_types=1);
 const TN_NA_STRANU = 12;
 const TN_RAZENI = [
     'nejnovejsi' => 'Nejnovější',
+    'nejstarsi' => 'Nejstarší',
     'cena-vzestupne' => 'Od nejlevnější',
     'cena-sestupne' => 'Od nejdražší',
     'plocha-sestupne' => 'Od největší plochy',
@@ -30,10 +31,19 @@ function tn_parametry(array $get): array
         $hodnota = str_replace([' ', "\u{00A0}"], '', $hodnota);
         return preg_match('/^\d{1,9}$/', $hodnota) ? min($max, (int) $hodnota) : 0;
     };
+    // Víc lokalit najednou (zaškrtávka lokalita[] ve variantě REMAX West): jen platné texty, bez opakování.
+    $lokality = [];
+    foreach (is_array($get['lokalita'] ?? null) ? array_slice($get['lokalita'], 0, 50) : [] as $hodnota) {
+        $hodnota = is_string($hodnota) ? trim((string) preg_replace('/[\x00-\x1F\x7F]/u', '', $hodnota)) : '';
+        if (preg_match('/^.{1,60}$/us', $hodnota) === 1 && !in_array($hodnota, $lokality, true)) {
+            $lokality[] = $hodnota;
+        }
+    }
     $razeni = $text('razeni', 20);
     return [
         'typ' => $text('typ', 40),
         'lokalita' => $text('lokalita', 60),
+        'lokality' => $lokality,
         'cena_od' => $cislo('cena_od', 100000000),
         'cena_do' => $cislo('cena_do', 100000000),
         'loznice' => $cislo('loznice', 5),
@@ -65,6 +75,9 @@ function tn_filtruj(array $polozky, array $p): array
         if ($p['cena_do'] > 0 && ($n['cena'] === null || $n['cena'] > $p['cena_do'])) {
             return false;
         }
+        if (($p['lokality'] ?? []) !== [] && !in_array($n['lokalita'], $p['lokality'], true)) {
+            return false;
+        }
         return $p['loznice'] === 0 || $n['loznice'] >= $p['loznice'];
     }));
     $cena = fn (array $n): int => $n['cena'] ?? PHP_INT_MAX;
@@ -72,6 +85,7 @@ function tn_filtruj(array $polozky, array $p): array
         'cena-vzestupne' => fn (array $a, array $b): int => [$cena($a), $b['poradi']] <=> [$cena($b), $a['poradi']],
         'cena-sestupne' => fn (array $a, array $b): int => [$b['cena'] ?? 0, $b['poradi']] <=> [$a['cena'] ?? 0, $a['poradi']],
         'plocha-sestupne' => fn (array $a, array $b): int => [$b['plocha'], $b['poradi']] <=> [$a['plocha'], $a['poradi']],
+        'nejstarsi' => fn (array $a, array $b): int => $a['poradi'] <=> $b['poradi'],
         default => fn (array $a, array $b): int => $b['poradi'] <=> $a['poradi'],
     });
     return $vysledek;
@@ -120,8 +134,12 @@ function tn_dotaz(array $p, array $zmena = []): string
     $p = array_merge($p, $zmena);
     $vychozi = tn_parametry([]);
     $dotaz = [];
-    foreach (['typ', 'lokalita', 'cena_od', 'cena_do', 'loznice', 'prodane', 'razeni', 'strana'] as $klic) {
+    foreach (['typ', 'lokalita', 'lokality', 'cena_od', 'cena_do', 'loznice', 'prodane', 'razeni', 'strana'] as $klic) {
         if (!array_key_exists($klic, $p) || $p[$klic] === $vychozi[$klic]) {
+            continue;
+        }
+        if ($klic === 'lokality') {
+            $dotaz['lokalita'] = array_values($p[$klic]);
             continue;
         }
         $dotaz[$klic] = is_bool($p[$klic]) ? '1' : (string) $p[$klic];
