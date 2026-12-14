@@ -5,15 +5,18 @@ import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/brand.css';
 import '../styles/zaklad.css';
 import '../styles/nabidky.css';
+import '../styles/prepinac.css';
 
 interface Props {
   title: string;
   description?: string;
   image?: string;
   noindex?: boolean;
+  /** Šablona pro PHP: místo %%TN_PREPINAC%% pro lištu „Varianta vzhledu“ (404 ji nemá). */
+  prepinac?: boolean;
 }
 
-const { title, description = '', image = '', noindex = false } = Astro.props;
+const { title, description = '', image = '', noindex = false, prepinac = false } = Astro.props;
 const isStaging = import.meta.env.TN_ENV === 'staging';
 const robots = isStaging ? 'noindex,nofollow' : noindex ? 'noindex,follow' : 'index,follow';
 const home = import.meta.env.BASE_URL;
@@ -37,6 +40,7 @@ const home = import.meta.env.BASE_URL;
   </head>
   <body>
     <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+    {prepinac && '%%TN_PREPINAC%%'}
     <SiteHeader />
     <main id="obsah">
       <slot />
