@@ -113,3 +113,17 @@ tímto:
         }
         $dotaz[$klic] = is_bool($p[$klic]) ? '1' : (string) $p[$klic];
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:15:51
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.3
+- větev: task/T02-01
+- základ: main
+- commit: 37e6e88d1df622e9d270c00671ed561a35c0adcd
+- změněné soubory: public/lib/nabidky-filtr.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

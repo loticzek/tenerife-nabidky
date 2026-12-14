@@ -32,6 +32,13 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
   dodá doménu. Postup práce jako RSH (ATLAS runner, dávky, B2, nasazení ikonou PO).
 - Z RSH převzít kód a konfiguraci (kostra, formulář, správa kontaktů, nasazení, testy), ne kvíz a náborové texty.
 
+**2026-12-14 22:14** (odpovědi PO na otázky k dávce 2; dávka 2 už běží, změny proto až v dávce 3)
+- Adresa kanceláře REMAX West: platí **nám. Karla IV. 157, Nejdek** (jak je ve webu); Chodov z jejich webu se nepoužije.
+- Pozadí panelu filtrů: PO uložil `_podklady/remax-west/bg-filter.webp` → v dávce 3 do `data/brand/` a do
+  `.rw-filtr-panel` (modrá + obrázek dole uprostřed, jako jejich `list.min.css`).
+- Provozovatel webu ve variantě Claude: zatím (předběžně) **BeDeko s.r.o.** → v dávce 3 do patičky varianty Claude
+  řádek o provozovateli, bez loga a značky REMAX West.
+
 **2026-12-14 noc — dávka 2 (návrh Clauda podle požadavku PO z 20:54, „Běžná dávka“)**
 - Přepínač variant: `?varianta=claude|remax` v adrese, volba se pamatuje v cookie `tn_varianta` (180 dní, HttpOnly,
   SameSite=Lax, `Vary: Cookie`), výchozí je Claude. Lišta „Varianta vzhledu: Claude | REMAX West“ je nad hlavičkou

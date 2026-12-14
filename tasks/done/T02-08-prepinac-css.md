@@ -62,3 +62,17 @@ Vytvoř nový soubor `src/styles/prepinac.css` přesně s tímto obsahem. Nic ne
   outline-offset: 2px;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:19:27
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.3
+- větev: task/T02-08
+- základ: main
+- commit: 7d96e2d2dd8e1e014f0dc29e4066c8203cbb6a7f
+- změněné soubory: src/styles/prepinac.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

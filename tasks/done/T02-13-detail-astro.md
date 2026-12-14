@@ -24,3 +24,17 @@ tímto:
 ```astro
 <BaseLayout title="%%TN_TITULEK%% | Nemovitosti na Tenerife" description="%%TN_POPIS%%" image="%%TN_OBRAZEK%%" prepinac>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:22:36
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T02-13
+- základ: task/T02-09
+- commit: ed067a5eb5a25587007af89fa58cd4d0d1de5a6c
+- změněné soubory: src/pages/sablony/detail.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

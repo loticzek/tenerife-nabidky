@@ -52,3 +52,17 @@ function tn_remax_vypis_html(?array $polozky, array $p): string
     return $html;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:17:54
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T02-04
+- základ: task/T02-03
+- commit: 668149623a2ef3e47fcd68959bee9a0d6c065bdd
+- změněné soubory: public/lib/render-remax-vypis.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

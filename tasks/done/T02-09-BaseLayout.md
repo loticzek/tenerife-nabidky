@@ -57,3 +57,17 @@ tímto:
     <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
     {prepinac && '%%TN_PREPINAC%%'}
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:20:05
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T02-09
+- základ: main
+- commit: 679bf60d0709aad35adb90caa47ce68005e8a920
+- změněné soubory: src/layouts/BaseLayout.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

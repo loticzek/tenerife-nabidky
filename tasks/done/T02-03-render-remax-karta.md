@@ -54,3 +54,17 @@ function tn_remax_karta(array $n, string $kotva = ''): string
     return $html . '</div></article>';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:17:22
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T02-03
+- základ: task/T02-02
+- commit: 442cf2843425be343386dd3acb72ef67b6f6fd33
+- změněné soubory: public/lib/render-remax-karta.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

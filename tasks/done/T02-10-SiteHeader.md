@@ -112,3 +112,17 @@ tímto:
     .brand-jmeno {
       font-size: 0.9375rem;
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:20:40
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T02-10
+- základ: main
+- commit: 37a8b38cacaf4bb4f4eb1ab91a4e7d0d702ebde0
+- změněné soubory: src/components/SiteHeader.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

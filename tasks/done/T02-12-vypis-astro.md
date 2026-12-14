@@ -27,3 +27,17 @@ tímto:
   description="Apartmány, domy a vily na prodej na Tenerife. Nabídky ve spolupráci s CanarexReal, aktualizované každý týden."
   prepinac
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:22:06
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T02-12
+- základ: task/T02-09
+- commit: a8ea0beb23d0e6676d54eb430bcf15ed2f6a0012
+- změněné soubory: src/pages/sablony/vypis.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

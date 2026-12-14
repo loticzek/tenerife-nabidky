@@ -81,3 +81,17 @@ const odkazy = [
   </div>
 </footer>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:25:35
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T02-17
+- základ: task/T02-16
+- commit: bec5e0630516cc20bedade7dd041c456424bb8dd
+- změněné soubory: src/components/RemaxFooter.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

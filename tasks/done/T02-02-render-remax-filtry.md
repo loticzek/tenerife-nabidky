@@ -139,3 +139,17 @@ function tn_remax_razeni_html(array $p): string
     return $html . '</ul></nav>';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:16:52
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.0
+- větev: task/T02-02
+- základ: task/T02-01
+- commit: e2b4b6a5a45a223378e854efceadc12d9bb92aa9
+- změněné soubory: public/lib/render-remax-filtry.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

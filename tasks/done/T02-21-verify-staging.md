@@ -34,3 +34,17 @@ for (const [nazev, html, misto] of [['vypis', vypis, '%%TN_VYPIS%%'], ['detail',
 
 for (const soubor of ['dist/index.php', 'dist/nabidka.php', 'dist/lib/canarex-data.php', 'dist/lib/varianta.php', 'dist/lib/render-remax-vypis.php']) {
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:27:23
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T02-21
+- základ: main
+- commit: f64d22ce52a449012a3d1d8411433365aa3ae6fa
+- změněné soubory: scripts/verify-staging-build.mjs
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

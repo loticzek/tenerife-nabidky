@@ -44,3 +44,17 @@ echo tn_sablona(__DIR__ . ($remax ? '/sablony/vypis-remax/index.html' : '/sablon
     'PREPINAC' => tn_prepinac_html($varianta, './' . tn_dotaz($p)),
 ]);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:18:44
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T02-06
+- základ: main
+- commit: e9c1d49d506c44060b39c9512469d1066bbd14a1
+- změněné soubory: public/index.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

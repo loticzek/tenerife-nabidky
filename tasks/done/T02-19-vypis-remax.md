@@ -31,3 +31,17 @@ import RemaxLayout from '../../layouts/RemaxLayout.astro';
   </div>
 </RemaxLayout>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:26:34
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T02-19
+- základ: task/T02-18
+- commit: 55447f179ccf043882c9d75fc00dded2b8e134fd
+- změněné soubory: src/pages/sablony/vypis-remax.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

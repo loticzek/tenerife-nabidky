@@ -59,3 +59,17 @@ tímto:
 ```php
 echo tn_sablona($sablona, ['TITULEK' => $titulek, 'POPIS' => $popis, 'OBRAZEK' => $detail['foto']], ['DETAIL' => tn_detail_html($detail), 'PREPINAC' => $prepinac]);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 22:19:09
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T02-07
+- základ: main
+- commit: bf9d7c18d7887fff806e2016fc81336de574b476
+- změněné soubory: public/nabidka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)
