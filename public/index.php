@@ -7,6 +7,8 @@ require_once __DIR__ . '/lib/nabidky-model.php';
 require_once __DIR__ . '/lib/nabidky-filtr.php';
 require_once __DIR__ . '/lib/render-vypis.php';
 require_once __DIR__ . '/lib/sablona.php';
+require_once __DIR__ . '/lib/render-remax-vypis.php';
+require_once __DIR__ . '/lib/varianta.php';
 
 header('Content-Type: text/html; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
@@ -17,4 +19,11 @@ if ($polozky === null) {
     http_response_code(503);
     header('Retry-After: 600');
 }
-echo tn_sablona(__DIR__ . '/sablony/vypis/index.html', [], ['VYPIS' => tn_vypis_html($polozky, tn_parametry($_GET))]);
+// Varianta vzhledu (Claude, nebo REMAX West) z adresy nebo cookie; přepínač nad hlavičkou zachová filtry.
+$varianta = tn_varianta_z_pozadavku();
+$p = tn_parametry($_GET);
+$remax = $varianta === 'remax';
+echo tn_sablona(__DIR__ . ($remax ? '/sablony/vypis-remax/index.html' : '/sablony/vypis/index.html'), [], [
+    'VYPIS' => $remax ? tn_remax_vypis_html($polozky, $p) : tn_vypis_html($polozky, $p),
+    'PREPINAC' => tn_prepinac_html($varianta, './' . tn_dotaz($p)),
+]);
