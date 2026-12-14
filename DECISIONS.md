@@ -92,13 +92,19 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Dávky
 
-**Dávka 2 (2026-12-14, připravena, čeká na schválení PO):** varianta REMAX West (věrná kopie) + přepínač, varianta
+**Dávka 2 (2026-12-14, spuštěna PO, běh 22:37):** varianta REMAX West (věrná kopie) + přepínač, varianta
 Claude za Roberta osobně. 21 úkolů T02-01 až T02-21, všechny s přesným kódem od Clauda (HTML výstup hlídaný testem,
 vizuální CSS). Řetězy: PHP T02-01 → 02 → 03 → 04; vzhled Claude T02-09 → 12 a T02-09 → 13; REMAX T02-16 → 17 → 18 →
 19 a T02-18 → 20; ostatní nezávislé. Testy `tests/davka-02/` (+ `integrace-varianty.test.mjs` jen v celých testech),
 `smoke.toml` doplněn o 2 stránky REMAX West. Redcheck (skutečný `runner.py`, Linux) 21/21 červených, bez nálezů lintu;
 vzorové řešení: akceptace 21/21 zelených, po sloučení 121 testů, `astro check` 0 chyb, staging build + verify OK,
 smoke 4/4. Mapa, formulář a nasazení se posouvají do dávky 3.
+Výsledek běhu 22:37: 21/21 hotovo napoprvé (gemma ~13 min), zelená; zkušební sloučení bez konfliktů, 121/121 testů
+za 6 s, smoke 4/4. Pre-review 1 nález u T02-04 (chybí require pro `tn_remax_razeni_html`) je falešný: funkce je
+v `render-remax-filtry.php`, které výpis načítá. **B2 nesloučeno:** celé testy na `atlas/integration` (22:36, hned po
+pre-review gpt-oss:20b) 23 z 121 neprošlo, všechny na limit 5 s u testů spouštějících PHP (43 s místo 6 s), stejný
+kód 22:27 prošel celý → přetížené PC, ne chyba kódu. Sloučí PO ručně (PLAYBOOK, krok 5). Do dávky 3: delší
+`testTimeout` pro PHP testy, ať B2 nepadá na zátěži.
 
 **Dávka 1 (2026-12-14, schválena a spuštěna PO 20:42):** základ webu a nabídky. 24 úkolů T01-01 až T01-24, všechny
 s přesným kódem od Clauda (PLAYBOOK B3: bezpečnost, HTML výstup hlídaný testem, převzaté soubory z RSH).
