@@ -98,3 +98,17 @@ function tn_pm_text(array $uzel): string
     return $html;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:45:41
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T01-06
+- základ: task/T01-01
+- commit: b875f60e2a1dc187e32ac44a4503207e6cb729ca
+- změněné soubory: public/lib/prosemirror.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

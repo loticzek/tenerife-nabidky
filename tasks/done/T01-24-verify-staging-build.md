@@ -56,3 +56,17 @@ if (indexHtml) {
 
 console.log('Staging: noindex, základní cesta, šablony a PHP soubory v pořádku.');
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:53:52
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.2
+- větev: task/T01-24
+- základ: main
+- commit: e48b5229df666456dfa28088cb20acaa09b13df8
+- změněné soubory: scripts/verify-staging-build.mjs
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

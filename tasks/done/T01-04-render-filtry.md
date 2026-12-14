@@ -65,3 +65,17 @@ function tn_filtry_html(array $p, array $moznosti): string
     return $html;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:44:53
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T01-04
+- základ: task/T01-03
+- commit: 6f9ed709c59e93c5d90e8f7f651583e8718fddfa
+- změněné soubory: public/lib/render-filtry.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

@@ -46,3 +46,17 @@ function tn_sablona(string $soubor, array $text, array $html): string
     return strtr($obsah, $nahrady + $zbyle);
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:48:11
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.3
+- větev: task/T01-10
+- základ: main
+- commit: ef68ed940da4586b1c599c37f265e6f33a2980ff
+- změněné soubory: public/lib/sablona.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

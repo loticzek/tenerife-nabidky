@@ -68,3 +68,17 @@ function tn_misto_text(array $nabidka): string
     return implode(' · ', $casti);
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:43:26
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.1
+- větev: task/T01-01
+- základ: main
+- commit: 7e6ff63871c5a06c7e5605fe0e5c68a0706a6f4c
+- změněné soubory: public/lib/format.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

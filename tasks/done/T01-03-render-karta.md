@@ -51,3 +51,17 @@ function tn_karta(array $n): string
     return $html;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:44:27
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.3
+- větev: task/T01-03
+- základ: task/T01-02
+- commit: f3af233285228a2e9d1aede2e7ed8eb0a83a7e3d
+- změněné soubory: public/lib/render-karta.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

@@ -49,3 +49,17 @@ Vytvoř nový soubor `src/styles/brand.css` přesně s tímto obsahem. Nic nepř
   color-scheme: light;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:49:06
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T01-13
+- základ: main
+- commit: 429ab8a192f56c62dac16a1da873fa7ebaed2b3c
+- změněné soubory: src/styles/brand.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

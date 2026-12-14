@@ -96,3 +96,17 @@ main {
   min-height: 60vh;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:49:26
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.3
+- větev: task/T01-14
+- základ: task/T01-13
+- commit: 2783f5b146e562726c97c04c2a7177b17fce7b3d
+- změněné soubory: src/styles/zaklad.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

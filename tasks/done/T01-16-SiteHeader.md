@@ -114,3 +114,17 @@ const home = import.meta.env.BASE_URL;
   }
 </style>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:50:49
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T01-16
+- základ: task/T01-15
+- commit: 90e4c203883482c7ee454747974106af86dd6e2a
+- změněné soubory: src/components/SiteHeader.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

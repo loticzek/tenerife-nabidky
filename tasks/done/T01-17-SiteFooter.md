@@ -100,3 +100,17 @@ import logo from '../../data/brand/remax-west-logo-dynamic-720.png';
   }
 </style>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:51:21
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T01-17
+- základ: task/T01-16
+- commit: 8224ec1bed7f007ff33831a28026dd5d4ef89a52
+- změněné soubory: src/components/SiteFooter.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

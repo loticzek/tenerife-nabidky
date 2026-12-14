@@ -379,3 +379,17 @@ Vytvoř nový soubor `src/styles/nabidky.css` přesně s tímto obsahem. Nic nep
   padding: 2rem 0;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:50:13
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.8
+- větev: task/T01-15
+- základ: task/T01-14
+- commit: 6832c41c8f0013d64f1e5b2acaca26a2f3b464a8
+- změněné soubory: src/styles/nabidky.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

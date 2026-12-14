@@ -23,3 +23,17 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   <div class="wrap detail-obal">%%TN_DETAIL%%</div>
 </BaseLayout>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:52:41
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T01-20
+- základ: task/T01-19
+- commit: f1db1cc69b03bce21d1920bb0f1cff6dc1dac89c
+- změněné soubory: src/pages/sablony/detail.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

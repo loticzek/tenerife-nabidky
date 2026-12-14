@@ -4,6 +4,22 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Rozhodnutí PO
 
+**2026-12-14 večer** (odpovědi PO na otázky Clauda)
+- Značka: web zatím vystupuje jako **Robert osobně**, ne pod značkou REMAX West. Dávka 1 má v hlavičce a patičce logo
+  a údaje kanceláře REMAX West (už běží) → v dávce 2 přepnout na Roberta osobně (bez loga REMAX); barvy a písmo zůstávají,
+  dokud PO nerozhodne jinak.
+- Prodané nabídky zatím skryté se zaškrtávátkem „Zobrazit i prodané“; co s nimi dál, rozhodne PO později.
+- Kontakt zatím beze změny (e-mail west@re-max.cz, bez telefonu a fotky).
+- **Dávka 2, požadavek PO (upřesněno 20:54):** dvě varianty výpisu s přepínačem, Robert si vybere jednu:
+  **varianta „REMAX West“** = věrná kopie https://www.remax-west.cz/reality/vse/ (vzhled, rozložení, filtry, karty
+  i značka, jak je na jejich webu) a **varianta „Claude“** = výpis z dávky 1. „Robert osobně“ platí pro variantu Claude.
+  Podklady od PO v `_podklady/remax-west/`: uložená stránka výpisu „Vše _ Nemovitosti _ REMAX West.html“ a detailu
+  „Prodej bytu 2+1 … Rooseveltova 654 _ REMAX West.html“ (HTML, CSS, obrázky) + `dekstop_náhled.jpg`, `mobile_náhled.jpg`.
+  Výpis RE/MAX: nadpis „Nabídka nemovitostí“, modrý panel filtrů (Typ nabídky, Typ nemovitosti, Lokalita zaškrtávátky
+  s počty, Další parametry, červené „HLEDAT NABÍDKY (N)“), řazení záložkami, karty se štítkem „Prodej, Byty“, cena velkým
+  písmem. Stránku remax-west.cz Claude sám nenačítá (ochrana proti robotům Anubis), pracuje jen z podkladů.
+- Dávka 1 spuštěna PO 2026-12-14 ve 20:42.
+
 **2026-12-14** (zadání PO, `_podklady/zadani-2026-12-14.md`)
 - Pracovní název a slug `tenerife-nabidky` schváleny; název webu a doménu dodá PO později.
 - Canarex o webu ví a souhlasí. Kontaktní osoba pro zájemce je zatím Robert (poptávky jdou jemu).
@@ -44,7 +60,7 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Dávky
 
-**Dávka 1 (2026-12-14, připravena, čeká na schválení PO):** základ webu a nabídky. 24 úkolů T01-01 až T01-24, všechny
+**Dávka 1 (2026-12-14, schválena a spuštěna PO 20:42):** základ webu a nabídky. 24 úkolů T01-01 až T01-24, všechny
 s přesným kódem od Clauda (PLAYBOOK B3: bezpečnost, HTML výstup hlídaný testem, převzaté soubory z RSH).
 Řetězy: PHP T01-01 → 02 → 03 → 04 → 05 a T01-01 → 06 → 07; vzhled T01-13 → 14 → … → 21; ostatní nezávislé.
 Testy `tests/davka-01/` (+ `integrace.test.mjs` jen v celých testech), pomocníci `tests/helpers/`, uložené odpovědi

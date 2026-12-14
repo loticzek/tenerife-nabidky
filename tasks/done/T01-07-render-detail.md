@@ -107,3 +107,17 @@ function tn_nenalezeno_html(): string
         . '<p><a class="tlacitko" href="./">Zobrazit všechny nabídky</a></p></div>';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:46:13
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T01-07
+- základ: task/T01-06
+- commit: eda1b3e417919611b0dd3841ff69232c4b05fd7f
+- změněné soubory: public/lib/render-detail.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

@@ -145,3 +145,17 @@ function tn_dotaz(array $p, array $zmena = []): string
     return $dotaz === [] ? '' : '?' . http_build_query($dotaz, '', '&', PHP_QUERY_RFC3986);
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:44:07
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.7
+- větev: task/T01-02
+- základ: task/T01-01
+- commit: b3677b8d7212d965dc48490c037d388ff1a2a33b
+- změněné soubory: public/lib/nabidky-filtr.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

@@ -35,3 +35,17 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   <div class="wrap vypis">%%TN_VYPIS%%</div>
 </BaseLayout>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:52:17
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T01-19
+- základ: task/T01-18
+- commit: f2880256303d7f65fa1c31170b0fe970c5016ea0
+- změněné soubory: src/pages/sablony/vypis.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

@@ -139,3 +139,17 @@ function tn_detail(array $l): ?array
     ];
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:47:52
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.8
+- větev: task/T01-09
+- základ: main
+- commit: 63622d04ef5f97253e1bfd3ced734dd4085e584c
+- změněné soubory: public/lib/nabidky-model.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

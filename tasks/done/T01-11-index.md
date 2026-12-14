@@ -34,3 +34,17 @@ if ($polozky === null) {
 }
 echo tn_sablona(__DIR__ . '/sablony/vypis/index.html', [], ['VYPIS' => tn_vypis_html($polozky, tn_parametry($_GET))]);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:48:27
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.3
+- větev: task/T01-11
+- základ: main
+- commit: 4300d001f63801cc502c125327808c94a910a65d
+- změněné soubory: public/index.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

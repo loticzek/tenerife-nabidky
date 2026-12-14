@@ -22,3 +22,17 @@ await build({
   root: process.cwd()
 });
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:53:37
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.2
+- větev: task/T01-23
+- základ: main
+- commit: 91e7801fe670ac426700377aa2aed4a97e368ed1
+- změněné soubory: scripts/build-staging.mjs
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

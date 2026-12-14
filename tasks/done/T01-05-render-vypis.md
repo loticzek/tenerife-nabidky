@@ -66,3 +66,17 @@ function tn_strankovani_html(array $stranka, array $p): string
     return $html . '</ul></nav>';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:45:16
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T01-05
+- základ: task/T01-04
+- commit: 85413180c91954198e2df194202521fa769f0db7
+- změněné soubory: public/lib/render-vypis.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

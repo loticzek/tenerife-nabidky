@@ -206,3 +206,17 @@ function tn_nabidka_surova(int $index, ?int $ted = null): ?array
     return tn_mezipamet('detail-' . $index, $ted ?? time(), fn () => tn_stahni_detail($index));
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:47:06
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.9
+- větev: task/T01-08
+- základ: main
+- commit: 031c1b8d6bdb02d60668941b01890e185caf640d
+- změněné soubory: public/lib/canarex-data.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

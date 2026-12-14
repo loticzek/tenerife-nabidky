@@ -40,3 +40,17 @@ $titulek = $detail['titulek'] !== '' ? $detail['titulek'] : 'Nabídka ' . $detai
 $popis = implode(' · ', array_filter([tn_cena($detail['cena']), tn_misto_text($detail), tn_parametry_text($detail)]));
 echo tn_sablona($sablona, ['TITULEK' => $titulek, 'POPIS' => $popis, 'OBRAZEK' => $detail['foto']], ['DETAIL' => tn_detail_html($detail)]);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-14 20:48:44
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.3
+- větev: task/T01-12
+- základ: main
+- commit: 6118a7a280dfa24c95a2ea5c04d5a320269da085
+- změněné soubory: public/nabidka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)
