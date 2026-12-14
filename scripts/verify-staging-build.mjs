@@ -25,7 +25,18 @@ if (robots !== 'User-agent: *\nDisallow: /\n') {
   throw new Error('Staging robots.txt musí zakázat procházení.');
 }
 
-for (const soubor of ['dist/index.php', 'dist/nabidka.php', 'dist/lib/canarex-data.php']) {
+// Dávka 2: šablony varianty REMAX West a místo pro lištu „Varianta vzhledu“ ve všech čtyřech šablonách.
+const [vypisRemax, detailRemax] = await Promise.all([
+  readFile('dist/sablony/vypis-remax/index.html', 'utf8'),
+  readFile('dist/sablony/detail-remax/index.html', 'utf8')
+]);
+for (const [nazev, html, misto] of [['vypis', vypis, '%%TN_VYPIS%%'], ['detail', detail, '%%TN_DETAIL%%'], ['vypis-remax', vypisRemax, '%%TN_VYPIS%%'], ['detail-remax', detailRemax, '%%TN_DETAIL%%']]) {
+  if (!html.includes('name="robots" content="noindex,nofollow"') || !html.includes(misto) || !html.includes('%%TN_PREPINAC%%')) {
+    throw new Error(`Šablona ${nazev}: chybí noindex,nofollow, ${misto} nebo %%TN_PREPINAC%%.`);
+  }
+}
+
+for (const soubor of ['dist/index.php', 'dist/nabidka.php', 'dist/lib/canarex-data.php', 'dist/lib/varianta.php', 'dist/lib/render-remax-vypis.php']) {
   await access(soubor);
 }
 
