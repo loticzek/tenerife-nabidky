@@ -7,11 +7,11 @@ start = 'set "TN_CANAREX_FIXTURE=%CD%\tests\fixtures\canarex" && set "TN_DATA_DI
 start_timeout = 120
 ignorovat = ["media.canarexreal.com"]
 
-# 1) Výpis: úvod, filtry, karty (štítky velkými písmeny, proto se hlídají prvky, ne text); po zaškrtnutí „Zobrazit i prodané“ a odeslání jsou vidět i prodané.
+# 1) Výpis ve variantě Claude (výchozí, Robert osobně, dávka 2): úvod, filtry, karty (štítky velkými písmeny, proto se hlídají prvky, ne text); po zaškrtnutí „Zobrazit i prodané“ a odeslání jsou vidět i prodané.
 [[page]]
 path = "/"
 expect = ["h1", "header.site-header", "footer#kontakt", "form#filtry", ".vypis-mrizka .karta", ".karta--rezervovano .karta-stitek"]
-text = ["Nemovitosti na Tenerife", "Zobrazit nabídky", "Nabídky nemovitostí na Tenerife ve spolupráci s CanarexReal."]
+text = ["Nemovitosti na Tenerife", "Robert Benoni", "Zobrazit nabídky", "Nabídky nemovitostí na Tenerife ve spolupráci s CanarexReal.", "Varianta vzhledu:"]
 click = ["#filtr-prodane", "form#filtry button[type=submit]"]
 expect_after = [".karta--prodano .karta-stitek", "#filtr-prodane:checked"]
 
@@ -20,3 +20,19 @@ expect_after = [".karta--prodano .karta-stitek", "#filtr-prodane:checked"]
 path = "/nabidka.php?id=260244"
 expect = ["h1", ".galerie img", ".detail-popis p", ".detail-vybaveni li", ".detail-zajem a.tlacitko"]
 text = ["Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago", "Máte o tuto nemovitost zájem?", "Číslo nabídky: 260244", "← Všechny nabídky"]
+
+# 3) Dávka 2: výpis ve variantě REMAX West (věrná kopie remax-west.cz). Každá stránka smoke má vlastní prohlížeč (bez cookie),
+# proto se varianta volí v adrese. Texty tlačítek a záložek jsou velkými písmeny (CSS), proto se hlídají prvky.
+# Klik na lokalitu (první abecedně: Adeje) a Hledat: zůstane zaškrtnutá a objeví se zrušení filtru.
+[[page]]
+path = "/?varianta=remax"
+expect = ["nav.prepinac", "body.rw", "header.rw-hlavicka", "h1.rw-nadpis", "details.rw-filtr[open]", "form#rw-filtr", ".rw-razeni-zalozky .rw-aktivni", ".rw-karty .rw-karta", ".rw-stitky", "footer.rw-paticka"]
+text = ["Nabídka nemovitostí", "Skrýt podrobný filtr", "Typ nabídky", "Lokalita", "Další parametry", "Puerto de Santiago", "Nabídky nemovitostí na Tenerife ve spolupráci s CanarexReal."]
+click = [".rw-lokality .rw-check:first-child label", "form#rw-filtr button[type=submit]"]
+expect_after = ["input[name='lokalita[]'][value='Adeje']:checked", ".rw-zrusit", ".rw-karty .rw-karta"]
+
+# 4) Dávka 2: detail ve variantě REMAX West (hlavička a patička REMAX, obsah detailu stejný).
+[[page]]
+path = "/nabidka.php?id=260244&varianta=remax"
+expect = ["nav.prepinac", "body.rw", "header.rw-hlavicka", ".rw-drobecky", "h1", ".galerie img", ".detail-zajem a.tlacitko", "footer.rw-paticka"]
+text = ["Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago", "Detail nabídky", "Číslo nabídky: 260244"]

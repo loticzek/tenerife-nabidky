@@ -12,9 +12,9 @@ describe('nabidka.php', () => {
     expect(src).toContain("preg_match('/^[1-9]\\d{0,8}$/', $id)");
     expect(src).toContain('tn_nabidka_surova((int) $id)');
     expect(src).toContain('http_response_code(404);');
-    expect(src).toContain("__DIR__ . '/sablony/detail/index.html'");
+    expect(src).toContain("'/sablony/detail/index.html'");
     expect(src).toMatch(/'TITULEK' => \$titulek, 'POPIS' => \$popis, 'OBRAZEK' => \$detail\['foto'\]/);
-    expect(src).toContain("['DETAIL' => tn_detail_html($detail)]");
+    expect(src).toContain("['DETAIL' => tn_detail_html($detail)");
     if (phpAvailable) expect(lintPhp(publicFile('nabidka.php'))).toBeNull();
   });
 });

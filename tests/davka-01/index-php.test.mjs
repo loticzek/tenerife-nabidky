@@ -9,7 +9,8 @@ describe('index.php', () => {
     for (const f of ['canarex-data.php', 'nabidky-model.php', 'nabidky-filtr.php', 'render-vypis.php', 'sablona.php']) {
       expect(src).toContain(`require_once __DIR__ . '/lib/${f}';`);
     }
-    expect(src).toContain("tn_sablona(__DIR__ . '/sablony/vypis/index.html', [], ['VYPIS' => tn_vypis_html($polozky, tn_parametry($_GET))])");
+    expect(src).toContain("'/sablony/vypis/index.html'");
+    expect(src).toContain('tn_vypis_html($polozky, ');
     expect(src).toContain("array_map('tn_polozka', $surove)");
     expect(src).toContain('http_response_code(503);');
     expect(src).toContain("header('Content-Type: text/html; charset=utf-8');");

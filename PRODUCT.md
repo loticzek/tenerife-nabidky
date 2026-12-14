@@ -17,14 +17,16 @@ nikdo ručně neaktualizuje: nové a prodané nabídky se projeví do týdne bez
 
 | Část | Dávka | Stav |
 |---|---|---|
-| Výpis nabídek s filtry (typ, lokalita, cena od–do, ložnice, řazení, „Zobrazit i prodané“) a stránkováním | 1 | připraveno |
-| Detail nabídky: galerie, popis, parametry, vybavení, odkaz pro sdílení s fotkou, kontakt na Roberta (zatím e-mail) | 1 | připraveno |
-| Kostra a vzhled převzaté z RSH (brand REMAX West, hlavička, patička, 404, staging build) | 1 | připraveno |
-| Mapa nabídek (výpis i detail) | 2 | plán |
-| Kontaktní formulář u nabídky + upozornění e-mailem Robertovi, stránka o ochraně údajů (převzato z RSH) | 2 | plán |
-| Nasazovací sada: staging FORPSI `staging.martinkosar.cz/tenerife-nabidky/` (.htaccess/web.config, CSP pro fotky Canarex) | 2 | plán |
-| Správa kontaktů (převzato z RSH) | 3 | plán |
-| Ostrý web na Active24 na doméně od Roberta, sitemap nabídek | 3+ | čeká na doménu |
+| Výpis nabídek s filtry (typ, lokalita, cena od–do, ložnice, řazení, „Zobrazit i prodané“) a stránkováním | 1 | hotovo |
+| Detail nabídky: galerie, popis, parametry, vybavení, odkaz pro sdílení s fotkou, kontakt na Roberta (zatím e-mail) | 1 | hotovo |
+| Kostra a vzhled převzaté z RSH (brand REMAX West, hlavička, patička, 404, staging build) | 1 | hotovo |
+| Dvě varianty vzhledu s přepínačem, Robert vybere: „REMAX West“ (věrná kopie výpisu remax-west.cz) a „Claude“ (dávka 1, za Roberta osobně) | 2 | připraveno |
+| Mapa nabídek (výpis i detail) | 3 | plán |
+| Kontaktní formulář u nabídky + upozornění e-mailem Robertovi, stránka o ochraně údajů (převzato z RSH) | 3 | plán |
+| Nasazovací sada: staging FORPSI `staging.martinkosar.cz/tenerife-nabidky/` (.htaccess/web.config, CSP pro fotky Canarex) | 3 | plán |
+| Po výběru varianty: odstranit přepínač a nevybranou variantu (u REMAX West i věrná kopie detailu) | 3 | plán |
+| Správa kontaktů (převzato z RSH) | 4 | plán |
+| Ostrý web na Active24 na doméně od Roberta, sitemap nabídek | 4+ | čeká na doménu |
 
 ## Mimo rozsah (teď)
 

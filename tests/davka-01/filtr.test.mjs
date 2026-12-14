@@ -29,11 +29,12 @@ describe('nabidky-filtr.php – zdroj', () => {
 
 describe.skipIf(!phpAvailable)('nabidky-filtr.php – chování', () => {
   it('výchozí parametry a zahození neplatných hodnot', () => {
-    const vychozi = { typ: '', lokalita: '', cena_od: 0, cena_do: 0, loznice: 0, prodane: false, razeni: 'nejnovejsi', strana: 1 };
+    // Dávka 2: klíč lokality (víc lokalit najednou, varianta REMAX West).
+    const vychozi = { typ: '', lokalita: '', lokality: [], cena_od: 0, cena_do: 0, loznice: 0, prodane: false, razeni: 'nejnovejsi', strana: 1 };
     expect(call(P({}))).toEqual(vychozi);
     expect(call(P({ typ: ['x'], cena_od: '12abc', loznice: '9', razeni: 'drop table', strana: '-3', prodane: 'ano', lokalita: 'x'.repeat(61) }))).toEqual({ ...vychozi, loznice: 5 });
     expect(call(P({ typ: ' Vila ', cena_od: '200 000', cena_do: '450000', loznice: '2', prodane: '1', razeni: 'cena-sestupne', strana: '3' }))).toEqual({
-      typ: 'Vila', lokalita: '', cena_od: 200000, cena_do: 450000, loznice: 2, prodane: true, razeni: 'cena-sestupne', strana: 3
+      typ: 'Vila', lokalita: '', lokality: [], cena_od: 200000, cena_do: 450000, loznice: 2, prodane: true, razeni: 'cena-sestupne', strana: 3
     });
   });
 

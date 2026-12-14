@@ -32,6 +32,31 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
   dodá doménu. Postup práce jako RSH (ATLAS runner, dávky, B2, nasazení ikonou PO).
 - Z RSH převzít kód a konfiguraci (kostra, formulář, správa kontaktů, nasazení, testy), ne kvíz a náborové texty.
 
+**2026-12-14 noc — dávka 2 (návrh Clauda podle požadavku PO z 20:54, „Běžná dávka“)**
+- Přepínač variant: `?varianta=claude|remax` v adrese, volba se pamatuje v cookie `tn_varianta` (180 dní, HttpOnly,
+  SameSite=Lax, `Vary: Cookie`), výchozí je Claude. Lišta „Varianta vzhledu: Claude | REMAX West“ je nad hlavičkou
+  výpisu i detailu obou variant (PHP, místo `%%TN_PREPINAC%%`), zachová filtry a číslo nabídky. Po výběru Robertem se
+  lišta i nevybraná varianta odstraní.
+- **Varianta REMAX West** = věrná kopie výpisu z podkladů (`_podklady/remax-west`, hodnoty z jejich CSS: modrá #0c284b,
+  červená #ff1100, Montserrat, šířka 1400 px, karty 3 vedle sebe se štítkem a bílým rámečkem přes fotku). Bez
+  JavaScriptu: „Skrýt podrobný filtr“ a „Další parametry“ přes `details`, menu na mobilu zaškrtávátkem, „Zobrazit další“
+  = strana N ukáže prvních N × 12 nabídek a skočí na první novou. Data do jejich filtrů: Typ nabídky = Prodej / Prodej
+  i prodané, Lokalita = zaškrtávátka (nově víc lokalit najednou, `lokalita[]`), Další parametry = cena od–do a ložnice.
+  Řazení „od nejstarší“ přibylo i ve variantě Claude.
+- Detail ve variantě REMAX West má hlavičku a patičku REMAX West, obsah stejný jako Claude; věrnou kopii detailu
+  (podklad je v `_podklady`) až když Robert vybere REMAX West.
+- Odchylky od remax-west.cz (k potvrzení PO): pozadí panelu filtrů bez obrázku města (`bg-filter.webp` není
+  v podkladech); patička bez telefonů (kontakt beze změny); adresa kanceláře z RSH (nám. Karla IV. 157, Nejdek), jejich
+  web uvádí Karlovarská 288, Chodov; místo „Webové stránky vytvořilo Poski.com“ provozovatel BeDeko; bez Google
+  Překladače; menu a odkazy patičky vedou na remax-west.cz.
+- Logo REMAX West ve variantě REMAX: SVG z jejich stránky v `data/brand/remax-logo.svg`. Build ho vloží jako `data:` URL,
+  při nasazení musí CSP mít `img-src 'self' data: https://media.canarexreal.com`.
+- **Varianta Claude za Roberta osobně:** hlavička „Robert Benoni / Nemovitosti na Tenerife“, patička Robert Benoni,
+  west@re-max.cz a věta o CanarexReal; bez loga, adresy a provozovatele REMAX West. Údaje provozovatele webu doplnit,
+  až PO rozhodne, pod kým web poběží.
+- Testy dávky 1 upravené jen tam, kde dávka 2 mění chování (hlavička, patička, titulek výpisu, index/nabidka.php,
+  `tn_parametry` má klíč `lokality`); REMAX prvky hlídá `tests/davka-02`.
+
 ## Technická rozhodnutí (Claude, 2026-12-14)
 
 - **Architektura:** Astro staví vzhled a šablony (`src/pages/sablony/`), PHP do nich vkládá výpis a detail
@@ -60,6 +85,14 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Dávky
 
+**Dávka 2 (2026-12-14, připravena, čeká na schválení PO):** varianta REMAX West (věrná kopie) + přepínač, varianta
+Claude za Roberta osobně. 21 úkolů T02-01 až T02-21, všechny s přesným kódem od Clauda (HTML výstup hlídaný testem,
+vizuální CSS). Řetězy: PHP T02-01 → 02 → 03 → 04; vzhled Claude T02-09 → 12 a T02-09 → 13; REMAX T02-16 → 17 → 18 →
+19 a T02-18 → 20; ostatní nezávislé. Testy `tests/davka-02/` (+ `integrace-varianty.test.mjs` jen v celých testech),
+`smoke.toml` doplněn o 2 stránky REMAX West. Redcheck (skutečný `runner.py`, Linux) 21/21 červených, bez nálezů lintu;
+vzorové řešení: akceptace 21/21 zelených, po sloučení 121 testů, `astro check` 0 chyb, staging build + verify OK,
+smoke 4/4. Mapa, formulář a nasazení se posouvají do dávky 3.
+
 **Dávka 1 (2026-12-14, schválena a spuštěna PO 20:42):** základ webu a nabídky. 24 úkolů T01-01 až T01-24, všechny
 s přesným kódem od Clauda (PLAYBOOK B3: bezpečnost, HTML výstup hlídaný testem, převzaté soubory z RSH).
 Řetězy: PHP T01-01 → 02 → 03 → 04 → 05 a T01-01 → 06 → 07; vzhled T01-13 → 14 → … → 21; ostatní nezávislé.
@@ -67,3 +100,5 @@ Testy `tests/davka-01/` (+ `integrace.test.mjs` jen v celých testech), pomocní
 API `tests/fixtures/canarex/` (16 nabídek, 3 detaily). Redcheck (skutečný `runner.py`, Linux) 24/24 červených, bez
 nálezů lintu. Vzorové řešení úkol po úkolu na své větvi 24/24 zelených; po sloučení 77 testů, `astro check` 0 chyb,
 staging build + verify OK, smoke 2/2 (Linux, `smoke.toml` pro Windows spouští build + `php -S` s uloženými daty).
+Výsledek běhu 20:56: 24/24 hotovo napoprvé, zelená, B2 sloučeno a odesláno. Pre-review 2 nálezy u T01-09
+(přejmenovaná konstanta, prefix adresy fotek s lomítkem) jsou falešné: kód je konzistentní a testy prošly.
