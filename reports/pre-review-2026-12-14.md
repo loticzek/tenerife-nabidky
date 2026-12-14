@@ -305,3 +305,264 @@ BEZ NÁLEZŇů
 
 </details>
 
+## Běh 2026-12-14 22:35:44 — zelená, pre-review (gpt-oss:20b) našel 1 (jen informace)
+
+### T02-01 Víc lokalit najednou a řazení od nejstarší (nabidky-filtr.php) (4.9 min)
+
+- bez nálezů
+- php -l bez chyb: public/lib/nabidky-filtr.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-02 Panel filtrů a řazení ve variantě REMAX West (render-remax-filtry.php, nový) (0.3 min)
+
+- bez nálezů
+- php -l bez chyb: public/lib/render-remax-filtry.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-03 Karta nabídky ve variantě REMAX West (render-remax-karta.php, nový) (0.1 min)
+
+- bez nálezů
+- php -l bez chyb: public/lib/render-remax-karta.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-04 Výpis ve variantě REMAX West se „Zobrazit další“ (render-remax-vypis.php, nový) (0.1 min)
+
+- NÁLEZ: public/lib/render-remax-vypis.php: Chybí `require_once __DIR__ . '/render-remax-razeni.php';` (nebo jiný soubor, kde je definována funkce `tn_remax_razeni_html`). Funkce `tn_remax_razeni_html` je volána, ale není nikde zahrnuta, což způsobí chybu „Call to undefined function tn_remax_razeni_html()“.
+- php -l bez chyb: public/lib/render-remax-vypis.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+NÁLEZ: public/lib/render-remax-vypis.php: Chybí `require_once __DIR__ . '/render-remax-razeni.php';` (nebo jiný soubor, kde je definována funkce `tn_remax_razeni_html`). Funkce `tn_remax_razeni_html` je volána, ale není nikde zahrnuta, což způsobí chybu „Call to undefined function tn_remax_razeni_html()“.
+```
+
+</details>
+
+### T02-05 Volba varianty vzhledu a lišta s přepínačem (varianta.php, nový) (0.1 min)
+
+- bez nálezů
+- php -l bez chyb: public/lib/varianta.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-06 Úvodní stránka podle zvolené varianty (index.php) (0.0 min)
+
+- bez nálezů
+- php -l bez chyb: public/index.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-07 Detail nabídky podle zvolené varianty (nabidka.php) (0.1 min)
+
+- bez nálezů
+- php -l bez chyb: public/nabidka.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇ
+```
+
+</details>
+
+### T02-08 Vzhled lišty „Varianta vzhledu“ (prepinac.css, nový) (0.2 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-09 Místo pro lištu „Varianta vzhledu“ (BaseLayout.astro) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-10 Hlavička za Roberta osobně (SiteHeader.astro) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T02-11 Patička za Roberta osobně (SiteFooter.astro) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T02-12 Titulek výpisu za Roberta a místo pro lištu (sablony/vypis.astro) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T02-13 Místo pro lištu v detailu (sablony/detail.astro) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T02-14 Vzhled REMAX West: hlavička, patička, tlačítko (remax.css, nový) (0.3 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T02-15 Vzhled výpisu REMAX West (remax-vypis.css, nový) (0.2 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T02-16 Hlavička REMAX West (RemaxHeader.astro, nový) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-17 Patička REMAX West (RemaxFooter.astro, nový) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T02-18 Kostra stránky REMAX West (RemaxLayout.astro, nový) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-19 Šablona výpisu REMAX West (sablony/vypis-remax.astro, nový) (0.0 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T02-20 Šablona detailu REMAX West (sablony/detail-remax.astro, nový) (0.0 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T02-21 Kontrola stagingového buildu i pro variantu REMAX West (verify-staging-build.mjs) (0.1 min)
+
+- bez nálezů
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
