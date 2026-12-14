@@ -1,0 +1,40 @@
+---
+// Převzato z realitnisuperhrdina a upraveno na společnou kostru (BaseLayout).
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const home = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="Stránka nenalezena | Nemovitosti na Tenerife" noindex>
+  <div class="wrap chyba">
+    <p class="chyba-kod">Chyba 404</p>
+    <h1>Tuhle stránku jsme nenašli.</h1>
+    <p>Odkaz je možná starý nebo neúplný. Všechny aktuální nabídky najdete na úvodní stránce.</p>
+    <a class="tlacitko" href={home}>Zobrazit nabídky</a>
+  </div>
+</BaseLayout>
+
+<style>
+  .chyba {
+    max-width: 40rem;
+    padding-top: clamp(3rem, 10vw, 6rem);
+    padding-bottom: clamp(3rem, 10vw, 6rem);
+  }
+
+  .chyba-kod {
+    margin: 0 0 1rem;
+    color: var(--accent-red);
+    font-weight: 600;
+  }
+
+  h1 {
+    margin: 0 0 1rem;
+    font-size: clamp(2rem, 6vw, 3rem);
+    line-height: 1.1;
+  }
+
+  p {
+    margin: 0 0 1.5rem;
+    color: var(--muted);
+  }
+</style>
