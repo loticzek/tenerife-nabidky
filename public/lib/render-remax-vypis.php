@@ -7,6 +7,7 @@ require_once __DIR__ . '/format.php';
 require_once __DIR__ . '/nabidky-filtr.php';
 require_once __DIR__ . '/render-remax-karta.php';
 require_once __DIR__ . '/render-remax-filtry.php';
+require_once __DIR__ . '/render-mapa.php';
 
 /** $polozky = všechny položky z tn_polozka, nebo null, když data nejsou k dispozici. $p = tn_parametry(). */
 function tn_remax_vypis_html(?array $polozky, array $p): string
@@ -24,6 +25,7 @@ function tn_remax_vypis_html(?array $polozky, array $p): string
     }
     $stran = (int) ceil(count($vysledky) / TN_NA_STRANU);
     $strana = min($p['strana'], $stran);
+    $html .= tn_mapa_vypis_html($vysledky);
     $html .= '<div class="rw-karty">';
     foreach (array_slice($vysledky, 0, $strana * TN_NA_STRANU) as $i => $n) {
         $html .= tn_remax_karta($n, $i > 0 && $i % TN_NA_STRANU === 0 ? 'nabidka-' . ($i + 1) : '');
