@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/format.php';
 require_once __DIR__ . '/prosemirror.php';
-
-const TN_KONTAKT_EMAIL = 'west@re-max.cz';
+require_once __DIR__ . '/render-poptavka.php';
+require_once __DIR__ . '/render-mapa.php';
 const TN_STAVY_DETAIL = ['na-prodej' => 'Na prodej', 'rezervovano' => 'Rezervováno', 'prodano' => 'Prodáno'];
 
-/** $d = tn_detail(). */
-function tn_detail_html(array $d): string
+/** $d = tn_detail(); $ted = čas zobrazení formuláře; $poptavka = výsledek odeslání z adresy (tn_poptavka_vysledek). */
+function tn_detail_html(array $d, ?int $ted = null, string $poptavka = ''): string
 {
     $id = (int) $d['id'];
     $titulek = $d['titulek'] !== '' ? $d['titulek'] : 'Nabídka ' . $id;
@@ -46,12 +46,8 @@ function tn_detail_html(array $d): string
         }
         $html .= '</ul></section>';
     }
-    $predmet = rawurlencode('Zájem o nabídku ' . $id);
-    $html .= '<aside class="detail-zajem" id="zajem" aria-labelledby="zajem-nadpis">';
-    $html .= '<h2 id="zajem-nadpis">Máte o tuto nemovitost zájem?</h2>';
-    $html .= '<p>Napište Robertovi, rád vám řekne víc a domluví prohlídku. Uveďte číslo nabídky ' . $id . '.</p>';
-    $html .= '<p><a class="tlacitko" href="mailto:' . TN_KONTAKT_EMAIL . '?subject=' . tn_e($predmet) . '">Napsat Robertovi</a></p>';
-    $html .= '</aside>';
+    $html .= tn_mapa_detail_html($d);
+    $html .= tn_poptavka_html($id, $ted ?? time(), $poptavka);
     $html .= '<p class="detail-cislo">Číslo nabídky: ' . $id . '</p>';
     return $html . '</article>';
 }
