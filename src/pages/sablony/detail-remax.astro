@@ -1,9 +1,9 @@
 ---
-// Šablona detailu nabídky ve variantě REMAX West: hlavička a patička jako remax-west.cz, obsah detailu stejný jako ve
-// variantě Claude. Místa %%TN_TITULEK%%, %%TN_POPIS%%, %%TN_OBRAZEK%% a %%TN_DETAIL%% vyplní public/nabidka.php.
+// Šablona detailu nabídky ve variantě REMAX West (věrná kopie detailu remax-west.cz, HTML v lib/render-remax-detail.php).
+// Místa %%TN_TITULEK%%, %%TN_POPIS%%, %%TN_OBRAZEK%% a %%TN_DETAIL%% vyplní public/nabidka.php.
 import RemaxLayout from '../../layouts/RemaxLayout.astro';
 ---
 
-<RemaxLayout title="%%TN_TITULEK%% | REMAX West" description="%%TN_POPIS%%" image="%%TN_OBRAZEK%%" drobecek="Detail nabídky">
-  <div class="wrap detail-obal rw-detail">%%TN_DETAIL%%</div>
+<RemaxLayout title="%%TN_TITULEK%% | REMAX West" description="%%TN_POPIS%%" image="%%TN_OBRAZEK%%" drobecek="%%TN_TITULEK%%">
+  <div class="rw-detail">%%TN_DETAIL%%</div>
 </RemaxLayout>
