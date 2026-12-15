@@ -1,6 +1,8 @@
 ---
 // Převzato z realitnisuperhrdina a upraveno: varianta Claude vystupuje za Roberta osobně (bez loga a údajů kanceláře
-// REMAX West), kontakt zatím e-mail kanceláře, věta o CanarexReal; bez lišty cookies (web zatím nesbírá osobní údaje).
+// REMAX West), kontakt zatím e-mail kanceláře, věta o CanarexReal, provozovatel webu a odkaz na ochranu osobních údajů.
+// Bez lišty cookies: web používá jen nezbytnou cookie s volbou varianty vzhledu.
+const home = import.meta.env.BASE_URL;
 ---
 
 <footer class="site-footer" id="kontakt">
@@ -11,6 +13,9 @@
       <a href="mailto:west@re-max.cz">west@re-max.cz</a>
     </address>
     <p class="footer-partner">Nabídky nemovitostí na Tenerife ve spolupráci s CanarexReal.</p>
+    <p class="footer-provozovatel">
+      Provozovatel webu: BeDeko s.r.o., IČ 28703456 · <a href={`${home}ochrana-osobnich-udaju/`}>Ochrana osobních údajů</a>
+    </p>
   </div>
 </footer>
 
@@ -47,6 +52,16 @@
   .footer-partner {
     margin: 1rem 0 0;
     font-weight: 600;
+  }
+
+  .footer-provozovatel {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+
+  .footer-provozovatel a {
+    color: var(--ink);
   }
 
 </style>
