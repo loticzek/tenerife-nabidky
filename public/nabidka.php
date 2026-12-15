@@ -5,6 +5,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/lib/canarex-data.php';
 require_once __DIR__ . '/lib/nabidky-model.php';
 require_once __DIR__ . '/lib/render-detail.php';
+require_once __DIR__ . '/lib/render-poptavka.php';
 require_once __DIR__ . '/lib/sablona.php';
 require_once __DIR__ . '/lib/varianta.php';
 
@@ -27,4 +28,4 @@ if ($detail === null) {
 
 $titulek = $detail['titulek'] !== '' ? $detail['titulek'] : 'Nabídka ' . $detail['id'];
 $popis = implode(' · ', array_filter([tn_cena($detail['cena']), tn_misto_text($detail), tn_parametry_text($detail)]));
-echo tn_sablona($sablona, ['TITULEK' => $titulek, 'POPIS' => $popis, 'OBRAZEK' => $detail['foto']], ['DETAIL' => tn_detail_html($detail), 'PREPINAC' => $prepinac]);
+echo tn_sablona($sablona, ['TITULEK' => $titulek, 'POPIS' => $popis, 'OBRAZEK' => $detail['foto']], ['DETAIL' => tn_detail_html($detail, time(), tn_poptavka_vysledek($_GET['poptavka'] ?? null)), 'PREPINAC' => $prepinac]);
