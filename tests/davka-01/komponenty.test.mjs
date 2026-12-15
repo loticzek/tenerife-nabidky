@@ -16,13 +16,11 @@ describe('SiteHeader.astro', () => {
 });
 
 describe('SiteFooter.astro', () => {
-  it('kotva #kontakt, e-mail a věta o CanarexReal', () => {
+  it('kotva #kontakt a e-mail', () => {
     const src = readSource('src/components/SiteFooter.astro');
     expect(src).toContain('<footer class="site-footer" id="kontakt">');
     const text = plainText(src.replace(/<style>[\s\S]*<\/style>/, '').replace(/^---[\s\S]*?---/, ''));
-    for (const t of ['west@re-max.cz', 'Nabídky nemovitostí na Tenerife ve spolupráci s CanarexReal.']) {
-      expect(text).toContain(t);
-    }
+    expect(text).toContain('west@re-max.cz');
     expect(src).toContain('<a href="mailto:west@re-max.cz">west@re-max.cz</a>');
     // Dávka 3: odkaz na ochranu osobních údajů (poptávkový formulář); lišta cookies dál ne.
     expect(src).not.toMatch(/data-consent-open/);

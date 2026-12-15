@@ -10,7 +10,9 @@ Agent tento soubor nemění. Zadání úkolu má přednost; když si s tímto so
   Žádná Astro stránka nesmí vzniknout jako `dist/index.html` (přebila by `index.php`).
 - **PHP 8** (`public/`): `index.php` = výpis, `nabidka.php?id=<číslo>` = detail; knihovny v `public/lib/`:
   `canarex-data.php` (API Canarex + mezipaměť), `nabidky-model.php`, `nabidky-filtr.php`, `format.php`,
-  `prosemirror.php`, `render-*.php`, `sablona.php`.
+  `prosemirror.php`, `render-*.php`, `sablona.php`, `foto.php` (fotky s mezipamětí, vstup `public/foto.php`),
+  `bez-partnera.php`, `poptavka*.php`, `sprava*.php` (správa poptávek, vstup `public/sprava/index.php`).
+- **Partner se na webu neuvádí:** CanarexReal nesmí být v žádném textu ani adrese, kterou uvidí návštěvník (jen v kódu na serveru).
 - **Brand:** písmo a loga REMAX West jsou v `data/brand/` (převzato z RSH); Astro je importuje. Agent `data/` nemění.
 - **Testy:** Vitest v `tests/` (píše Claude). PHP testy spouštějí `php -r`; integrační test staví staging a pouští
   vestavěný server PHP nad `dist/` s uloženými odpověďmi API v `tests/fixtures/canarex/`.
@@ -24,7 +26,7 @@ Agent tento soubor nemění. Zadání úkolu má přednost; když si s tímto so
 - Když zadání obsahuje přesný obsah souboru, zapiš ho přesně, bez vlastních úprav a bez vysvětlujícího textu.
 - PHP: `declare(strict_types=1);`, funkce s předponou `tn_`, každý text z API nebo z adresy do HTML jen přes `tn_e()`
   (nebo `htmlspecialchars`). Bez rozšíření `mbstring` a `ctype` (na PC ani na hostingu nemusí být zapnuté).
-  Síť jen v `canarex-data.php`.
+  Síť jen v `canarex-data.php` a `lib/foto.php`.
 - Texty v UI česky, UTF-8, konce řádků LF. Žádná hesla, klíče ani osobní údaje v repozitáři.
 
 ## Kontroly

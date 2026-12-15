@@ -58,7 +58,7 @@ describe.skipIf(!phpAvailable)('stránky přes PHP', () => {
   }, 30_000);
 
   it('výpis: šablona vyplněná, 12 nabídek na prodej bez prodaných', async () => {
-    const { status, html } = await stranka(base, '/');
+    const { status, html } = await stranka(base, '/?varianta=claude');
     expect(status).toBe(200);
     expect(html).toContain('<h1 id="uvod-nadpis">Nemovitosti na Tenerife</h1>');
     expect(html).toContain('<form class="filtry" id="filtry"');
@@ -70,17 +70,17 @@ describe.skipIf(!phpAvailable)('stránky přes PHP', () => {
   });
 
   it('výpis s filtry: vily včetně prodaných', async () => {
-    const { html } = await stranka(base, '/?typ=Vila&prodane=1&razeni=cena-sestupne');
+    const { html } = await stranka(base, '/?varianta=claude&typ=Vila&prodane=1&razeni=cena-sestupne');
     expect(html).toContain('3 nabídky');
     expect(html.indexOf('nabidka.php?id=260207')).toBeLessThan(html.indexOf('nabidka.php?id=250330'));
     expect(html).toContain('karta--prodano');
   });
 
   it('detail: titulek, popis a obrázek v hlavičce, obsah z PHP', async () => {
-    const { status, html } = await stranka(base, '/nabidka.php?id=260244');
+    const { status, html } = await stranka(base, '/nabidka.php?id=260244&varianta=claude');
     expect(status).toBe(200);
     expect(html).toContain('<title>Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago | Nemovitosti na Tenerife</title>');
-    expect(html).toContain('<meta property="og:image" content="https://media.canarexreal.com/properties/260244/aa11906c-ae81-4984-9910-66c5a8a68f46.jpg"');
+    expect(html).toContain(`<meta property="og:image" content="${base}/foto.php?id=260244&amp;f=aa11906c-ae81-4984-9910-66c5a8a68f46.jpg"`);
     expect(html).toMatch(/<meta name="description" content="265 000 € · Apartmán · Puerto de Santiago · 76 m²/);
     expect(html).toContain('<h1>Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago</h1>');
     expect(html).toContain('<strong>Club La Mar</strong>');
@@ -89,13 +89,13 @@ describe.skipIf(!phpAvailable)('stránky přes PHP', () => {
   });
 
   it('prodaná nabídka má detail se štítkem', async () => {
-    const { status, html } = await stranka(base, '/nabidka.php?id=260173');
+    const { status, html } = await stranka(base, '/nabidka.php?id=260173&varianta=claude');
     expect(status).toBe(200);
     expect(html).toContain('<p class="detail-stav">Prodáno</p>');
   });
 
   it('neznámé nebo chybné číslo = 404', async () => {
-    for (const cesta of ['/nabidka.php?id=999999', '/nabidka.php?id=abc', '/nabidka.php', '/nabidka.php?id[]=1']) {
+    for (const cesta of ['/nabidka.php?varianta=claude&id=999999', '/nabidka.php?varianta=claude&id=abc', '/nabidka.php?varianta=claude', '/nabidka.php?varianta=claude&id[]=1']) {
       const { status, html } = await stranka(base, cesta);
       expect(status, cesta).toBe(404);
       expect(html).toContain('<h1>Nabídka nenalezena</h1>');

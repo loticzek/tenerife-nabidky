@@ -7,8 +7,8 @@ describe('nabidka.php – dávka 3', () => {
   it('načte render-poptavka.php a předá time() a tn_poptavka_vysledek($_GET[poptavka])', () => {
     const src = readSource('public/nabidka.php');
     expect(src).toContain("require_once __DIR__ . '/lib/render-poptavka.php';");
-    expect(src).toContain("tn_detail_html($detail, time(), tn_poptavka_vysledek($_GET['poptavka'] ?? null))");
-    expect(src).toContain("['DETAIL' => tn_nenalezeno_html(), 'PREPINAC' => $prepinac]");
+    expect(src).toContain("tn_poptavka_vysledek($_GET['poptavka'] ?? null)");
+    expect(src).toContain('tn_detail_html($detail, time(), ');
     if (phpAvailable) expect(lintPhp(publicFile('nabidka.php'))).toBeNull();
   });
 });

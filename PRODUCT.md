@@ -25,13 +25,14 @@ nikdo ručně neaktualizuje: nové a prodané nabídky se projeví do týdne bez
 | Poptávkový formulář u nabídky + upozornění e-mailem Robertovi, stránka o ochraně údajů (převzato z RSH) | 3 | připraveno |
 | Nasazovací sada: staging FORPSI `staging.martinkosar.cz/tenerife-nabidky/` (web.config, CSP pro fotky Canarex a mapu) | 3 | připraveno |
 | Po výběru varianty: odstranit přepínač a nevybranou variantu (u REMAX West i věrná kopie detailu) | po výběru Robertem | čeká |
-| Správa kontaktů (převzato z RSH) | 4 | plán |
+| Správa poptávek `/sprava/` (převzato z RSH) | 4 | připraveno |
+| Bez zmínek o CanarexReal, fotky přes náš server (`foto.php` s mezipamětí), REMAX West výchozí + věrná kopie detailu | 4 | připraveno |
 | Ostrý web na Active24 na doméně od Roberta, sitemap nabídek | 4+ | čeká na doménu |
 
 ## Mimo rozsah (teď)
 
 - Vlastní správa nabídek: zdrojem pravdy je Canarex, web nabídky jen zobrazuje.
-- Kopírování fotek na náš hosting (jen se svolením Canarex); fotky se načítají z `media.canarexreal.com`.
+
 - Jiné jazyky než čeština, přihlášení zájemců, oblíbené nabídky, platby.
 - Ceny v Kč (API má kurz, lze doplnit později).
 

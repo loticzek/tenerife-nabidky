@@ -51,8 +51,8 @@ describe.skipIf(!phpAvailable)('varianty vzhledu přes PHP', () => {
     base = await server({ TN_CANAREX_FIXTURE: fixtureDir(), TN_DATA_DIR: tempDir() });
   }, 30_000);
 
-  it('výchozí varianta Claude: Robert osobně, lišta s přepínačem, bez cookie', async () => {
-    const { status, html, cookie, vary } = await stranka(base, '/');
+  it('varianta Claude (uložená v cookie): Robert osobně, lišta s přepínačem', async () => {
+    const { status, html, cookie, vary } = await stranka(base, '/', 'tn_varianta=claude');
     expect(status).toBe(200);
     expect(html).toMatch(/<span class="brand-jmeno"[^>]*>Robert Benoni<\/span>/);
     expect(html).not.toContain('alt="REMAX West"');
@@ -90,8 +90,8 @@ describe.skipIf(!phpAvailable)('varianty vzhledu přes PHP', () => {
     const detail = await stranka(base, '/nabidka.php?id=260244', 'tn_varianta=remax');
     expect(detail.status).toBe(200);
     expect(detail.html).toContain('<title>Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago | REMAX West</title>');
-    expect(detail.html).toContain('<div class="wrap detail-obal rw-detail">');
-    expect(detail.html).toContain('Číslo nabídky: 260244');
+    expect(detail.html).toContain('<div class="rw-detail"><article class="rd">');
+    expect(detail.html).toContain('<dt>Číslo nabídky</dt><dd>260244</dd>');
     expect(detail.html).toContain('href="nabidka.php?id=260244&amp;varianta=claude"');
     const zpet = await stranka(base, '/?varianta=claude', 'tn_varianta=remax');
     expect(zpet.html).toMatch(/<span class="brand-jmeno"[^>]*>Robert Benoni<\/span>/);

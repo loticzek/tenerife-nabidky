@@ -33,7 +33,7 @@ describe.skipIf(!phpAvailable)('nabidky-model.php – chování', () => {
       obec: '',
       lat: 28.2347057,
       lng: -16.8414303,
-      foto: 'https://media.canarexreal.com/properties/260244/aa11906c-ae81-4984-9910-66c5a8a68f46.jpg',
+      foto: 'foto.php?id=260244&f=aa11906c-ae81-4984-9910-66c5a8a68f46.jpg',
       poradi: 256
     });
   });
@@ -51,8 +51,8 @@ describe.skipIf(!phpAvailable)('nabidky-model.php – chování', () => {
   });
 
   it('fotky jen z media.canarexreal.com, chybějící údaje nespadnou', () => {
-    expect(call(`tn_foto('https://evil.example/x.jpg')`)).toBe('');
-    expect(call(`tn_foto('https://media.canarexreal.com/a" onerror="x.jpg')`)).toBe('');
+    expect(call(`tn_foto('https://evil.example/x.jpg', 5)`)).toBe('');
+    expect(call(`tn_foto('https://media.canarexreal.com/a" onerror="x.jpg', 5)`)).toBe('');
     expect(call(`tn_polozka(['index' => '0'])`)).toBeNull();
     const prazdna = call(`tn_polozka(['index' => 5, 'cena_v_eur' => null, 'adresy' => null, 'obrazky' => []])`);
     expect(prazdna).toMatchObject({ id: 5, cena: null, lokalita: '', foto: '', lat: null, typ: '', titulek: '' });
@@ -72,7 +72,7 @@ describe.skipIf(!phpAvailable)('nabidky-model.php – chování', () => {
       ['poradi' => 0, 'url' => 'https://media.canarexreal.com/a.jpg'],
       ['poradi' => 1, 'url' => 'http://jinde.cz/b.jpg']
     ]])`);
-    expect(prehozene.fotky).toEqual(['https://media.canarexreal.com/a.jpg', 'https://media.canarexreal.com/c.jpg']);
+    expect(prehozene.fotky).toEqual(['foto.php?id=7&f=a.jpg', 'foto.php?id=7&f=c.jpg']);
     expect(prehozene.popis).toBeNull();
     expect(prehozene.vybaveni).toEqual([]);
   });

@@ -37,13 +37,12 @@ describe('SiteHeader Robert', () => {
 });
 
 describe('SiteFooter Robert', () => {
-  it('Robert Benoni, e-mail a CanarexReal; bez loga, adresy a provozovatele REMAX West', () => {
+  it('Robert Benoni a e-mail; bez loga, adresy a provozovatele REMAX West', () => {
     const src = readSource('src/components/SiteFooter.astro');
     expect(src).toContain('<footer class="site-footer" id="kontakt">');
     expect(src).toContain('<span class="footer-name">Robert Benoni</span>');
     expect(src).toContain('<a href="mailto:west@re-max.cz">west@re-max.cz</a>');
     const text = plainText(bezStylu(src));
-    expect(text).toContain('Nabídky nemovitostí na Tenerife ve spolupráci s CanarexReal.');
     // Dávka 3 (PO 2026-12-14 22:14): provozovatel webu BeDeko s.r.o. bez značky REMAX West.
     expect(text).not.toMatch(/REMAX West|Karla IV|samostatně vlastněna/);
     expect(src).not.toMatch(/remax-west-logo|footer-logo|footer-operator|footer-ownership/);

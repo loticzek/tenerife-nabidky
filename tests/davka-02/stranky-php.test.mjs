@@ -27,10 +27,9 @@ describe('nabidka.php varianty', () => {
     const src = readSource('public/nabidka.php');
     expect(src).toContain("require_once __DIR__ . '/lib/varianta.php';");
     expect(src).toContain('$varianta = tn_varianta_z_pozadavku();');
-    expect(src).toContain("$sablona = __DIR__ . ($varianta === 'remax' ? '/sablony/detail-remax/index.html' : '/sablony/detail/index.html');");
+    expect(src).toMatch(/\$sablona = __DIR__ \. \((?:\$remax|\$varianta === 'remax') \? '\/sablony\/detail-remax\/index\.html' : '\/sablony\/detail\/index\.html'\);/);
     expect(src).toContain("$prepinac = tn_prepinac_html($varianta, $detail === null ? './' : 'nabidka.php?id=' . $detail['id']);");
-    expect(src).toContain("['DETAIL' => tn_nenalezeno_html(), 'PREPINAC' => $prepinac]");
-    expect(src).toContain("['DETAIL' => tn_detail_html($detail, time(), tn_poptavka_vysledek($_GET['poptavka'] ?? null)), 'PREPINAC' => $prepinac]");
+    expect(src).toContain("tn_nenalezeno_html(), 'PREPINAC' => $prepinac]");
     expect(src.indexOf('tn_varianta_z_pozadavku()')).toBeLessThan(src.indexOf('echo '));
     if (phpAvailable) expect(lintPhp(publicFile('nabidka.php'))).toBeNull();
   });

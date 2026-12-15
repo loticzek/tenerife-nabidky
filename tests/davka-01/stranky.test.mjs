@@ -27,8 +27,8 @@ describe('sablony/detail.astro', () => {
 describe('404.astro', () => {
   it('na společné kostře, noindex, odkaz na nabídky', () => {
     const src = readSource('src/pages/404.astro');
-    expect(src).toContain("import BaseLayout from '../layouts/BaseLayout.astro';");
-    expect(src).toContain('<BaseLayout title="Stránka nenalezena | Nemovitosti na Tenerife" noindex>');
+    expect(src).toContain("import RemaxLayout from '../layouts/RemaxLayout.astro';");
+    expect(src).toContain('<RemaxLayout title="Stránka nenalezena | Nemovitosti na Tenerife" drobecek="Stránka nenalezena" noindex prepinac={false}>');
     expect(src).toContain('<h1>Tuhle stránku jsme nenašli.</h1>');
     expect(src).toMatch(/<a class="tlacitko" href=\{home\}>Zobrazit nabídky<\/a>/);
   });

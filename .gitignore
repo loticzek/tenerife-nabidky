@@ -16,3 +16,5 @@ tenerife-data/
 .smoke-data/
 # nastavení upozornění na poptávky (jen na serveru, nahrává nasazovací sada)
 public/lib/poptavka-config.php
+# správa poptávek: hashe hesel jen na serveru (nastavuje _nasazeni\Nastav-heslo-spravy.cmd)
+public/lib/sprava-config.php

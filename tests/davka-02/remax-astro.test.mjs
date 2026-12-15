@@ -56,12 +56,12 @@ describe('RemaxHeader', () => {
 });
 
 describe('RemaxFooter', () => {
-  it('černý pruh s odkazy a adresou kanceláře (bez telefonů), logo, věta o síti REMAX a CanarexReal', () => {
+  it('černý pruh s odkazy a adresou kanceláře (bez telefonů), logo, věta o síti REMAX', () => {
     const src = readSource('src/components/RemaxFooter.astro');
     expect(src).toContain("import logo from '../../data/brand/remax-logo.svg?url';");
     expect(src).toContain('<footer class="rw-paticka" id="kontakt">');
     const text = plainText(src.replace(/^---[\s\S]*?---/, ''));
-    for (const t of ['REMAX Klientská zóna', 'Ochrana oznamovatelů', 'Informační povinnost', 'Podmínky používání cookies', 'REMAX West', 'náměstí Karla IV. 157', '362 21 Nejdek', 'west@re-max.cz', 'mezinárodní síť finančně a právně nezávislých kanceláří', 'Nabídky nemovitostí na Tenerife ve spolupráci s CanarexReal.', 'BeDeko s.r.o., IČ 28703456']) {
+    for (const t of ['REMAX Klientská zóna', 'Ochrana oznamovatelů', 'Informační povinnost', 'Podmínky používání cookies', 'REMAX West', 'náměstí Karla IV. 157', '362 21 Nejdek', 'west@re-max.cz', 'mezinárodní síť finančně a právně nezávislých kanceláří', 'BeDeko s.r.o., IČ 28703456']) {
       expect(text).toContain(t);
     }
     expect(src).toContain('<a href="mailto:west@re-max.cz">west@re-max.cz</a>');
@@ -75,9 +75,9 @@ describe('RemaxLayout', () => {
     for (const imp of ["import RemaxHeader from '../components/RemaxHeader.astro';", "import RemaxFooter from '../components/RemaxFooter.astro';", "import '../styles/brand.css';", "import '../styles/zaklad.css';", "import '../styles/nabidky.css';", "import '../styles/prepinac.css';", "import '../styles/remax.css';", "import '../styles/remax-vypis.css';"]) {
       expect(src).toContain(imp);
     }
-    expect(src).toContain("const robots = isStaging ? 'noindex,nofollow' : 'index,follow';");
+    expect(src).toContain("const robots = isStaging ? 'noindex,nofollow' : ");
     expect(src).toContain('<body class="rw">');
-    expect(src).toMatch(/<a class="skip-link" href="#obsah">Přeskočit na obsah<\/a>\s*%%TN_PREPINAC%%\s*<RemaxHeader drobecek=\{drobecek\} \/>\s*<main id="obsah">\s*<slot \/>\s*<\/main>\s*<RemaxFooter \/>/);
+    expect(src).toMatch(/<a class="skip-link" href="#obsah">Přeskočit na obsah<\/a>\s*(?:%%TN_PREPINAC%%|\{prepinac && '%%TN_PREPINAC%%'\})\s*<RemaxHeader drobecek=\{drobecek\} \/>\s*<main id="obsah">\s*<slot \/>\s*<\/main>\s*<RemaxFooter \/>/);
     expect(src).toContain('{image && <meta property="og:image" content={image} />}');
   });
 });
@@ -97,8 +97,8 @@ describe('sablony/detail-remax.astro', () => {
   it('detail v kostře REMAX West, bez vlastního h1', () => {
     const src = readSource('src/pages/sablony/detail-remax.astro');
     expect(src).toContain("import RemaxLayout from '../../layouts/RemaxLayout.astro';");
-    expect(src).toContain('<RemaxLayout title="%%TN_TITULEK%% | REMAX West" description="%%TN_POPIS%%" image="%%TN_OBRAZEK%%" drobecek="Detail nabídky">');
-    expect(src).toContain('<div class="wrap detail-obal rw-detail">%%TN_DETAIL%%</div>');
+    expect(src).toContain('<RemaxLayout title="%%TN_TITULEK%% | REMAX West" description="%%TN_POPIS%%" image="%%TN_OBRAZEK%%" drobecek="%%TN_TITULEK%%">');
+    expect(src).toContain('<div class="rw-detail">%%TN_DETAIL%%</div>');
     expect(count(src, /<h1\b/)).toBe(0);
   });
 });

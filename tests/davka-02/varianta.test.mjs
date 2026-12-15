@@ -9,7 +9,7 @@ describe('varianta.php – zdroj', () => {
   it('konstanty, funkce a cookie jen pro tento web (HttpOnly, SameSite=Lax)', () => {
     const src = readSource('public/lib/varianta.php');
     expect(src).toContain("const TN_VARIANTY = ['claude' => 'Claude', 'remax' => 'REMAX West'];");
-    expect(src).toContain("const TN_VARIANTA_VYCHOZI = 'claude';");
+    expect(src).toContain("const TN_VARIANTA_VYCHOZI = 'remax';");
     expect(src).toContain("const TN_VARIANTA_COOKIE = 'tn_varianta';");
     for (const fn of ['tn_varianta', 'tn_varianta_z_pozadavku', 'tn_prepinac_html']) {
       expect(src).toMatch(new RegExp(`function ${fn}\\(`));
@@ -24,7 +24,7 @@ describe('varianta.php – zdroj', () => {
 
 describe.skipIf(!phpAvailable)('varianta.php – chování', () => {
   it('volba z adresy má přednost a uloží se, jen když se liší od cookie', () => {
-    expect(call(`tn_varianta(${php({})}, ${php({})})`)).toEqual({ varianta: 'claude', ulozit: false });
+    expect(call(`tn_varianta(${php({})}, ${php({})})`)).toEqual({ varianta: 'remax', ulozit: false });
     expect(call(`tn_varianta(${php({ varianta: 'remax' })}, ${php({})})`)).toEqual({ varianta: 'remax', ulozit: true });
     expect(call(`tn_varianta(${php({ varianta: 'remax' })}, ${php({ tn_varianta: 'remax' })})`)).toEqual({ varianta: 'remax', ulozit: false });
     expect(call(`tn_varianta(${php({ varianta: 'claude' })}, ${php({ tn_varianta: 'remax' })})`)).toEqual({ varianta: 'claude', ulozit: true });
@@ -33,7 +33,7 @@ describe.skipIf(!phpAvailable)('varianta.php – chování', () => {
   it('bez volby v adrese platí cookie; neplatné hodnoty se ignorují', () => {
     expect(call(`tn_varianta(${php({})}, ${php({ tn_varianta: 'remax' })})`)).toEqual({ varianta: 'remax', ulozit: false });
     expect(call(`tn_varianta(${php({ varianta: 'jina' })}, ${php({ tn_varianta: 'remax' })})`)).toEqual({ varianta: 'remax', ulozit: false });
-    expect(call(`tn_varianta(${php({ varianta: ['remax'] })}, ${php({ tn_varianta: ['x'] })})`)).toEqual({ varianta: 'claude', ulozit: false });
+    expect(call(`tn_varianta(${php({ varianta: ['remax'] })}, ${php({ tn_varianta: ['x'] })})`)).toEqual({ varianta: 'remax', ulozit: false });
   });
 
   it('lišta: obě varianty, aktivní označená, adresa stránky zachovaná', () => {

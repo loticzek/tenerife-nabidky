@@ -69,7 +69,7 @@ describe.skipIf(!phpAvailable)('dávka 3 přes PHP', () => {
   it('detail (obě varianty): Poloha a formulář; po odeslání poděkování', async () => {
     for (const varianta of ['claude', 'remax']) {
       const stranka = await html(`/nabidka.php?id=260244&varianta=${varianta}`);
-      expect(stranka).toContain('<h2 id="mapa-nadpis">Poloha</h2>');
+      expect(stranka).toContain(varianta === 'claude' ? '<h2 id="mapa-nadpis">Poloha</h2>' : '<section class="rd-mapa" id="mapa" aria-label="Poloha nemovitosti">');
       expect(stranka).toContain('<form class="poptavka" method="post" action="poptavka.php">');
       expect(stranka).toContain('<input type="hidden" name="nabidka" value="260244">');
     }
@@ -82,7 +82,7 @@ describe.skipIf(!phpAvailable)('dávka 3 přes PHP', () => {
     const odpoved = await fetch(`${base}/ochrana-osobnich-udaju/`);
     expect(odpoved.status).toBe(200);
     expect(await odpoved.text()).toContain('Správcem je BeDeko s.r.o.');
-    expect(await html('/')).toContain('href="/tenerife-nabidky/ochrana-osobnich-udaju/"');
+    expect(await html('/?varianta=claude')).toContain('href="/tenerife-nabidky/ochrana-osobnich-udaju/"');
     expect(await html('/?varianta=remax')).toContain('href="/tenerife-nabidky/ochrana-osobnich-udaju/">Informační povinnost</a>');
   });
 

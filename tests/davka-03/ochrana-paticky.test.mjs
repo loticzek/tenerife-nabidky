@@ -5,11 +5,11 @@ import { plainText, readSource } from '../helpers/source.mjs';
 const bezStylu = (src) => src.replace(/<style>[\s\S]*<\/style>/, '').replace(/^---[\s\S]*?---/, '');
 
 describe('ochrana-osobnich-udaju.astro', () => {
-  it('BaseLayout, nadpis, správce BeDeko, údaje z formuláře, 12 měsíců, OpenStreetMap, práva, odkaz zpět', () => {
+  it('kostra REMAX West, nadpis, správce BeDeko, údaje z formuláře, 12 měsíců, OpenStreetMap, práva, odkaz zpět', () => {
     const src = readSource('src/pages/ochrana-osobnich-udaju.astro');
-    expect(src).toContain("import BaseLayout from '../layouts/BaseLayout.astro';");
+    expect(src).toContain("import RemaxLayout from '../layouts/RemaxLayout.astro';");
     expect(src).toContain('title="Ochrana osobních údajů | Nemovitosti na Tenerife"');
-    expect(src).not.toMatch(/<BaseLayout[^>]*prepinac/);
+    expect(src).toMatch(/<RemaxLayout[^>]*prepinac=\{false\}/);
     const text = plainText(bezStylu(src));
     for (const t of [
       'Informace o zpracování osobních údajů',

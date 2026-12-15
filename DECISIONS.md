@@ -39,6 +39,23 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 - Provozovatel webu ve variantě Claude: zatím (předběžně) **BeDeko s.r.o.** → v dávce 3 do patičky varianty Claude
   řádek o provozovateli, bez loga a značky REMAX West.
 
+**2026-12-15 22:02** (PO po konzultaci s Robertem)
+- Dál držíme obě varianty (Claude i REMAX West), víc se líbí **REMAX West**.
+- V dávce 4 odstranit z webu informaci a jakoukoli zmínku o CanarexReal.
+- Staging 404 (oprava `deploy.py` připravena) zatím nenasazovat znovu („necháme takto“).
+
+**2026-12-15 22:08** (odpovědi PO na otázky k dávce 4; Robert souhlasí)
+- **Fotky přes náš server** (skrýt adresy media.canarexreal.com): `foto.php` s mezipamětí na hostingu. Mění dřívější
+  „fotky jen odkazem, kopírovat jen se svolením Canarex“ (PRODUCT „Mimo rozsah“); Canarex o webu ví a souhlasí,
+  doporučeno mu dát vědět i o tomto.
+- **REMAX West výchozí variantou** na stagingu; přepínač zůstává. Před přechodem na ostrý web se vybere jedna varianta.
+- Telefon ve formuláři zatím nepovinný.
+- Robert schválil text stránky o ochraně osobních údajů (správce BeDeko s.r.o.); po odstranění zmínky o CanarexReal
+  jen obecně „od našeho partnera“.
+- Plán dávky 4: odstranit CanarexReal (patičky, popisy stránek, ochrana údajů, filtr slova v textech z API), fotky přes
+  náš server, REMAX výchozí + věrná kopie detailu REMAX West a kontrola mobilu, správa poptávek `/sprava/` z RSH,
+  PHP stránka „Nabídka nenalezena“ i na IIS.
+
 **2026-12-14 22:50** (odpověď PO na otázku k dávce 3)
 - Mapa: **Leaflet + OpenStreetMap** (doporučení Clauda). Knihovna Leaflet 1.9.4 (BSD-2) uložená u nás v `data/leaflet/`
   (žádné CDN), dlaždice z `tile.openstreetmap.org` (bez klíče a poplatků, bez cookies; prohlížeč návštěvníka posílá OSM
@@ -104,6 +121,23 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 - Testy dávky 1 upravené jen tam, kde dávka 2 mění chování (hlavička, patička, titulek výpisu, index/nabidka.php,
   `tn_parametry` má klíč `lokality`); REMAX prvky hlídá `tests/davka-02`.
 
+**2026-12-15 noc — dávka 4 (návrh Clauda podle rozhodnutí PO 22:02 a 22:08)**
+- **Filtr CanarexReal** (`lib/bez-partnera.php`): z titulku a vybavení zmizí jméno, z popisu celá věta se zmínkou (i web a e-mail
+  partnera). Návštěvník ho neuvidí ani v adresách fotek, popisech stránek a hlavičce CSP; v kódu na serveru zůstává (název souboru, API).
+  `verify-staging-build.mjs` i kontrola po nasazení na zmínce skončí chybou.
+- **Fotky:** `foto.php?id=<nabídka>&f=<soubor>`, jen fotky nabídek ze seznamu, mezipaměť `tenerife-data/fotky/` (nejvýš asi 400 MB,
+  denní úklid, fotky zrušených nabídek se mažou), v prohlížeči 30 dní. Fotky se nezmenšují (až ~330 kB, výpis 12 fotek);
+  kdyby byl výpis na mobilu pomalý, další krok jsou náhledy.
+- **Detail REMAX West** podle podkladu (titulek, adresa, cena, 3 fotky, popis + parametry, makléř + formulář, podrobné informace,
+  mapa přes celou šířku), prohlížení fotek `src/scripts/galerie.js` (místo jejich lightGallery). Odchylky: bez hypoteční
+  kalkulačky (české hypotéky v Kč), makléř Robert bez fotky a telefonu (kontakt beze změny), bez „Zobrazit více“ u popisu.
+- Stránky 404 a ochrana údajů jsou ve vzhledu výchozí varianty (REMAX West).
+- **Správa poptávek** `/sprava/` z RSH: stavy Nová, Ozval jsem se, Prohlídka domluvena, Koupeno, Nemá zájem, Bez odezvy (názvy k potvrzení
+  Robertem); historie stavů, výmaz, export CSV, změna hesla. Bez grafů, měření a tisku z RSH. Hesla nastavuje PO ikonou
+  `_nasazeni\Nastav-heslo-spravy.cmd`; do té doby je správa vypnutá (503). Mazání po 12 měsících běží i při otevření správy.
+- **„Nabídka nenalezena“ na IIS:** `web.config` má pro `nabidka.php`, `foto.php`, `poptavka.php` a `sprava` `existingResponse="PassThrough"`;
+  když to hosting nepřipustí, `deploy.py` sám nahraje verzi bez toho. Na skutečném IIS ověří až nasazení.
+
 ## Technická rozhodnutí (Claude, 2026-12-14)
 
 - **Architektura:** Astro staví vzhled a šablony (`src/pages/sablony/`), PHP do nich vkládá výpis a detail
@@ -121,8 +155,7 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
   (.htaccess/web.config) v dávce nasazení.
 - **Výpis:** výchozí jen „Na prodej“ a „Rezervováno“, prodané zaškrtávátkem „Zobrazit i prodané“; 12 nabídek na stránku;
   řazení nejnovější / cena / plocha. Lokality sjednocené tabulkou zápisů (např. 6 zápisů Playa de las Américas).
-- **Fotky** odkazem z `media.canarexreal.com` (nekopírujeme); jiné adresy obrázků z API se zahodí. Při nasazení
-  povolit v CSP `img-src https://media.canarexreal.com`.
+- **Fotky** přes `foto.php` s mezipamětí (od dávky 4, dřív odkazem z `media.canarexreal.com`); jiné adresy obrázků z API se zahodí.
 - **Kontakt v dávce 1:** odkaz `mailto:west@re-max.cz` s předmětem „Zájem o nabídku <číslo>“; formulář v dávce 2.
 - **Brand z RSH:** barvy, písmo Montserrat a loga REMAX West. Binární soubory jsou v `data/brand/` (agent je nemění,
   runner je uloží s řídicími soubory), Astro je importuje do buildu. Pracovní název na webu „Nemovitosti na Tenerife“.
@@ -131,6 +164,17 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 - Texty webu (úvod, patička, detail, 404) jsou návrh Clauda; schvaluje PO a Robert před spuštěním.
 
 ## Dávky
+
+**Dávka 4 (2026-12-15, připravena Claudem):** web bez CanarexReal, fotky přes náš server, REMAX West výchozí s věrnou
+kopií detailu, správa poptávek, „Nabídka nenalezena“ na IIS. 24 úkolů T04-01 až T04-24, všechny s přesným kódem od Clauda (bezpečnost,
+osobní údaje, HTML hlídané testem, vizuální CSS). Řetězy: texty a fotky T04-01 → 02 → 03 → 04; detail T04-06 → 07 → 08; vzhled
+T04-09 → 10 → 11 → 12, 13, 14; správa T04-19 → 20 → 21 → 22 → 23; ostatní (05, 15–18, 24) nezávislé. Malé soubory Astro celé
+(`whole`), kvůli potížím gemmy s opisem zavíracích značek v dávce 3. Testy `tests/davka-04/` (+ `integrace-davka4.test.mjs` jen
+v celých testech), upravené starší testy tam, kde dávka mění chování; `tests/fixtures/canarex/foto.jpg` = zkušební fotka; `smoke.toml`
+(REMAX výchozí, prohlížení fotek). Redcheck (skutečný `runner.py`, Linux) 24/24 červených, bez nálezů lintu; kód vytažený ze zadání
+úkol po úkolu na své větvi 24/24 zelených; po sloučení 258 testů, `astro check` 0 chyb, staging build + verify OK, smoke 6/6;
+počítač i mobil (390 px) zkontrolovány v prohlížeči. `deploy.py` a nastavení hesla vyzkoušeny proti místnímu FTP a PHP serveru.
+`deploy.py` je už pro dávku 4: staging nasadit až po jejím sloučení (nová CSP nepustí fotky z `media.canarexreal.com`).
 
 **Dávka 3 (2026-12-14, připravena Claudem 23:30):** mapa (Leaflet + OSM), poptávkový formulář s upozorněním e-mailem,
 stránka o ochraně údajů, provozovatel BeDeko v patičce Claude, pozadí filtrů REMAX, delší limit testů, nasazovací sada
@@ -150,6 +194,9 @@ T03-20 čekal na T03-19. Zkušební sloučení neprošlo jen kvůli tomu (integr
 v obou layoutech do hlavičky za řádek og:image (Astro ho stejně vloží jako modul, ověřeno buildem), test `layouty`
 upraven, T03-19 `pripraveno_k_opakovani`, T03-20 se uvolní sám. Poučení: v diff úkolech nekotvit na zavírací značky
 `</body>`/`</html>`.
+Staging 2026-12-15 21:00 (commit 441654f): web, formulář, CSP a zámek dat OK, ale stránka 404 chodila se stavem 200
+(i neznámá nabídka). Příčina: na FORPSI `responseMode="ExecuteURL"` vrací 200 (stejně se teď chová i staging RSH).
+`deploy.py`: `responseMode="File"`, `path="404.html"`; když to hosting nepřipustí, skript sám přejde na web.config bez 404.
 
 **Dávka 2 (2026-12-14, spuštěna PO, běh 22:37):** varianta REMAX West (věrná kopie) + přepínač, varianta
 Claude za Roberta osobně. 21 úkolů T02-01 až T02-21, všechny s přesným kódem od Clauda (HTML výstup hlídaný testem,
