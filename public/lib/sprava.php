@@ -1,18 +1,19 @@
 <?php
-// Správa poptávek pro Roberta (převzato z RSH admin-handler.php a upraveno): přihlášení, seznam, detail, změna stavu,
-// výmaz na žádost, export CSV a změna hesla. Nic nevypisuje ani neloguje osobní údaje; odpověď vrací sprava/index.php.
+// Správa poptávek pro Roberta (převzato z RSH admin-handler.php a upraveno): přihlášení (i společné se správou RSH),
+// seznam, detail, změna stavu, výmaz na žádost, export CSV a změna hesla. Nic nevypisuje ani neloguje osobní údaje; odpověď vrací sprava/index.php.
 declare(strict_types=1);
 
 require_once __DIR__ . '/poptavka.php';
 require_once __DIR__ . '/sprava-prihlaseni.php';
+require_once __DIR__ . '/sprava-propojeni.php';
 require_once __DIR__ . '/sprava-vzhled.php';
 
 /**
  * @param array<string, mixed> $server údaje požadavku (REQUEST_METHOD, HTTP_HOST, HTTP_ORIGIN, HTTP_REFERER, REMOTE_ADDR, SCRIPT_NAME)
- * @param array<string, mixed> $get parametry adresy (a = akce, id, ulozeno, smazano, zmeneno)
+ * @param array<string, mixed> $get parametry adresy (a = akce, id, ulozeno, smazano, zmeneno, vstupenka)
  * @param array<string, mixed> $post pole formuláře
  * @param array<string, mixed> $cookies cookies požadavku (tn_sprava)
- * @param array<string, mixed> $config dir (složka úložiště), environment (volitelné), users (jméno => hash hesla)
+ * @param array<string, mixed> $config dir (složka úložiště), environment (volitelné), users (jméno => hash hesla), propojeni (viz tn_propojeni)
  * @return array{0: int, 1: list<string>, 2: string} stavový kód, hlavičky a tělo odpovědi
  */
 function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookies, array $config, int $ted): array
@@ -26,17 +27,19 @@ function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookie
     $prostredi = tn_poptavka_prostredi($config, $host);
     $dir = $text($config, 'dir');
     $hesla = is_array($config['users'] ?? null) ? $config['users'] : [];
-    if ($prostredi === null || $dir === '' || $hesla === []) {
+    $propojeni = tn_propojeni($config);
+    if ($prostredi === null || $dir === '' || ($hesla === [] && $propojeni === null)) {
         return $stranka(tn_sprava_stranka('Správa je vypnutá', '<p>Správa poptávek zatím nemá nastavené přihlášení.</p>'), 503);
     }
 
     $odeslano = $text($server, 'REQUEST_METHOD') === 'POST';
     $akce = $text($get, 'a') !== '' ? $text($get, 'a') : 'seznam';
     $id = preg_match('/^[1-9]\d{0,9}$/', $text($get, 'id')) === 1 ? (int) $get['id'] : 0;
+    $prihlaseni = fn (string $zprava = ''): string => tn_sprava_html_prihlaseni($zprava, $propojeni === null ? '' : $propojeni['odkud'] . '?a=tenerife', $hesla !== []);
     $cesta = rtrim(str_replace('\\', '/', dirname($text($server, 'SCRIPT_NAME'))), '/') . '/';
 
     if ($odeslano && !tn_ochrana_puvod($text($server, 'HTTP_ORIGIN'), $text($server, 'HTTP_REFERER'), $host)) {
-        return $stranka(tn_sprava_html_prihlaseni('Požadavek nepřišel ze správy. Načti stránku znovu.'));
+        return $stranka($prihlaseni('Požadavek nepřišel ze správy. Načti stránku znovu.'));
     }
 
     try {
@@ -44,23 +47,32 @@ function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookie
         $pdo = tn_uloziste_otevri($dir);
         $hesla = tn_sprava_hesla($hesla, $dir);
 
+        if ($akce === 'vstup' && !$odeslano) {
+            $kdo = $propojeni === null ? null : tn_propojeni_over($propojeni, $text($get, 'vstupenka'), $dir, $ted);
+            if ($kdo === null) {
+                return $stranka($prihlaseni('Přihlášení z realitnisuperhrdina.cz už neplatí. Zkus to znovu.'));
+            }
+            $cookie = tn_sprava_cookie(tn_sprava_relace_zaloz($dir, $kdo, $ted), $cesta);
+            return [200, ['Content-Type: text/html; charset=utf-8', $cookie], tn_propojeni_mezistranka('?a=seznam')];
+        }
+
         if ($akce === 'prihlasit' && $odeslano) {
             $ip = $text($server, 'REMOTE_ADDR') !== '' ? $text($server, 'REMOTE_ADDR') : 'neznama';
             if (!tn_ochrana_limit($dir . DIRECTORY_SEPARATOR . 'limit-sprava', $ip, $ted, 5, 900)) {
-                return $stranka(tn_sprava_html_prihlaseni('Příliš mnoho pokusů. Zkus to znovu za 15 minut.'));
+                return $stranka($prihlaseni('Příliš mnoho pokusů. Zkus to znovu za 15 minut.'));
             }
             $kdo = tn_sprava_over($hesla, trim($text($post, 'jmeno')), $text($post, 'heslo'));
             if ($kdo === null) {
-                return $stranka(tn_sprava_html_prihlaseni('Přihlášení se nepovedlo.'));
+                return $stranka($prihlaseni('Přihlášení se nepovedlo.'));
             }
             return $presmeruj('seznam', tn_sprava_cookie(tn_sprava_relace_zaloz($dir, $kdo, $ted), $cesta));
         }
 
         $token = $text($cookies, 'tn_sprava');
         $relace = tn_sprava_relace($dir, $token, $ted);
-        // Účet odebraný z konfigurace ztratí přístup hned, ne až s koncem relace.
-        if ($relace === null || !array_key_exists($relace['kdo'], $hesla)) {
-            return $stranka(tn_sprava_html_prihlaseni($odeslano ? 'Přihlášení vypršelo. Přihlas se znovu.' : ''));
+        // Účet odebraný z konfigurace (hesla i propojení) ztratí přístup hned, ne až s koncem relace.
+        if ($relace === null || !(array_key_exists($relace['kdo'], $hesla) || in_array($relace['kdo'], $propojeni['kdo'] ?? [], true))) {
+            return $stranka($prihlaseni($odeslano ? 'Přihlášení vypršelo. Přihlas se znovu.' : ''));
         }
         $kdo = $relace['kdo'];
         $csrf = $relace['csrf'];
@@ -73,6 +85,10 @@ function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookie
             return $presmeruj('seznam', tn_sprava_cookie('', $cesta));
         }
 
+        if ($akce === 'heslo' && !array_key_exists($kdo, $hesla)) {
+            $odkaz = tn_e(($propojeni['odkud'] ?? '') . '?a=heslo');
+            return $stranka(tn_sprava_stranka('Změnit heslo', '<p>Přihlašuješ se přes realitnisuperhrdina.cz, heslo se mění tam: <a href="' . $odkaz . '">Změnit heslo</a></p>', $kdo, $csrf));
+        }
         if ($akce === 'heslo' && !$odeslano) {
             return $stranka(tn_sprava_html_heslo($kdo, $csrf, $text($get, 'zmeneno') === '1' ? 'Heslo změněno. Ostatní přihlášení tohoto účtu byla odhlášena.' : ''));
         }
