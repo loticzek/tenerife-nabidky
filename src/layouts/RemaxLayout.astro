@@ -7,6 +7,8 @@ import '../styles/brand.css';
 import '../styles/zaklad.css';
 import '../styles/nabidky.css';
 import '../styles/prepinac.css';
+import '../styles/mapa.css';
+import '../styles/poptavka.css';
 import '../styles/remax.css';
 import '../styles/remax-vypis.css';
 
@@ -39,6 +41,9 @@ const home = import.meta.env.BASE_URL;
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     {image && <meta property="og:image" content={image} />}
+    <script>
+      import '../scripts/mapa.js';
+    </script>
   </head>
   <body class="rw">
     <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
