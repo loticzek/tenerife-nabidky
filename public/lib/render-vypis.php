@@ -6,6 +6,7 @@ require_once __DIR__ . '/format.php';
 require_once __DIR__ . '/nabidky-filtr.php';
 require_once __DIR__ . '/render-karta.php';
 require_once __DIR__ . '/render-filtry.php';
+require_once __DIR__ . '/render-mapa.php';
 
 /** $polozky = všechny položky z tn_polozka, nebo null, když data nejsou k dispozici. $p = tn_parametry(). */
 function tn_vypis_html(?array $polozky, array $p): string
@@ -20,6 +21,7 @@ function tn_vypis_html(?array $polozky, array $p): string
     if ($stranka['celkem'] === 0) {
         return $html . '<p class="vypis-zprava">Filtrům neodpovídá žádná nabídka. <a href="./">Zobrazit všechny nabídky</a></p>';
     }
+    $html .= tn_mapa_vypis_html($vysledky);
     $html .= '<div class="vypis-mrizka">';
     foreach ($stranka['polozky'] as $n) {
         $html .= tn_karta($n);
