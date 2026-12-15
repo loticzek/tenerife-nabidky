@@ -41,3 +41,17 @@ tímto:
       import '../scripts/mapa.js';
     </script>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:37:15
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.7
+- větev: task/T03-19
+- základ: task/T03-18
+- commit: c6a6c445f1e09c37df1834e292657cf1b0489c39
+- změněné soubory: src/layouts/BaseLayout.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)
