@@ -1,18 +1,18 @@
 ---
-// Převzato z realitnisuperhrdina a upraveno na společnou kostru (BaseLayout).
-import BaseLayout from '../layouts/BaseLayout.astro';
+// Převzato z realitnisuperhrdina a upraveno na kostru výchozí varianty (RemaxLayout).
+import RemaxLayout from '../layouts/RemaxLayout.astro';
 
 const home = import.meta.env.BASE_URL;
 ---
 
-<BaseLayout title="Stránka nenalezena | Nemovitosti na Tenerife" noindex>
+<RemaxLayout title="Stránka nenalezena | Nemovitosti na Tenerife" drobecek="Stránka nenalezena" noindex prepinac={false}>
   <div class="wrap chyba">
     <p class="chyba-kod">Chyba 404</p>
     <h1>Tuhle stránku jsme nenašli.</h1>
     <p>Odkaz je možná starý nebo neúplný. Všechny aktuální nabídky najdete na úvodní stránce.</p>
     <a class="tlacitko" href={home}>Zobrazit nabídky</a>
   </div>
-</BaseLayout>
+</RemaxLayout>
 
 <style>
   .chyba {
