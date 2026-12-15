@@ -4,6 +4,13 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Rozhodnutí PO
 
+**2026-12-15 22:35 a 22:39** (odpovědi PO na otázky k dávce 4)
+- Robert bude mít **jedno přihlášení pro správu RSH i Tenerife**: přihlašuje se ve správě realitnisuperhrdina.cz a odtud jedním klikem
+  přejde do správy poptávek. Návrh Clauda schválen (vstupenka s podpisem, dvě oddělené správy); úkoly i pro RSH se připravují výjimečně
+  z tohoto projektu. `Nastav-heslo-spravy.cmd` se nepoužije (jen záloha).
+- Názvy stavů poptávek zatím vyhovují. Hypoteční kalkulačka zatím ne, PO probere možnosti s Robertem.
+- Do detailu REMAX West doplnit Robertovu **fotku** (s hrnkem, výřez obličeje, z RSH) a **telefon +420 777 990 303** (z podkladů remax-west.cz).
+
 **2026-12-14 večer** (odpovědi PO na otázky Clauda)
 - Značka: web zatím vystupuje jako **Robert osobně**, ne pod značkou REMAX West. Dávka 1 má v hlavičce a patičce logo
   a údaje kanceláře REMAX West (už běží) → v dávce 2 přepnout na Roberta osobně (bez loga REMAX); barvy a písmo zůstávají,
@@ -165,6 +172,15 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Dávky
 
+**Dávka 5 (2026-12-15, připravena Claudem; PO může doplnit další body):** společné přihlášení s RSH a Robertova fotka s telefonem. 6 úkolů
+T05-01 až T05-06, přesný kód od Clauda (bezpečnost, HTML hlídané testem). Řetěz T05-01 → 02 → 03 → 04; T05-05 a T05-06 nezávislé.
+Protějšek v RSH: dávka 20, S20-01 → 02 → 03 → 04. **Jak to funguje:** správa RSH vystaví přihlášenému vstupenku (jméno, čas, cílová adresa,
+náhodné id; podpis HMAC-SHA256), Tenerife ji ověří, platí minutu (+ minuta na rozdíl hodin) a jde použít jednou. Klíč je jen na serverech v `propojeni-config.php`,
+nahrává ho na oba ikona `_nasazeni\Propojit-spravy.cmd`. Relace v Tenerife je samostatná (30 min nečinnosti, nejdéle 8 h); odhlášení ani změna
+hesla v RSH ji neukončí dřív. Redcheck 6/6 a 4/4 červených, kód ze zadání 6/6 a 4/4 zelených; po sloučení 273 testů (RSH 603, 4 přeskočené), `astro check`
+0 chyb, smoke 6/6. Celá cesta vyzkoušena v prohlížeči na dvou doménách přes HTTPS (z menu RSH, z Tenerife přihlášený i nepřihlášený, podruhé
+použitá vstupenka odmítnuta) a ikona proti místnímu FTP. Pořadí: sloučit T05 i S20 → nasadit staging Tenerife a ostrý web RSH → ikona.
+
 **Dávka 4 (2026-12-15, připravena Claudem):** web bez CanarexReal, fotky přes náš server, REMAX West výchozí s věrnou
 kopií detailu, správa poptávek, „Nabídka nenalezena“ na IIS. 24 úkolů T04-01 až T04-24, všechny s přesným kódem od Clauda (bezpečnost,
 osobní údaje, HTML hlídané testem, vizuální CSS). Řetězy: texty a fotky T04-01 → 02 → 03 → 04; detail T04-06 → 07 → 08; vzhled
@@ -175,6 +191,7 @@ v celých testech), upravené starší testy tam, kde dávka mění chování; `
 úkol po úkolu na své větvi 24/24 zelených; po sloučení 258 testů, `astro check` 0 chyb, staging build + verify OK, smoke 6/6;
 počítač i mobil (390 px) zkontrolovány v prohlížeči. `deploy.py` a nastavení hesla vyzkoušeny proti místnímu FTP a PHP serveru.
 `deploy.py` je už pro dávku 4: staging nasadit až po jejím sloučení (nová CSP nepustí fotky z `media.canarexreal.com`).
+Výsledek běhu 22:51: 24/24 hotovo napoprvé, zelená, pre-review bez nálezů, B2 sloučeno (690704b).
 
 **Dávka 3 (2026-12-14, připravena Claudem 23:30):** mapa (Leaflet + OSM), poptávkový formulář s upozorněním e-mailem,
 stránka o ochraně údajů, provozovatel BeDeko v patičce Claude, pozadí filtrů REMAX, delší limit testů, nasazovací sada

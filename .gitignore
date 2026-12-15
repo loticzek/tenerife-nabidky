@@ -18,3 +18,5 @@ tenerife-data/
 public/lib/poptavka-config.php
 # správa poptávek: hashe hesel jen na serveru (nastavuje _nasazeni\Nastav-heslo-spravy.cmd)
 public/lib/sprava-config.php
+# společné přihlášení se správou RSH: klíč jen na serveru (nahrává _nasazeni\Propojit-spravy.cmd)
+public/lib/propojeni-config.php
