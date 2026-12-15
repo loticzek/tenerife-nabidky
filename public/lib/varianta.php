@@ -6,7 +6,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/format.php';
 
 const TN_VARIANTY = ['claude' => 'Claude', 'remax' => 'REMAX West'];
-const TN_VARIANTA_VYCHOZI = 'claude';
+const TN_VARIANTA_VYCHOZI = 'remax';
 const TN_VARIANTA_COOKIE = 'tn_varianta';
 
 /** Zvolená varianta: ['varianta' => klíč z TN_VARIANTY, 'ulozit' => true, když adresa mění uloženou volbu]. */
