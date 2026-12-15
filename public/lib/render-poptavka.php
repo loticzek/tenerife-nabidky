@@ -21,13 +21,13 @@ function tn_poptavka_vysledek(mixed $hodnota): string
     return is_string($hodnota) && isset(TN_POPTAVKA_ZPRAVY[$hodnota]) ? $hodnota : '';
 }
 
-/** Blok „Máte o tuto nemovitost zájem?“ s formulářem. $ted = čas zobrazení (časová pojistka), $vysledek z adresy. */
-function tn_poptavka_html(int $id, int $ted, string $vysledek = ''): string
+/** Blok s nadpisem $nadpis a formulářem. $ted = čas zobrazení (časová pojistka), $vysledek z adresy. */
+function tn_poptavka_html(int $id, int $ted, string $vysledek = '', string $nadpis = 'Máte o tuto nemovitost zájem?'): string
 {
     $predmet = rawurlencode('Zájem o nabídku ' . $id);
     $email = '<a href="mailto:' . TN_KONTAKT_EMAIL . '?subject=' . tn_e($predmet) . '">' . TN_KONTAKT_EMAIL . '</a>';
     $html = '<aside class="detail-zajem" id="zajem" aria-labelledby="zajem-nadpis">';
-    $html .= '<h2 id="zajem-nadpis">Máte o tuto nemovitost zájem?</h2>';
+    $html .= '<h2 id="zajem-nadpis">' . tn_e($nadpis) . '</h2>';
     if (isset(TN_POPTAVKA_ZPRAVY[$vysledek])) {
         [$text, $chyba] = TN_POPTAVKA_ZPRAVY[$vysledek];
         $html .= '<p class="poptavka-zprava poptavka-zprava--' . ($chyba ? 'chyba' : 'ok') . '" role="' . ($chyba ? 'alert' : 'status') . '">'
