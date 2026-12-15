@@ -11,6 +11,7 @@ import '../styles/mapa.css';
 import '../styles/poptavka.css';
 import '../styles/remax.css';
 import '../styles/remax-vypis.css';
+import '../styles/remax-detail.css';
 
 interface Props {
   title: string;
@@ -18,11 +19,14 @@ interface Props {
   image?: string;
   /** Poslední položka drobečkové navigace (Úvod > Nemovitosti > …). */
   drobecek: string;
+  noindex?: boolean;
+  /** Šablona pro PHP: místo %%TN_PREPINAC%% pro lištu „Varianta vzhledu“ (404 a ochrana údajů ji nemají). */
+  prepinac?: boolean;
 }
 
-const { title, description = '', image = '', drobecek } = Astro.props;
+const { title, description = '', image = '', drobecek, noindex = false, prepinac = true } = Astro.props;
 const isStaging = import.meta.env.TN_ENV === 'staging';
-const robots = isStaging ? 'noindex,nofollow' : 'index,follow';
+const robots = isStaging ? 'noindex,nofollow' : noindex ? 'noindex,follow' : 'index,follow';
 const home = import.meta.env.BASE_URL;
 ---
 
@@ -43,11 +47,12 @@ const home = import.meta.env.BASE_URL;
     {image && <meta property="og:image" content={image} />}
     <script>
       import '../scripts/mapa.js';
+      import '../scripts/galerie.js';
     </script>
   </head>
   <body class="rw">
     <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
-    %%TN_PREPINAC%%
+    {prepinac && '%%TN_PREPINAC%%'}
     <RemaxHeader drobecek={drobecek} />
     <main id="obsah">
       <slot />
