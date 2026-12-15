@@ -626,3 +626,82 @@ BEZ NÁLEZŮ
 
 </details>
 
+## Běh 2026-12-15 23:34:18 — zelená, pre-review (gpt-oss:20b) našel 1 (jen informace)
+
+### T05-01 Společné přihlášení se správou RSH: ověření vstupenky (sprava-propojeni.php, nový) (1.0 min)
+
+- bez nálezů
+- php -l bez chyb: public/lib/sprava-propojeni.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T05-02 Tlačítko „Přihlásit přes realitnisuperhrdina.cz“ (sprava-vzhled.php) (0.2 min)
+
+- bez nálezů
+- php -l bez chyb: public/lib/sprava-vzhled.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T05-03 Vstup do správy bez druhého hesla (sprava.php) (0.2 min)
+
+- bez nálezů
+- php -l bez chyb: public/lib/sprava.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇ
+```
+
+</details>
+
+### T05-04 Nastavení propojení ze serveru (sprava/index.php) (0.0 min)
+
+- bez nálezů
+- php -l bez chyb: public/sprava/index.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŇů
+```
+
+</details>
+
+### T05-05 Fotka a telefon Roberta v detailu (render-remax-detail.php) (0.1 min)
+
+- bez nálezů
+- php -l bez chyb: public/lib/render-remax-detail.php
+
+<details><summary>odpověď modelu</summary>
+
+```
+BEZ NÁLEZŮ
+```
+
+</details>
+
+### T05-06 Kulatá fotka makléře (remax-detail.css) (0.1 min)
+
+- NÁLEZ: src/styles/remax-detail.css: Chybí ukončovací závorka `}` po definici třídy `.rd-makler-foto` v přidaném bloku, což způsobí syntaktickou chybu v CSS.
+
+<details><summary>odpověď modelu</summary>
+
+```
+NÁLEZ: src/styles/remax-detail.css: Chybí ukončovací závorka `}` po definici třídy `.rd-makler-foto` v přidaném bloku, což způsobí syntaktickou chybu v CSS.
+```
+
+</details>
+
