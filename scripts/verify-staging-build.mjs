@@ -49,6 +49,22 @@ for (const soubor of ['dist/index.php', 'dist/nabidka.php', 'dist/lib/canarex-da
   await access(soubor);
 }
 
+// Dávka 4: fotky přes náš server, detail REMAX West a správa poptávek; partner, od kterého jsou nabídky, se na webu neuvádí.
+for (const soubor of ['dist/foto.php', 'dist/lib/foto.php', 'dist/lib/bez-partnera.php', 'dist/lib/render-remax-detail.php', 'dist/lib/sprava.php', 'dist/sprava/index.php']) {
+  await access(soubor);
+}
+const chyba404 = await readFile('dist/404.html', 'utf8');
+for (const [nazev, html] of [['vypis', vypis], ['detail', detail], ['vypis-remax', vypisRemax], ['detail-remax', detailRemax], ['ochrana-osobnich-udaju', ochrana], ['404', chyba404]]) {
+  if (/canarex/i.test(html)) {
+    throw new Error(`Stránka ${nazev} zmiňuje CanarexReal.`);
+  }
+}
+for (const [nazev, html] of [['ochrana-osobnich-udaju', ochrana], ['404', chyba404]]) {
+  if (html.includes('%%TN_')) {
+    throw new Error(`Stránka ${nazev} má nevyplněné místo %%TN_…%% (PHP ji nevyplňuje).`);
+  }
+}
+
 let indexHtml = true;
 try {
   await access('dist/index.html');
