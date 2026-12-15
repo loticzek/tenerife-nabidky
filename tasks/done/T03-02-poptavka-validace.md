@@ -82,3 +82,17 @@ function tn_poptavka_delka(string $text): int
     return (int) preg_match_all('/./us', $text);
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:00:51
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T03-02
+- základ: main
+- commit: 801dc747fe3b6a9d2df7408eee994426d0f42aba
+- změněné soubory: public/lib/poptavka-validace.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

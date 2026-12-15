@@ -101,3 +101,17 @@ Vytvoř nový soubor `src/styles/mapa.css` přesně s tímto obsahem. Nic nepři
   text-transform: uppercase;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:08:57
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T03-17
+- základ: task/T03-16
+- commit: 0bee55a0e04b9040309ab3a4d51ad70ee75408b1
+- změněné soubory: src/styles/mapa.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

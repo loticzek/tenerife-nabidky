@@ -32,3 +32,17 @@ for (const soubor of ['dist/poptavka.php', 'dist/lib/poptavka.php', 'dist/lib/re
 
 for (const soubor of ['dist/index.php', 'dist/nabidka.php', 'dist/lib/canarex-data.php', 'dist/lib/varianta.php', 'dist/lib/render-remax-vypis.php']) {
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:14:18
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T03-25
+- základ: main
+- commit: 1d3ac720a54ed3f01f736376b688887b1aee8ac8
+- změněné soubory: scripts/verify-staging-build.mjs
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

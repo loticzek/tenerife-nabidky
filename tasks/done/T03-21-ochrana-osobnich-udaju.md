@@ -106,3 +106,17 @@ const home = import.meta.env.BASE_URL;
   }
 </style>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:11:58
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.9
+- větev: task/T03-21
+- základ: main
+- commit: 8098775e5f010031f4a47e2f00546b9017dcab1f
+- změněné soubory: src/pages/ochrana-osobnich-udaju.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

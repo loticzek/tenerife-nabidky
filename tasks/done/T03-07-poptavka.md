@@ -108,3 +108,17 @@ function tn_poptavka_zpracuj(array $server, array $post, array $config, int $ted
     return $vysledek('odeslano');
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:04:34
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T03-07
+- základ: task/T03-06
+- commit: efa39b9cb806c3e0186c763f8645666206a447d7
+- změněné soubory: public/lib/poptavka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

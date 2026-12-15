@@ -23,3 +23,17 @@ tímto:
 ```astro
         <span><a href={`${import.meta.env.BASE_URL}ochrana-osobnich-udaju/`}>Informační povinnost</a></span>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:13:15
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T03-23
+- základ: main
+- commit: 2da8697f9fdfe3e23ce5936ccf52d88f28163e8c
+- změněné soubory: src/components/RemaxFooter.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

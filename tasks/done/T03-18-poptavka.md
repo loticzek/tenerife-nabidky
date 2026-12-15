@@ -113,3 +113,17 @@ Vytvoř nový soubor `src/styles/poptavka.css` přesně s tímto obsahem. Nic ne
   background: var(--rw-secondary-hover);
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:09:21
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T03-18
+- základ: task/T03-17
+- commit: dc3bf2bec790e96c78e4798aca7314ffe4f30d37
+- změněné soubory: src/styles/poptavka.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

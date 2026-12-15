@@ -94,3 +94,17 @@ function tn_uloziste_procisti(PDO $pdo, int $ted): int
     return $smaz->rowCount();
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:01:53
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T03-04
+- základ: task/T03-03
+- commit: c25f0796ff4cc733e849332341eee3c2c7450dda
+- změněné soubory: public/lib/poptavka-uloziste.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

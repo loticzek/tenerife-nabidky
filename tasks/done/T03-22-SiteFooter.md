@@ -66,3 +66,17 @@ tímto:
     color: var(--ink);
   }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:12:39
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.7
+- větev: task/T03-22
+- základ: main
+- commit: 09a1b37a89d992ca9a4edf120af3060ff8653bfb
+- změněné soubory: src/components/SiteFooter.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

@@ -69,3 +69,17 @@ export function vykresliMapu(prvek) {
   }
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:08:35
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T03-16
+- základ: task/T03-15
+- commit: 64fd95eaf190f0b183b46f7731c9fd55fb4bd0d6
+- změněné soubory: src/scripts/mapa-leaflet.js
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

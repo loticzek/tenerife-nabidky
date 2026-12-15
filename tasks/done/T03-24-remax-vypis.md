@@ -26,3 +26,17 @@ tímto:
   /* jako jejich list.min.css: modrá a obrázek města dole uprostřed (data/brand/bg-filter.webp od PO) */
   background: var(--rw-primary) url('../../data/brand/bg-filter.webp') no-repeat center bottom;
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:13:52
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T03-24
+- základ: main
+- commit: ac8ad5da572b80bdee993a121441c932ae12811a
+- změněné soubory: src/styles/remax-vypis.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

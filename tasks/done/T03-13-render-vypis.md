@@ -38,3 +38,17 @@ tímto:
     $html .= tn_mapa_vypis_html($vysledky);
     $html .= '<div class="vypis-mrizka">';
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:07:30
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T03-13
+- základ: task/T03-10
+- commit: 50f146f4d0051b444a29526fe53ab0a69c72e493
+- změněné soubory: public/lib/render-vypis.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

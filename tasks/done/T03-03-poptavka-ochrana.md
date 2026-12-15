@@ -104,3 +104,17 @@ function tn_ochrana_casy(string $soubor): array
     return $casy;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:01:23
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T03-03
+- základ: task/T03-02
+- commit: f8c3b3c81d644b9bace2e63cbfe538f06f128af6
+- změněné soubory: public/lib/poptavka-ochrana.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

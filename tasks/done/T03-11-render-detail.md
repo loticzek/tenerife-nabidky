@@ -60,3 +60,17 @@ tímto:
     $html .= tn_mapa_detail_html($d);
     $html .= tn_poptavka_html($id, $ted ?? time(), $poptavka);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:06:41
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T03-11
+- základ: task/T03-10
+- commit: c72deec579c479a487917d702ce075b5fbcf2d5d
+- změněné soubory: public/lib/render-detail.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

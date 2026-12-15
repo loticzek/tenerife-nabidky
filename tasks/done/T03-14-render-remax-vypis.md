@@ -38,3 +38,17 @@ tímto:
     $html .= tn_mapa_vypis_html($vysledky);
     $html .= '<div class="rw-karty">';
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:07:53
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T03-14
+- základ: task/T03-10
+- commit: f955493da46523dcdbf3260b61f93aea68113649
+- změněné soubory: public/lib/render-remax-vypis.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

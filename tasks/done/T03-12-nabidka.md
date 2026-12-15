@@ -37,3 +37,17 @@ tímto:
 ```php
 ['DETAIL' => tn_detail_html($detail, time(), tn_poptavka_vysledek($_GET['poptavka'] ?? null)), 'PREPINAC' => $prepinac]
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:07:06
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T03-12
+- základ: task/T03-11
+- commit: e69100dd4bc1ceb4a0569619c9719c3ee8477985
+- změněné soubory: public/nabidka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

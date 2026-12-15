@@ -23,3 +23,17 @@ export default defineConfig({
   }
 });
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:00:23
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 5.8
+- větev: task/T03-01
+- základ: main
+- commit: f0367ac9e5624fc3f17cac11ae6f332da9ee26d4
+- změněné soubory: vitest.config.mjs
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

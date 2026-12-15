@@ -27,19 +27,17 @@ import '../styles/mapa.css';
 import '../styles/poptavka.css';
 ```
 
-2) Nahraď blok (2 řádky) (kotva: `    <RemaxFooter />`)
+2) Nahraď řádek (kotva: `{image && <meta property="og:image" content={image} />}`)
 
 ```astro
-    <RemaxFooter />
-  </body>
+    {image && <meta property="og:image" content={image} />}
 ```
 
 tímto:
 
 ```astro
-    <RemaxFooter />
+    {image && <meta property="og:image" content={image} />}
     <script>
       import '../scripts/mapa.js';
     </script>
-  </body>
 ```

@@ -27,3 +27,17 @@ for (const prvek of document.querySelectorAll('[data-mapa]')) {
   }
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:08:12
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.3
+- větev: task/T03-15
+- základ: main
+- commit: d29ff4ccfec12810b01f3d1ceeb950ff4e0494b7
+- změněné soubory: src/scripts/mapa.js
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

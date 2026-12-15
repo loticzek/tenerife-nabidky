@@ -32,3 +32,9 @@ Po běhu: review z `reports/overeni-*.md` a Diagnóz, UI přes `python C:\Progra
 ## Bez souhlasu PO
 Žádný git push, merge, deploy, mazání mimo dočasné složky, instalace služeb, placené služby, hesla a klíče. Merge a push dělá PO
 tlačítky v dashboardu; kroky stojí v `PLAYBOOK.md`, část „Sloučení a odeslání na GitHub“ (odkaž na ně, nevymýšlej vlastní).
+
+## Evidence času
+Jako úplně poslední krok každé své odpovědi (i krátké) zapiš čas, jinak v dashboardu (Čas práce) u projektu chybí Claude i Martin:
+`python3 "$HOME/mnt/Programming/ATLAS/repos/vibe-runner/worklog.py" turn --projekt tenerife-nabidky --model "<tvůj model, např. Opus 5.5>" --od <čas odeslání Martinovy zprávy, ISO s posunem, např. 2026-12-15T19:59+01:00> --session <id>`
+`--session` je stejné po celou konverzaci (id z kontextu, jinak `YYYYMMDD-HHMM` první zprávy). `--od` je čas zprávy, ne čas zápisu. Podrobnosti:
+`C:\Programming\ATLAS\repos\vibe-runner\INSTRUKCE-CLAUDE.md`, část „Evidence času“.

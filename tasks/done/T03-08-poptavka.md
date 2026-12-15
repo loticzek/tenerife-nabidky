@@ -73,3 +73,17 @@ $cil = $vysledek['nabidka'] > 0
     : './';
 header('Location: ' . $cil, true, 303);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:05:04
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T03-08
+- základ: task/T03-07
+- commit: b258790cd3e9726e74529bbff3e0ffe8cd97f1bf
+- změněné soubory: public/poptavka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

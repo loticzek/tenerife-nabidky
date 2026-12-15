@@ -83,3 +83,17 @@ function tn_mapa_detail_html(array $d): string
         . '<p class="mapa-poznamka">Poloha je přibližná. <a href="' . tn_e($odkaz) . '" rel="noopener">Otevřít větší mapu</a></p></section>';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:06:12
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T03-10
+- základ: task/T03-09
+- commit: f26f56d49230a12512d5a70b3dc6877fad44cca0
+- změněné soubory: public/lib/render-mapa.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

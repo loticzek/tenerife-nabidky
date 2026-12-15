@@ -160,3 +160,17 @@ function tn_upozorni(array $config, array $p, int $nabidka, string $titulek, str
     return $posli($zprava['to'], $zprava['subject'], $zprava['body'], $zprava['headers']) === true ? 'sent' : 'failed';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 20:03:56
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.9
+- větev: task/T03-06
+- základ: task/T03-05
+- commit: c5af8d0ecc2c31ea843f04c4e0217986e5b56a5d
+- změněné soubory: public/lib/poptavka-upozorneni.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

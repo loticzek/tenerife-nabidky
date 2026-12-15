@@ -144,6 +144,12 @@ v `ignorovat`. Řídicí soubory: `data/leaflet/`, `data/brand/bg-filter.webp`, 
 `runner.py`, Linux) 25/25 červených, bez nálezů lintu; vzorové řešení úkol po úkolu na své větvi 25/25 zelených; po
 sloučení 195 testů, `astro check` 0 chyb, staging build + verify OK, smoke 6/6 (Linux). `deploy.py` vyzkoušen proti
 místnímu FTP a PHP serveru (nahrání, zámek složky dat, detail s formulářem).
+Běh 2026-12-15 20:15: 23/25 napoprvé, nezelená. T03-19 (BaseLayout) selhal: gemma opisovala řádek `</body>` bez „>“,
+SEARCH nenašel místo a model se zacyklil až do limitu odpovědi (diagnóza „přesahuje kontext“ je zavádějící, vstup byl 16k);
+T03-20 čekal na T03-19. Zkušební sloučení neprošlo jen kvůli tomu (integrační test hledá skript mapy). Oprava: skript mapy
+v obou layoutech do hlavičky za řádek og:image (Astro ho stejně vloží jako modul, ověřeno buildem), test `layouty`
+upraven, T03-19 `pripraveno_k_opakovani`, T03-20 se uvolní sám. Poučení: v diff úkolech nekotvit na zavírací značky
+`</body>`/`</html>`.
 
 **Dávka 2 (2026-12-14, spuštěna PO, běh 22:37):** varianta REMAX West (věrná kopie) + přepínač, varianta
 Claude za Roberta osobně. 21 úkolů T02-01 až T02-21, všechny s přesným kódem od Clauda (HTML výstup hlídaný testem,
