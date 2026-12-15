@@ -39,3 +39,17 @@ tímto:
         . '<p class="rd-makler-jmeno">Robert Benoni</p>'
         . '<p><a href="tel:' . str_replace(' ', '', TN_MAKLER_TELEFON) . '">' . TN_MAKLER_TELEFON . '</a></p>'
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 23:30:50
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.1
+- větev: task/T05-05
+- základ: main
+- commit: a0697b20b081954350f9d1d5b67106f0e7d79597
+- změněné soubory: public/lib/render-remax-detail.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

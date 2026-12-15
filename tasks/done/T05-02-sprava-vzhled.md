@@ -45,3 +45,17 @@ function tn_sprava_html_prihlaseni(string $zprava = '', string $odkaz = '', bool
     }
     return tn_sprava_stranka('Přihlášení', $obsah . '<form method="post" action="?a=prihlasit">'
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 23:27:46
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T05-02
+- základ: task/T05-01
+- commit: 72be144c72d356719f2e584596936e76013e835c
+- změněné soubory: public/lib/sprava-vzhled.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

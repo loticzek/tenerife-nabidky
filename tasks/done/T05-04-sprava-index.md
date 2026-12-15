@@ -36,3 +36,17 @@ tímto:
 ```php
     : [dirname(__DIR__) . '/lib/poptavka-config.php', dirname(__DIR__) . '/lib/sprava-config.php', dirname(__DIR__) . '/lib/propojeni-config.php'];
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 23:29:45
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.9
+- větev: task/T05-04
+- základ: task/T05-03
+- commit: 89a33f6eb3a5c0668b9eef6daa78561b1dfabf83
+- změněné soubory: public/sprava/index.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

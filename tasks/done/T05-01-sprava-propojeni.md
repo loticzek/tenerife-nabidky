@@ -106,3 +106,17 @@ function tn_propojeni_mezistranka(string $kam): string
         . '<body><p>Přihlášení proběhlo. <a href="' . $odkaz . '">Pokračovat do správy poptávek</a></p></body></html>';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 23:27:13
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.5
+- větev: task/T05-01
+- základ: main
+- commit: bfb50ea641c5e6c4aad31a7245b87d34a06b840e
+- změněné soubory: public/lib/sprava-propojeni.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

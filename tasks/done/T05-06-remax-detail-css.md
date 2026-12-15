@@ -40,3 +40,17 @@ tímto:
   border-radius: 50%;
   background: var(--line) url('../../data/brand/robert-benoni-300.webp') center / cover no-repeat;
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 23:31:56
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.1
+- větev: task/T05-06
+- základ: main
+- commit: 13afdc9a45f36cf2dfe88d0068d71d6fcdbe9d2f
+- změněné soubory: src/styles/remax-detail.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)
