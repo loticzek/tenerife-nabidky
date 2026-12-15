@@ -23,3 +23,17 @@ tímto:
 ```php
 const TN_VARIANTA_VYCHOZI = 'remax';
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:35:37
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T04-05
+- základ: main
+- commit: 853d24c306c2717d27adb82fbb21f39063e81195
+- změněné soubory: public/lib/varianta.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

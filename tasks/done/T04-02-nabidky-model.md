@@ -108,3 +108,17 @@ tímto:
 ```php
         'popis' => is_array($popis) ? tn_popis_bez_partnera($popis) : null,
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:34:03
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T04-02
+- základ: task/T04-01
+- commit: 14cce1b36037fe13b55bfd848b21be17f82a3940
+- změněné soubory: public/lib/nabidky-model.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

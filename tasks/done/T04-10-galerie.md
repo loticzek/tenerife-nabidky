@@ -79,3 +79,17 @@ function pripravGalerii(galerie) {
 
 document.querySelectorAll('[data-galerie]').forEach(pripravGalerii);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:38:50
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T04-10
+- základ: task/T04-09
+- commit: 0dfc006836d710876cf515f5cd608339c586f459
+- změněné soubory: src/scripts/galerie.js
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

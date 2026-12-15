@@ -168,3 +168,17 @@ function tn_uloziste_smaz(PDO $pdo, int $id, string $prostredi): bool
 }
 
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:43:26
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.7
+- větev: task/T04-19
+- základ: main
+- commit: 69ed59ab3661816c57c9a0c8dccfc3ffd3e75211
+- změněné soubory: public/lib/poptavka-uloziste.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

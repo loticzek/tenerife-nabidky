@@ -172,3 +172,17 @@ function tn_foto_uklid(string $slozka, array $zname, int $max): int
     return $smazano;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:34:52
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.8
+- větev: task/T04-03
+- základ: task/T04-02
+- commit: 47b382affe54b11b52e5683711e89c2cfc7975d7
+- změněné soubory: public/lib/foto.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

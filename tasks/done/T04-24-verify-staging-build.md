@@ -45,3 +45,17 @@ for (const [nazev, html] of [['ochrana-osobnich-udaju', ochrana], ['404', chyba4
 }
 
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:47:26
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T04-24
+- základ: main
+- commit: 2595ec75ef8721e24daf85cbd7230746b0cc4c27
+- změněné soubory: scripts/verify-staging-build.mjs
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

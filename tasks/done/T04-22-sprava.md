@@ -146,3 +146,17 @@ function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookie
     return $stranka(tn_sprava_stranka('Nenalezeno', '<p>Tahle stránka správy neexistuje.</p>'), 404);
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:46:29
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.9
+- větev: task/T04-22
+- základ: task/T04-21
+- commit: 2f5a1de8dd733afc2f74221cce363622fcb37fb7
+- změněné soubory: public/lib/sprava.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

@@ -57,3 +57,17 @@ $vysledek = tn_poptavka_vysledek($_GET['poptavka'] ?? null);
 $html = $remax ? tn_remax_detail_html($detail, time(), $vysledek) : tn_detail_html($detail, time(), $vysledek);
 echo tn_sablona($sablona, ['TITULEK' => $titulek, 'POPIS' => $popis, 'OBRAZEK' => $obrazek], ['DETAIL' => $html, 'PREPINAC' => $prepinac]);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:37:27
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T04-08
+- základ: task/T04-07
+- commit: 572f6160edefac48db6513e9764e38d7c65b2743
+- změněné soubory: public/nabidka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

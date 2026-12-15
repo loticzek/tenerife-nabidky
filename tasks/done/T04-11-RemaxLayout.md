@@ -77,3 +77,17 @@ const home = import.meta.env.BASE_URL;
   </body>
 </html>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:39:20
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T04-11
+- základ: task/T04-10
+- commit: f38151a6a3a9e845b39d8f00fb9b23efce84b914
+- změněné soubory: src/layouts/RemaxLayout.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

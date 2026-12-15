@@ -116,3 +116,17 @@ function tn_partner_radek(array $casti): array
     return $novy;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:33:27
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.3
+- větev: task/T04-01
+- základ: main
+- commit: d5dafdfff15b37c17ece0ff22d86af017f9c1e25
+- změněné soubory: public/lib/bez-partnera.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

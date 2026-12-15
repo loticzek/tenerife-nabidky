@@ -178,3 +178,17 @@ function tn_sprava_csv(array $poptavky): string
     return $csv;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:45:32
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.1
+- větev: task/T04-21
+- základ: task/T04-20
+- commit: 79a38b160631b60f7434c467b5cfbce463423730
+- změněné soubory: public/lib/sprava-vzhled.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

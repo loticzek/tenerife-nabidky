@@ -50,3 +50,17 @@ header('Content-Type: ' . $foto['typ']);
 header('Content-Length: ' . filesize($foto['cesta']));
 readfile($foto['cesta']);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:35:13
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T04-04
+- základ: task/T04-03
+- commit: 85e8e8a940f351c5755a7b2a459d70467141e1e5
+- změněné soubory: public/foto.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

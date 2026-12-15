@@ -75,3 +75,17 @@ const home = import.meta.env.BASE_URL;
 
 </style>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:41:17
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T04-15
+- základ: main
+- commit: b2b86ec7d01e0979e551d19c90b09187448959f3
+- změněné soubory: src/components/SiteFooter.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

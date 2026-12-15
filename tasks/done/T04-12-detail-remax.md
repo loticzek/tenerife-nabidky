@@ -24,3 +24,17 @@ import RemaxLayout from '../../layouts/RemaxLayout.astro';
   <div class="rw-detail">%%TN_DETAIL%%</div>
 </RemaxLayout>
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:39:42
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T04-12
+- základ: task/T04-11
+- commit: 66dcbd94c537a6a792e00b575717c7e4073864e9
+- změněné soubory: src/pages/sablony/detail-remax.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

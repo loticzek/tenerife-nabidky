@@ -123,3 +123,17 @@ function tn_remax_galerie_html(array $fotky, string $titulek): string
     return $html . '</div>';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:36:51
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.8
+- větev: task/T04-07
+- základ: task/T04-06
+- commit: b054a991ea42f091917cd5a695b35854b58f983e
+- změněné soubory: public/lib/render-remax-detail.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

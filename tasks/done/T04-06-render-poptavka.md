@@ -37,3 +37,17 @@ tímto:
 ```php
     $html .= '<h2 id="zajem-nadpis">' . tn_e($nadpis) . '</h2>';
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:36:05
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T04-06
+- základ: main
+- commit: 4a211c65267939c57203ed17151dd313951c9234
+- změněné soubory: public/lib/render-poptavka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

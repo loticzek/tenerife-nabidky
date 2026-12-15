@@ -55,3 +55,17 @@ foreach ($hlavicky as $hlavicka) {
 }
 echo $telo;
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:46:53
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T04-23
+- základ: task/T04-22
+- commit: ee45aa60466276c850931ff901e5697af0b945b4
+- změněné soubory: public/sprava/index.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

@@ -209,3 +209,17 @@ function tn_sprava_relace_zrus_ostatni(string $dir, string $kdo, string $nechat)
     }
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-15 22:44:23
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.9
+- větev: task/T04-20
+- základ: task/T04-19
+- commit: 7320b03c0c9144d77e9a3c76c769c832b49152f5
+- změněné soubory: public/lib/sprava-prihlaseni.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)
