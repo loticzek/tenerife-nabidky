@@ -2,8 +2,11 @@
 // Převod položek z API Canarex na jednotný tvar pro web (výpis i detail). Jen čtení polí, žádná síť.
 declare(strict_types=1);
 
+require_once __DIR__ . '/bez-partnera.php';
+
 const TN_STAVY = [1 => 'na-prodej', 2 => 'prodano', 3 => 'rezervovano'];
 const TN_FOTO_PREFIX = 'https://media.canarexreal.com/';
+const TN_FOTO_SOUBOR = '/^[A-Za-z0-9][A-Za-z0-9_-]{0,100}\.(?:jpe?g|png|webp)$/i';
 
 // Sjednocení různých zápisů téže lokality (klíč = malá písmena bez diakritiky a interpunkce).
 const TN_LOKALITY_ALIASES = [
@@ -47,10 +50,17 @@ function tn_lokalita(?string $lokace): string
     return TN_LOKALITY_ALIASES[tn_klic($text)] ?? $text;
 }
 
-/** Adresa fotky jen z media.canarexreal.com, jinak prázdný řetězec. */
-function tn_foto(mixed $url): string
+/**
+ * Adresa fotky přes náš server (foto.php?id=<nabídka>&f=<soubor>); původní adresu web neukazuje. Fotka odjinud než
+ * z úložiště API nebo s nečekaným jménem souboru = prázdný řetězec.
+ */
+function tn_foto(mixed $url, int $index): string
 {
-    return is_string($url) && str_starts_with($url, TN_FOTO_PREFIX) && !preg_match('/[\s"\'<>]/', $url) ? $url : '';
+    if (!is_string($url) || !str_starts_with($url, TN_FOTO_PREFIX)) {
+        return '';
+    }
+    $soubor = substr($url, (int) strrpos($url, '/') + 1);
+    return preg_match(TN_FOTO_SOUBOR, $soubor) === 1 ? 'foto.php?id=' . $index . '&f=' . $soubor : '';
 }
 
 function tn_prvni_nazev(mixed $obal, string $klic): string
@@ -82,7 +92,7 @@ function tn_polozka(array $t): ?array
     $cena = tn_cele($t['cena_v_eur'] ?? null);
     return [
         'id' => $index,
-        'titulek' => is_string($titulek) ? trim($titulek) : '',
+        'titulek' => is_string($titulek) ? tn_bez_partnera(trim($titulek)) : '',
         'cena' => $cena > 0 ? $cena : null,
         'loznice' => tn_cele($t['loznice'] ?? null),
         'koupelny' => tn_cele($t['koupelny'] ?? null),
@@ -93,7 +103,7 @@ function tn_polozka(array $t): ?array
         'obec' => is_string($adresa['mesto'] ?? null) ? trim($adresa['mesto']) : '',
         'lat' => tn_souradnice($adresa['lat'] ?? null),
         'lng' => tn_souradnice($adresa['lng'] ?? null),
-        'foto' => tn_foto($obrazky[0]['url'] ?? null),
+        'foto' => tn_foto($obrazky[0]['url'] ?? null, $index),
         'poradi' => tn_cele($t['poradi'] ?? null),
     ];
 }
@@ -107,10 +117,10 @@ function tn_detail(array $l): ?array
     }
     $obrazky = is_array($l['obrazky'] ?? null) ? array_values(array_filter($l['obrazky'], 'is_array')) : [];
     usort($obrazky, fn (array $a, array $b): int => tn_cele($a['poradi'] ?? null) <=> tn_cele($b['poradi'] ?? null));
-    $fotky = array_values(array_filter(array_map(fn (array $o): string => tn_foto($o['url'] ?? null), $obrazky)));
+    $fotky = array_values(array_filter(array_map(fn (array $o): string => tn_foto($o['url'] ?? null, $zaklad['id']), $obrazky)));
     $vybaveni = [];
     foreach ((is_array($l['inzeraty_piktogramy'] ?? null) ? $l['inzeraty_piktogramy'] : []) as $piktogram) {
-        $nazev = is_array($piktogram) && is_string($piktogram['name'] ?? null) ? trim($piktogram['name']) : '';
+        $nazev = is_array($piktogram) && is_string($piktogram['name'] ?? null) ? tn_bez_partnera(trim($piktogram['name'])) : '';
         if ($nazev !== '' && !in_array($nazev, ['ložnice', 'koupelny', 'velikost'], true) && !in_array($nazev, $vybaveni, true)) {
             $vybaveni[] = $nazev;
         }
@@ -119,7 +129,7 @@ function tn_detail(array $l): ?array
     $zaklad['foto'] = $fotky[0] ?? $zaklad['foto'];
     return $zaklad + [
         'fotky' => $fotky,
-        'popis' => is_array($popis) ? $popis : null,
+        'popis' => is_array($popis) ? tn_popis_bez_partnera($popis) : null,
         'vybaveni' => $vybaveni,
     ];
 }
