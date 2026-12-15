@@ -10,6 +10,8 @@ require_once __DIR__ . '/render-mapa.php';
 require_once __DIR__ . '/render-poptavka.php';
 require_once __DIR__ . '/render-remax-karta.php';
 
+const TN_MAKLER_TELEFON = '+420 777 990 303';
+
 /** $d = tn_detail(); $ted = čas zobrazení formuláře; $poptavka = výsledek odeslání z adresy (tn_poptavka_vysledek). */
 function tn_remax_detail_html(array $d, int $ted, string $poptavka = ''): string
 {
@@ -43,7 +45,9 @@ function tn_remax_detail_html(array $d, int $ted, string $poptavka = ''): string
     ]) . '</dl></div>';
 
     $html .= '<div class="rd-vpravo"><section class="rd-makler"><h2>Kontaktujte makléře nemovitosti</h2>'
+        . '<div class="rd-makler-foto" role="img" aria-label="Robert Benoni"></div>'
         . '<p class="rd-makler-jmeno">Robert Benoni</p>'
+        . '<p><a href="tel:' . str_replace(' ', '', TN_MAKLER_TELEFON) . '">' . TN_MAKLER_TELEFON . '</a></p>'
         . '<p><a href="mailto:' . TN_KONTAKT_EMAIL . '">' . TN_KONTAKT_EMAIL . '</a></p></section>'
         . tn_poptavka_html($id, $ted, $poptavka, 'Potřebujete poradit / máte zájem o prohlídku?') . '</div>';
     $html .= '</div></div>';
