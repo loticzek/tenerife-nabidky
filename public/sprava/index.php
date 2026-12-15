@@ -15,13 +15,13 @@ header('X-Frame-Options: DENY');
 header('Referrer-Policy: same-origin');
 header("Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'");
 
-// Nastavení poptávek a hashe hesel jsou jen na serveru (nahrává nasazovací sada), nikdy v gitu.
+// Nastavení poptávek, hashe hesel a klíč propojení se správou RSH jsou jen na serveru (nahrává nasazovací sada), nikdy v gitu.
 // Proměnná TN_SPRAVA_CONFIG jen pro testy (jeden soubor s celým nastavením).
 $config = [];
 $testy = getenv('TN_SPRAVA_CONFIG');
 $soubory = is_string($testy) && $testy !== ''
     ? [$testy]
-    : [dirname(__DIR__) . '/lib/poptavka-config.php', dirname(__DIR__) . '/lib/sprava-config.php'];
+    : [dirname(__DIR__) . '/lib/poptavka-config.php', dirname(__DIR__) . '/lib/sprava-config.php', dirname(__DIR__) . '/lib/propojeni-config.php'];
 foreach ($soubory as $soubor) {
     $nactene = is_file($soubor) ? require $soubor : null;
     if (is_array($nactene)) {
