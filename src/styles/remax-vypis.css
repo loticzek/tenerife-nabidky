@@ -40,7 +40,8 @@
 /* Panel filtrů */
 .rw-filtr-panel {
   padding: 40px 20px;
-  background: var(--rw-primary);
+  /* jako jejich list.min.css: modrá a obrázek města dole uprostřed (data/brand/bg-filter.webp od PO) */
+  background: var(--rw-primary) url('../../data/brand/bg-filter.webp') no-repeat center bottom;
   color: #ffffff;
 }
 
