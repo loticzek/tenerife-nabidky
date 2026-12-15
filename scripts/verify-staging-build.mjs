@@ -36,6 +36,15 @@ for (const [nazev, html, misto] of [['vypis', vypis, '%%TN_VYPIS%%'], ['detail',
   }
 }
 
+// Dávka 3: poptávkový formulář, mapa a stránka o ochraně osobních údajů (noindex jako ostatní stránky stagingu).
+const ochrana = await readFile('dist/ochrana-osobnich-udaju/index.html', 'utf8');
+if (!ochrana.includes('name="robots" content="noindex,nofollow"') || !ochrana.includes('Informace o zpracování osobních údajů')) {
+  throw new Error('Stránka ochrany osobních údajů: chybí noindex,nofollow nebo nadpis.');
+}
+for (const soubor of ['dist/poptavka.php', 'dist/lib/poptavka.php', 'dist/lib/render-poptavka.php', 'dist/lib/render-mapa.php', 'dist/lib/qr.php']) {
+  await access(soubor);
+}
+
 for (const soubor of ['dist/index.php', 'dist/nabidka.php', 'dist/lib/canarex-data.php', 'dist/lib/varianta.php', 'dist/lib/render-remax-vypis.php']) {
   await access(soubor);
 }
