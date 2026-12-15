@@ -20,11 +20,11 @@ nikdo ručně neaktualizuje: nové a prodané nabídky se projeví do týdne bez
 | Výpis nabídek s filtry (typ, lokalita, cena od–do, ložnice, řazení, „Zobrazit i prodané“) a stránkováním | 1 | hotovo |
 | Detail nabídky: galerie, popis, parametry, vybavení, odkaz pro sdílení s fotkou, kontakt na Roberta (zatím e-mail) | 1 | hotovo |
 | Kostra a vzhled převzaté z RSH (brand REMAX West, hlavička, patička, 404, staging build) | 1 | hotovo |
-| Dvě varianty vzhledu s přepínačem, Robert vybere: „REMAX West“ (věrná kopie výpisu remax-west.cz) a „Claude“ (dávka 1, za Roberta osobně) | 2 | připraveno |
-| Mapa nabídek (výpis i detail) | 3 | plán |
-| Kontaktní formulář u nabídky + upozornění e-mailem Robertovi, stránka o ochraně údajů (převzato z RSH) | 3 | plán |
-| Nasazovací sada: staging FORPSI `staging.martinkosar.cz/tenerife-nabidky/` (.htaccess/web.config, CSP pro fotky Canarex) | 3 | plán |
-| Po výběru varianty: odstranit přepínač a nevybranou variantu (u REMAX West i věrná kopie detailu) | 3 | plán |
+| Dvě varianty vzhledu s přepínačem, Robert vybere: „REMAX West“ (věrná kopie výpisu remax-west.cz) a „Claude“ (dávka 1, za Roberta osobně) | 2 | hotovo |
+| Mapa nabídek (výpis i detail), Leaflet + OpenStreetMap | 3 | připraveno |
+| Poptávkový formulář u nabídky + upozornění e-mailem Robertovi, stránka o ochraně údajů (převzato z RSH) | 3 | připraveno |
+| Nasazovací sada: staging FORPSI `staging.martinkosar.cz/tenerife-nabidky/` (web.config, CSP pro fotky Canarex a mapu) | 3 | připraveno |
+| Po výběru varianty: odstranit přepínač a nevybranou variantu (u REMAX West i věrná kopie detailu) | po výběru Robertem | čeká |
 | Správa kontaktů (převzato z RSH) | 4 | plán |
 | Ostrý web na Active24 na doméně od Roberta, sitemap nabídek | 4+ | čeká na doménu |
 
@@ -40,8 +40,8 @@ nikdo ručně neaktualizuje: nové a prodané nabídky se projeví do týdne bez
 - **Data:** veřejné nabídky z neoficiálního API Canarex. Canarex o webu ví a souhlasí (PO 2026-12-14); doporučeno, aby
   potvrdil i používání API a dal vědět o změnách. Web se ptá API jen ze serveru: seznam nejvýš jednou týdně, detail jen
   u nabídky, která je v seznamu.
-- **Osobní údaje:** dávka 1 žádné nesbírá (kontakt je odkaz na e-mail). Formulář od dávky 2 jako RSH: úložiště mimo web,
-  upozornění e-mailem Robertovi, texty o údajích schvaluje Robert.
+- **Osobní údaje:** poptávkový formulář od dávky 3 jako RSH: úložiště mimo web (zamčené), mazání po 12 měsících,
+  upozornění e-mailem Robertovi, správce BeDeko s.r.o.; text o ochraně údajů schvaluje Robert.
 - **Obsah:** texty webu navrhuje Claude, schvaluje PO a Robert. Popisy nabídek se přebírají z Canarex beze změny.
 - **Produkce:** nasazuje jen PO (ikona v dashboardu). Staging je vždy `noindex`. Pracovní název na webu
   „Nemovitosti na Tenerife“ se změní, až PO dodá název a doménu (slug `tenerife-nabidky` zůstává).

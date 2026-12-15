@@ -53,7 +53,8 @@ describe.skipIf(!phpAvailable)('render-detail.php – chování', () => {
     expect(html).toContain('<section class="detail-popis" aria-labelledby="popis-nadpis"><h2 id="popis-nadpis">Popis</h2><p>Krásný byt.</p></section>');
     expect(html).toContain('<h2 id="vybaveni-nadpis">Vybavení a okolí</h2><ul><li>Terasa</li><li>Komunitní bazén</li></ul>');
     expect(html).toContain('<aside class="detail-zajem" id="zajem" aria-labelledby="zajem-nadpis"><h2 id="zajem-nadpis">Máte o tuto nemovitost zájem?</h2>');
-    expect(html).toContain('href="mailto:west@re-max.cz?subject=Z%C3%A1jem%20o%20nab%C3%ADdku%20260244">Napsat Robertovi</a>');
+    // Dávka 3: místo tlačítka „Napsat Robertovi“ je poptávkový formulář, e-mail zůstává jako druhá možnost.
+    expect(html).toContain('href="mailto:west@re-max.cz?subject=Z%C3%A1jem%20o%20nab%C3%ADdku%20260244">west@re-max.cz</a>');
     expect(plainText(html)).toContain('Číslo nabídky: 260244');
     expect(html.endsWith('</article>')).toBe(true);
   });

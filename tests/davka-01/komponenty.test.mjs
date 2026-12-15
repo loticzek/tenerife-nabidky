@@ -24,7 +24,8 @@ describe('SiteFooter.astro', () => {
       expect(text).toContain(t);
     }
     expect(src).toContain('<a href="mailto:west@re-max.cz">west@re-max.cz</a>');
-    expect(src).not.toMatch(/data-consent-open|ochrana-osobnich-udaju/);
+    // Dávka 3: odkaz na ochranu osobních údajů (poptávkový formulář); lišta cookies dál ne.
+    expect(src).not.toMatch(/data-consent-open/);
   });
 });
 

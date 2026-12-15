@@ -39,6 +39,46 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 - Provozovatel webu ve variantě Claude: zatím (předběžně) **BeDeko s.r.o.** → v dávce 3 do patičky varianty Claude
   řádek o provozovateli, bez loga a značky REMAX West.
 
+**2026-12-14 22:50** (odpověď PO na otázku k dávce 3)
+- Mapa: **Leaflet + OpenStreetMap** (doporučení Clauda). Knihovna Leaflet 1.9.4 (BSD-2) uložená u nás v `data/leaflet/`
+  (žádné CDN), dlaždice z `tile.openstreetmap.org` (bez klíče a poplatků, bez cookies; prohlížeč návštěvníka posílá OSM
+  svou IP, uvedeno na stránce o ochraně údajů). Nová závislost schválena tímto rozhodnutím.
+
+**2026-12-14 noc — dávka 3 (návrh Clauda, „Běžná dávka“, k potvrzení PO tam, kde je to napsané)**
+- **Mapa:** ve výpisu obou variant rozbalovací „Zobrazit na mapě (N)“ se všemi nabídkami podle filtrů (ne jen stránkou);
+  Leaflet a dlaždice se načtou až po rozbalení. V detailu sekce „Poloha“ (přiblížení 14) a odkaz „Otevřít větší mapu“
+  na openstreetmap.org (funguje i bez JavaScriptu). Souřadnice z API jsou často přibližné a víc nabídek sdílí bod:
+  stejné místo = jeden bod, bublina vypíše všechny nabídky s cenou. Body jsou SVG kruhy v barvě značky (CSS).
+  JavaScript jen v `src/scripts/mapa.js` (spouštění) a `mapa-leaflet.js` (dynamicky načtená část ~146 kB); texty z dat
+  jen přes `textContent`.
+- **Poptávkový formulář** v detailu (obě varianty) místo tlačítka „Napsat Robertovi“: jméno a e-mail povinné, telefon
+  a zpráva nepovinné (k potvrzení PO/Robertem); e-mail west@re-max.cz zůstává pod formulářem. Bez JavaScriptu:
+  `poptavka.php` přijme POST a přesměruje (303) zpět na `nabidka.php?id=…&poptavka=<výsledek>#zajem` (odeslano, chyba,
+  limit, vypnuto, server). Ochrany z RSH upravené pro formulář bez JS: past (pole `web`), časová pojistka (skryté `t` =
+  čas zobrazení, 3 s až 24 h), Origin/Referer = hostitel webu, 5 pokusů za hodinu na IP (hash se solí). Roboti dostanou
+  „odesláno“, nic se neuloží. Prostředí: na `staging.*` se ukládá samo, jinde až s `environment` v konfiguraci
+  (na 127.0.0.1 = „Formulář teď nefunguje“).
+- **Úložiště:** SQLite `tenerife-data/poptavky/poptavky.sqlite` (složka dat vedle webu, zamčená `.htaccess`
+  a `web.config`, které zapíše PHP; nasazení navíc zamkne celou `tenerife-data`), mazání po 12 měsících při každé nové
+  poptávce. Sloupec `status` (NEW) pro správu v dávce 4.
+- **Upozornění Robertovi** e-mailem jako v RSH (QR kód telefonu převzatý `qr.php`, jen když zájemce telefon vyplnil),
+  `Reply-To` = zájemce, předmět „[STAGING] Poptávka k nabídce N: jméno“. Adresy jen v `lib/poptavka-config.php` na
+  serveru (v `.gitignore`), nastavuje ikona `_nasazeni\Zapni-upozorneni.cmd`.
+- **Ochrana osobních údajů:** stránka `/ochrana-osobnich-udaju/` převzatá z RSH a upravená (vykání, poptávky, 12 měsíců,
+  OpenStreetMap, jedna nezbytná cookie s variantou). Správce **BeDeko s.r.o.** jako v RSH (provozovatel REMAX West);
+  text je návrh, schvaluje Robert před spuštěním. Odkaz z formuláře a z patiček: ve variantě Claude řádek
+  „Provozovatel webu: BeDeko s.r.o., IČ 28703456 · Ochrana osobních údajů“ (rozhodnutí PO 22:14), ve variantě REMAX West
+  vede „Informační povinnost“ na naši stránku (ne na remax-west.cz). Lišta cookies dál není potřeba.
+- **Pozadí panelu filtrů REMAX West:** `data/brand/bg-filter.webp` od PO, jako jejich `list.min.css` (modrá + obrázek
+  dole uprostřed).
+- **Testy:** `vitest.config.mjs` s `testTimeout: 30000` (B2 dávky 2 padlo na limitu 5 s jen kvůli zátěži PC).
+- **Nasazovací sada staging** (`_nasazeni\`, převzato z RSH): `deploy.ps1` (s blokem `-Relaunched` a `-NaDalku`),
+  `deploy.py` (web.config s CSP: skripty jen naše, `img-src` media.canarexreal.com, tile.openstreetmap.org a `data:`,
+  `style-src 'unsafe-inline'` kvůli stylům, které Astro vkládá do stránky; `.webp`, `index.php`, vlastní 404; zámek
+  `tenerife-data`; kontrola webu včetně detailu s formulářem), `Zapni-upozorneni.cmd`. Dashboard: `staging_url` doplněno.
+  Stránka 404 ze serveru (IIS, `existingResponse="Replace"` jako RSH) nahradí i PHP stránku „Nabídka nenalezena“ statickou
+  404; stav 404 zůstává.
+
 **2026-12-14 noc — dávka 2 (návrh Clauda podle požadavku PO z 20:54, „Běžná dávka“)**
 - Přepínač variant: `?varianta=claude|remax` v adrese, volba se pamatuje v cookie `tn_varianta` (180 dní, HttpOnly,
   SameSite=Lax, `Vary: Cookie`), výchozí je Claude. Lišta „Varianta vzhledu: Claude | REMAX West“ je nad hlavičkou
@@ -92,6 +132,19 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Dávky
 
+**Dávka 3 (2026-12-14, připravena Claudem 23:30):** mapa (Leaflet + OSM), poptávkový formulář s upozorněním e-mailem,
+stránka o ochraně údajů, provozovatel BeDeko v patičce Claude, pozadí filtrů REMAX, delší limit testů, nasazovací sada
+staging. 25 úkolů T03-01 až T03-25, všechny s přesným kódem od Clauda (bezpečnost, osobní údaje, HTML hlídané testem,
+vizuální CSS). Řetězy: poptávka T03-02 → 03 → 04 → 05 → 06 → 07 → 08; detail T03-09 → 10 → 11 → 12, výpisy T03-10 → 13
+a T03-10 → 14; vzhled T03-15 → 16 → 17 → 18 → 19 → 20; ostatní nezávislé. Testy `tests/davka-03/`
+(+ `integrace-davka3.test.mjs` jen v celých testech); upravené testy dávek 1 a 2 tam, kde dávka 3 mění chování
+(tlačítko e-mailu → formulář, BeDeko v patičce, signatura `tn_detail_html`, pozadí panelu). `smoke.toml`: detail s mapou
+(klik na bod otevře bublinu) a formulářem, mapa ve výpisu po rozbalení, stránka ochrany údajů; `tile.openstreetmap.org`
+v `ignorovat`. Řídicí soubory: `data/leaflet/`, `data/brand/bg-filter.webp`, `.gitignore`. Redcheck (skutečný
+`runner.py`, Linux) 25/25 červených, bez nálezů lintu; vzorové řešení úkol po úkolu na své větvi 25/25 zelených; po
+sloučení 195 testů, `astro check` 0 chyb, staging build + verify OK, smoke 6/6 (Linux). `deploy.py` vyzkoušen proti
+místnímu FTP a PHP serveru (nahrání, zámek složky dat, detail s formulářem).
+
 **Dávka 2 (2026-12-14, spuštěna PO, běh 22:37):** varianta REMAX West (věrná kopie) + přepínač, varianta
 Claude za Roberta osobně. 21 úkolů T02-01 až T02-21, všechny s přesným kódem od Clauda (HTML výstup hlídaný testem,
 vizuální CSS). Řetězy: PHP T02-01 → 02 → 03 → 04; vzhled Claude T02-09 → 12 a T02-09 → 13; REMAX T02-16 → 17 → 18 →
@@ -103,7 +156,7 @@ Výsledek běhu 22:37: 21/21 hotovo napoprvé (gemma ~13 min), zelená; zkušebn
 za 6 s, smoke 4/4. Pre-review 1 nález u T02-04 (chybí require pro `tn_remax_razeni_html`) je falešný: funkce je
 v `render-remax-filtry.php`, které výpis načítá. **B2 nesloučeno:** celé testy na `atlas/integration` (22:36, hned po
 pre-review gpt-oss:20b) 23 z 121 neprošlo, všechny na limit 5 s u testů spouštějících PHP (43 s místo 6 s), stejný
-kód 22:27 prošel celý → přetížené PC, ne chyba kódu. Sloučí PO ručně (PLAYBOOK, krok 5). Do dávky 3: delší
+kód 22:27 prošel celý → přetížené PC, ne chyba kódu. PO sloučil ručně a 22:43 odeslal na GitHub (47 commitů). Do dávky 3: delší
 `testTimeout` pro PHP testy, ať B2 nepadá na zátěži.
 
 **Dávka 1 (2026-12-14, schválena a spuštěna PO 20:42):** základ webu a nabídky. 24 úkolů T01-01 až T01-24, všechny

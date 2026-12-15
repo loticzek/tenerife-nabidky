@@ -1,0 +1,45 @@
+---
+id: T03-19
+nazev: Styly a skript mapy ve variantě Claude (BaseLayout.astro)
+soubory:
+  - src/layouts/BaseLayout.astro
+akceptace: npx vitest run tests/davka-03/layouty.test.mjs -t "BaseLayout" && npx vitest run tests/davka-01/komponenty.test.mjs && npm run check && npm run build:staging
+zavisi_na: T03-18
+edit_format: diff
+max_pokusu: 2
+planovac: claude
+---
+**Co uvidíš:** Ve variantě Claude se zobrazí mapa (výpis i detail) a formulář má svůj vzhled.
+
+Uprav `src/layouts/BaseLayout.astro` dvěma změnami níže. Každý blok najdi přesně (je v souboru jen jednou) a nahraď ho uvedeným textem. Nic jiného v souboru neměň a nepiš žádný vysvětlující text mimo úpravy.
+
+1) Nahraď řádek (kotva: `import '../styles/prepinac.css';`)
+
+```astro
+import '../styles/prepinac.css';
+```
+
+tímto:
+
+```astro
+import '../styles/prepinac.css';
+import '../styles/mapa.css';
+import '../styles/poptavka.css';
+```
+
+2) Nahraď blok (2 řádky) (kotva: `    <SiteFooter />`)
+
+```astro
+    <SiteFooter />
+  </body>
+```
+
+tímto:
+
+```astro
+    <SiteFooter />
+    <script>
+      import '../scripts/mapa.js';
+    </script>
+  </body>
+```

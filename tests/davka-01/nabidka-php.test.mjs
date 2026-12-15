@@ -14,7 +14,8 @@ describe('nabidka.php', () => {
     expect(src).toContain('http_response_code(404);');
     expect(src).toContain("'/sablony/detail/index.html'");
     expect(src).toMatch(/'TITULEK' => \$titulek, 'POPIS' => \$popis, 'OBRAZEK' => \$detail\['foto'\]/);
-    expect(src).toContain("['DETAIL' => tn_detail_html($detail)");
+    // Dávka 3: detail dostává čas zobrazení formuláře a výsledek odeslání poptávky z adresy.
+    expect(src).toContain("['DETAIL' => tn_detail_html($detail, time(), tn_poptavka_vysledek($_GET['poptavka'] ?? null))");
     if (phpAvailable) expect(lintPhp(publicFile('nabidka.php'))).toBeNull();
   });
 });

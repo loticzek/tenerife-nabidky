@@ -14,3 +14,5 @@ dist/
 # mezipaměť dat z API Canarex (při testech a smoke)
 tenerife-data/
 .smoke-data/
+# nastavení upozornění na poptávky (jen na serveru, nahrává nasazovací sada)
+public/lib/poptavka-config.php

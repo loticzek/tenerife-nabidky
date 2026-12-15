@@ -44,7 +44,8 @@ describe('SiteFooter Robert', () => {
     expect(src).toContain('<a href="mailto:west@re-max.cz">west@re-max.cz</a>');
     const text = plainText(bezStylu(src));
     expect(text).toContain('Nabídky nemovitostí na Tenerife ve spolupráci s CanarexReal.');
-    expect(text).not.toMatch(/REMAX West|BeDeko|Karla IV|samostatně vlastněna/);
+    // Dávka 3 (PO 2026-12-14 22:14): provozovatel webu BeDeko s.r.o. bez značky REMAX West.
+    expect(text).not.toMatch(/REMAX West|Karla IV|samostatně vlastněna/);
     expect(src).not.toMatch(/remax-west-logo|footer-logo|footer-operator|footer-ownership/);
   });
 });

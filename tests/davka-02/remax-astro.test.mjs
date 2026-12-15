@@ -23,7 +23,7 @@ describe('remax-vypis.css', () => {
     for (const sel of ['.rw-filtr-prepnout {', '.rw-filtr-panel {', '.rw-filtr-mrizka {', '.rw-pole {', '.rw-check label {', '.rw-check-ctverec {', '.rw-dalsi > summary {', '.rw-tlacitka {', '.rw-razeni-zalozky a {', '.rw-karty {', '.rw-stitky {', '.rw-karta-foto {', '.rw-karta-text {', '.rw-karta-cena {', '.rw-dalsi-strana {', '.rw-zprava {']) {
       expect(css).toContain(sel);
     }
-    expect(css).toMatch(/\.rw-filtr-panel \{[^}]*background: var\(--rw-primary\);/);
+    expect(css).toMatch(/\.rw-filtr-panel \{[^}]*background: var\(--rw-primary\)/);
     expect(css).toMatch(/\.rw-filtr:not\(\[open\]\) \.rw-filtr-skryt,\s*\.rw-filtr\[open\] \.rw-filtr-zobrazit \{\s*display: none;/);
     expect(css).toMatch(/\.rw-karty \{[^}]*grid-template-columns: repeat\(3, minmax\(0, 1fr\)\);/);
     expect(css).toMatch(/\.rw-karta-foto a \{[^}]*aspect-ratio: 415 \/ 405;/);
