@@ -43,15 +43,20 @@ function tn_sprava_stranka(string $titulek, string $obsah, ?string $kdo = null, 
         . 'nav{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-bottom:16px}nav form{margin-left:auto}'
         . '.tabulka{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff}th,td{border:1px solid #d5d9e0;padding:8px;text-align:left;vertical-align:top}'
         . 'input,select{font:inherit;max-width:100%;padding:8px}button{font:inherit;background:#0043ff;color:#fff;border:0;padding:10px 16px;cursor:pointer}'
-        . '.smazat{background:#b3261e}.nova{font-weight:bold}.text{white-space:pre-line}.zprava{background:#fff;border-left:4px solid #0043ff;padding:8px 12px}</style>'
+        . '.tlacitko{display:inline-block;background:#0043ff;color:#fff;padding:10px 16px;text-decoration:none}.smazat{background:#b3261e}.nova{font-weight:bold}.text{white-space:pre-line}.zprava{background:#fff;border-left:4px solid #0043ff;padding:8px 12px}</style>'
         . '</head><body><nav>' . $menu . '</nav><main><h1>' . tn_e($titulek) . '</h1>'
         . ($zprava !== '' ? '<p class="zprava" role="status">' . tn_e($zprava) . '</p>' : '')
         . $obsah . '</main></body></html>';
 }
 
-function tn_sprava_html_prihlaseni(string $zprava = ''): string
+/** $odkaz = adresa správy RSH pro společné přihlášení ('' = není), $heslo = zobrazit i vlastní jméno a heslo. */
+function tn_sprava_html_prihlaseni(string $zprava = '', string $odkaz = '', bool $heslo = true): string
 {
-    return tn_sprava_stranka('Přihlášení', '<form method="post" action="?a=prihlasit">'
+    $obsah = $odkaz === '' ? '' : '<p><a class="tlacitko" href="' . tn_e($odkaz) . '">Přihlásit přes realitnisuperhrdina.cz</a></p>';
+    if (!$heslo) {
+        return tn_sprava_stranka('Přihlášení', $obsah, null, '', $zprava);
+    }
+    return tn_sprava_stranka('Přihlášení', $obsah . '<form method="post" action="?a=prihlasit">'
         . '<p><label>Jméno<br><input name="jmeno" autocomplete="username" autocapitalize="none" required></label></p>'
         . '<p><label>Heslo<br><input name="heslo" type="password" autocomplete="current-password" required></label></p>'
         . '<p><button type="submit">Přihlásit</button></p></form>', null, '', $zprava);
