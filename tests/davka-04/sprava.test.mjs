@@ -45,7 +45,7 @@ describe.skipIf(!phpAvailable)('sprava.php – chování', () => {
       ${out(`[str_contains($spatne[2], 'Přihlášení se nepovedlo.'), count($spatne[1]), str_contains($cizi[2], 'nepřišel ze správy'), count($cizi[1]), $ok[0], $ok[1], $prihlas('heslo-robert-1', ${T + 5}), $prihlas('heslo-robert-1', ${T + 901}) !== '']`)}`);
     expect(r.slice(0, 5)).toEqual([true, 1, true, 1, 303]);
     expect(r[5][0]).toBe('Location: ?a=seznam');
-    expect(r[5][1]).toMatch(/^Set-Cookie: tn_sprava=[0-9a-f]{64}; Path=\/w\/sprava\/; HttpOnly; Secure; SameSite=Strict$/);
+    expect(r[5][1]).toMatch(/^Set-Cookie: tn_sprava=[0-9a-f]{64}; HttpOnly; Secure; SameSite=Strict$/);
     expect(r.slice(6)).toEqual(['', true]);
   });
 

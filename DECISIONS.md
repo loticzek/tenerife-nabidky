@@ -172,6 +172,14 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Dávky
 
+**Dávka 6 (2026-12-15, připravena Claudem, oprava po nasazení dávky 5):** po přechodu ze správy RSH se na stagingu ukázalo přihlášení místo poptávek
+(nález PO 23:45). Příčina: FORPSI vrací v `SCRIPT_NAME` složku navíc (`/staging/tenerife-nabidky/…`), kterou prohlížeč v adrese nevidí. Cookie správy
+proto měla špatnou `Path` a prohlížeč ji neposílal zpět; stejná chyba rozbila adresu náhledové fotky (`og:image`) a odkaz na nabídku v e-mailu s poptávkou.
+**Pravidlo:** cestu webu nikdy nebrat ze `SCRIPT_NAME`; cookie bez `Path`, adresy z `REQUEST_URI`. 4 úkoly T06-01 až T06-04 (přesný kód; T06-01 → 02,
+ostatní nezávislé), testy `tests/davka-06/`, upraveny dva testy dávky 4. Chyba zopakována místně s podvrženým `SCRIPT_NAME`, po opravě přechod z RSH
+i z Tenerife funguje ve Firefoxu i Chromiu. Redcheck 4/4 červených, kód ze zadání 4/4 zelených, 277 testů, `astro check` 0 chyb. `deploy.py` nově kontroluje
+i náhledovou fotku. RSH se nemění, ikonu Propojit není třeba pouštět znovu. Po sloučení nasadit staging.
+
 **Dávka 5 (2026-12-15, připravena Claudem; PO může doplnit další body):** společné přihlášení s RSH a Robertova fotka s telefonem. 6 úkolů
 T05-01 až T05-06, přesný kód od Clauda (bezpečnost, HTML hlídané testem). Řetěz T05-01 → 02 → 03 → 04; T05-05 a T05-06 nezávislé.
 Protějšek v RSH: dávka 20, S20-01 → 02 → 03 → 04. **Jak to funguje:** správa RSH vystaví přihlášenému vstupenku (jméno, čas, cílová adresa,
@@ -180,6 +188,8 @@ nahrává ho na oba ikona `_nasazeni\Propojit-spravy.cmd`. Relace v Tenerife je 
 hesla v RSH ji neukončí dřív. Redcheck 6/6 a 4/4 červených, kód ze zadání 6/6 a 4/4 zelených; po sloučení 273 testů (RSH 603, 4 přeskočené), `astro check`
 0 chyb, smoke 6/6. Celá cesta vyzkoušena v prohlížeči na dvou doménách přes HTTPS (z menu RSH, z Tenerife přihlášený i nepřihlášený, podruhé
 použitá vstupenka odmítnuta) a ikona proti místnímu FTP. Pořadí: sloučit T05 i S20 → nasadit staging Tenerife a ostrý web RSH → ikona.
+Výsledek běhu: 6/6 hotovo, zelená, B2 sloučeno (50251c2), staging nasazen 23:35 OK. Pre-review 1 nález u T05-06 (chybějící `}` u `.rd-makler-foto`) je informační.
+Přechod z RSH na stagingu nefungoval, opravuje dávka 6.
 
 **Dávka 4 (2026-12-15, připravena Claudem):** web bez CanarexReal, fotky přes náš server, REMAX West výchozí s věrnou
 kopií detailu, správa poptávek, „Nabídka nenalezena“ na IIS. 24 úkolů T04-01 až T04-24, všechny s přesným kódem od Clauda (bezpečnost,

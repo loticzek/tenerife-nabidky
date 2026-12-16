@@ -26,7 +26,8 @@ nikdo ručně neaktualizuje: nové a prodané nabídky se projeví do týdne bez
 | Nasazovací sada: staging FORPSI `staging.martinkosar.cz/tenerife-nabidky/` (web.config, CSP pro fotky Canarex a mapu) | 3 | připraveno |
 | Po výběru varianty: odstranit přepínač a nevybranou variantu (u REMAX West i věrná kopie detailu) | po výběru Robertem | čeká |
 | Správa poptávek `/sprava/` (převzato z RSH) | 4 | hotovo |
-| Společné přihlášení do správy s RSH, fotka a telefon Roberta v detailu | 5 | připraveno |
+| Společné přihlášení do správy s RSH, fotka a telefon Roberta v detailu | 5 | hotovo, přechod z RSH opravuje dávka 6 |
+| Oprava přechodu ze správy RSH, náhledové fotky při sdílení a odkazu v e-mailu na FORPSI | 6 | připraveno |
 | Bez zmínek o CanarexReal, fotky přes náš server (`foto.php` s mezipamětí), REMAX West výchozí + věrná kopie detailu | 4 | hotovo |
 | Ostrý web na Active24 na doméně od Roberta, sitemap nabídek | 4+ | čeká na doménu |
 

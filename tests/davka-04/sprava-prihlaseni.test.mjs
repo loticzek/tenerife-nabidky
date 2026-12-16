@@ -47,8 +47,8 @@ describe.skipIf(!phpAvailable)('sprava-prihlaseni.php – chování', () => {
       tn_sprava_relace_zrus_ostatni($dir, 'robert', $a);
       $zije = array_map(fn ($t) => tn_sprava_relace($dir, $t, ${T + 1}) !== null, [$a, $b, $m]);
       tn_sprava_relace_zrus($dir, $a); $rel = ['kdo' => 'x', 'csrf' => 'abc'];
-      ${out(`[$zije, tn_sprava_relace($dir, $a, ${T + 1}), [tn_sprava_csrf_ok($rel, 'abc'), tn_sprava_csrf_ok($rel, 'abd'), tn_sprava_csrf_ok($rel, ''), tn_sprava_csrf_ok($rel, null)], tn_sprava_cookie('T', '/w/sprava/'), tn_sprava_cookie('', '/w/sprava/')]`)}`);
-    expect(r).toEqual([[true, false, true], null, [true, false, false, false], 'Set-Cookie: tn_sprava=T; Path=/w/sprava/; HttpOnly; Secure; SameSite=Strict', 'Set-Cookie: tn_sprava=; Path=/w/sprava/; HttpOnly; Secure; SameSite=Strict; Max-Age=0']);
+      ${out(`[$zije, tn_sprava_relace($dir, $a, ${T + 1}), [tn_sprava_csrf_ok($rel, 'abc'), tn_sprava_csrf_ok($rel, 'abd'), tn_sprava_csrf_ok($rel, ''), tn_sprava_csrf_ok($rel, null)], tn_sprava_cookie('T'), tn_sprava_cookie('')]`)}`);
+    expect(r).toEqual([[true, false, true], null, [true, false, false, false], 'Set-Cookie: tn_sprava=T; HttpOnly; Secure; SameSite=Strict', 'Set-Cookie: tn_sprava=; HttpOnly; Secure; SameSite=Strict; Max-Age=0']);
   });
 
   it('změna hesla: pravidla, uložení jen jako hash, přednost jen u známých jmen, poškozený soubor se nepoužije', () => {
