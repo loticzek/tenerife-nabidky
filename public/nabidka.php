@@ -33,7 +33,12 @@ $popis = implode(' · ', array_filter([tn_cena($detail['cena']), tn_misto_text($
 // Náhled při sdílení potřebuje celou adresu fotky (foto.php na tomto webu).
 $host = is_string($_SERVER['HTTP_HOST'] ?? null) ? $_SERVER['HTTP_HOST'] : '';
 $https = !in_array($_SERVER['HTTPS'] ?? '', ['', 'off'], true);
-$slozka = rtrim(str_replace('\\', '/', dirname((string) ($_SERVER['SCRIPT_NAME'] ?? '/'))), '/');
+// Cesta z adresy, kterou otevřel prohlížeč: do SCRIPT_NAME přidává FORPSI složku navíc (/staging/…).
+$cesta = (string) parse_url((string) ($_SERVER['REQUEST_URI'] ?? ''), PHP_URL_PATH);
+if (preg_match('#^(?:/[A-Za-z0-9_.-]+)*/nabidka\.php$#', $cesta) !== 1) {
+    $cesta = (string) ($_SERVER['SCRIPT_NAME'] ?? '/');
+}
+$slozka = rtrim(str_replace('\\', '/', dirname($cesta)), '/');
 $obrazek = $detail['foto'] !== '' && preg_match('/^[A-Za-z0-9.-]+(?::\d{1,5})?$/', $host) === 1
     ? ($https ? 'https' : 'http') . '://' . $host . $slozka . '/' . $detail['foto']
     : '';
