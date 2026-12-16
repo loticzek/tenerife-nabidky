@@ -80,7 +80,7 @@ describe.skipIf(!phpAvailable)('stránky přes PHP', () => {
     const { status, html } = await stranka(base, '/nabidka.php?id=260244&varianta=claude');
     expect(status).toBe(200);
     expect(html).toContain('<title>Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago | Nemovitosti na Tenerife</title>');
-    expect(html).toContain(`<meta property="og:image" content="${base}/foto.php?id=260244&amp;f=aa11906c-ae81-4984-9910-66c5a8a68f46.jpg"`);
+    expect(html).toContain(`<meta property="og:image" content="${base}/foto.php?id=260244&amp;f=aa11906c-ae81-4984-9910-66c5a8a68f46.jpg&amp;v=detail"`);
     expect(html).toMatch(/<meta name="description" content="265 000 € · Apartmán · Puerto de Santiago · 76 m²/);
     expect(html).toContain('<h1>Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago</h1>');
     expect(html).toContain('<strong>Club La Mar</strong>');

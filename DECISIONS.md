@@ -4,6 +4,11 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Rozhodnutí PO
 
+**2026-12-16 14:29** (PO, snímek z remax-west.cz)
+- Makléř a formulář v detailu REMAX West mají vypadat stejně jako na remax-west.cz, i s fotkou (černá košile). Z předlohy se přebírá i e-mail
+  **robert.benoni@re-max.cz** (dřív west@re-max.cz), předvyplněný povinný „Dotaz“, odkaz „Detail makléře“ a „Beru na vědomí zpracování osobních údajů“.
+- Čeká na Roberta: jestli a kam dát hypoteční kalkulačku, jestli má být telefon povinný (předloha ho má nepovinný). Ostatní otázky teď nejsou aktuální.
+
 **2026-12-15 22:35 a 22:39** (odpovědi PO na otázky k dávce 4)
 - Robert bude mít **jedno přihlášení pro správu RSH i Tenerife**: přihlašuje se ve správě realitnisuperhrdina.cz a odtud jedním klikem
   přejde do správy poptávek. Návrh Clauda schválen (vstupenka s podpisem, dvě oddělené správy); úkoly i pro RSH se připravují výjimečně
@@ -172,6 +177,18 @@ Rozhodnutí produktu a souhrny dávek (nejnovější nahoře). Zapisuje Claude.
 
 ## Dávky
 
+**Dávka 7 (2026-12-16, připravena Claudem):** zmenšené fotky a formulář podle remax-west.cz. 14 úkolů T07-01 až T07-14, přesný kód od Clauda.
+Závislosti: T07-01 → 02 → 03; T07-01 → 04, 05, 06, 10; T07-01 → 07 → 08; T07-11 → 12, 13; nezávislé 09 a 14. Testy `tests/davka-07/`, upraveno 5 starších testů a `smoke.toml`.
+- **Fotky:** `foto.php?…&v=karta|detail|velka` (šířka nejvýš 720, 1400, 2000), JPEG 78 %, uloženo vedle původní v mezipaměti, otočení podle EXIF (na stagingu jsou
+  i fotky otočené o 180° a soubory až 6 MB). Bez GD nebo při nedostatku paměti jde původní fotka; `deploy.py` to po nasazení ohlásí. GD na hostingu zatím neověřeno.
+- **Makléř a formulář:** `lib/render-remax-makler.php`, rozměry z jejich `detail.min.css`, porovnáno se snímkem PO. Varianta Claude má formulář beze změny.
+- **Odeslání** (`src/scripts/formular.js`, obě varianty): na pozadí, při chybě zůstane vyplněné (dřív se údaje ztratily), tlačítko nejde zmáčknout dvakrát.
+  Nic se neukládá v prohlížeči, bez JavaScriptu funguje jako dřív.
+- **Dočasně:** fotka `data/brand/robert-benoni-makler.webp` je výřez ze snímku PO (150 × 150, na mobilu méně ostrá), nahradit originálem; „Detail makléře“ vede
+  na seznam makléřů, protože adresu Robertova profilu neznáme (`TN_MAKLER_PROFIL`).
+Redcheck 14/14 červených, kód ze zadání 14/14 zelených, 297 testů (i bez GD), `astro check` 0 chyb, staging build a verify OK, smoke 6/6. V Chromiu vyzkoušena
+chyba, oprava, uložení poptávky a odeslání bez JavaScriptu.
+
 **Dávka 6 (2026-12-15, připravena Claudem, oprava po nasazení dávky 5):** po přechodu ze správy RSH se na stagingu ukázalo přihlášení místo poptávek
 (nález PO 23:45). Příčina: FORPSI vrací v `SCRIPT_NAME` složku navíc (`/staging/tenerife-nabidky/…`), kterou prohlížeč v adrese nevidí. Cookie správy
 proto měla špatnou `Path` a prohlížeč ji neposílal zpět; stejná chyba rozbila adresu náhledové fotky (`og:image`) a odkaz na nabídku v e-mailu s poptávkou.
@@ -179,6 +196,9 @@ proto měla špatnou `Path` a prohlížeč ji neposílal zpět; stejná chyba ro
 ostatní nezávislé), testy `tests/davka-06/`, upraveny dva testy dávky 4. Chyba zopakována místně s podvrženým `SCRIPT_NAME`, po opravě přechod z RSH
 i z Tenerife funguje ve Firefoxu i Chromiu. Redcheck 4/4 červených, kód ze zadání 4/4 zelených, 277 testů, `astro check` 0 chyb. `deploy.py` nově kontroluje
 i náhledovou fotku. RSH se nemění, ikonu Propojit není třeba pouštět znovu. Po sloučení nasadit staging.
+Výsledek běhu 2026-12-16 10:36: 4/4 hotovo napoprvé, zelená, pre-review bez nálezů, B2 sloučeno (ebb7b0f), staging nasazen 10:38 OK. PO vyzkoušel přechod
+ze správy RSH: funguje (seznam zatím prázdný). Náhledová fotka na stagingu ověřena (200). Podklady a návrh dávky 7 (náhledy fotek, rozsah neschválen):
+`_podklady/davka-07/podklady.md`.
 
 **Dávka 5 (2026-12-15, připravena Claudem; PO může doplnit další body):** společné přihlášení s RSH a Robertova fotka s telefonem. 6 úkolů
 T05-01 až T05-06, přesný kód od Clauda (bezpečnost, HTML hlídané testem). Řetěz T05-01 → 02 → 03 → 04; T05-05 a T05-06 nezávislé.

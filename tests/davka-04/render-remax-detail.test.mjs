@@ -36,7 +36,7 @@ describe('render-remax-detail.php – zdroj', () => {
 describe.skipIf(!phpAvailable)('render-remax-detail.php – HTML', () => {
   it('pořadí jako remax-west.cz: titulek s adresou a cenou, fotky, popis, parametry, makléř, formulář, informace, mapa', () => {
     const h = html();
-    const casti = ['<h1>Apartmán s terasou</h1>', '<p class="rd-adresa">Costa del Silencio, Arona <a class="rd-odkaz" href="#mapa">mapa', `<p class="rd-cena">265${NB}000${NB}€</p>`, '<div class="rd-fotky rd-fotky--3" id="fotky" data-galerie>', '<section class="rd-popis"><h2>Apartmán s terasou</h2><p>Krásný byt.</p></section>', '<dt>Číslo nabídky</dt><dd>260244</dd>', 'Kontaktujte makléře nemovitosti', 'Robert Benoni', '<h2 id="zajem-nadpis">Potřebujete poradit / máte zájem o prohlídku?</h2>', '<input type="hidden" name="t" value="1800000000">', '<h2>Podrobné informace</h2>', '<section class="rd-mapa" id="mapa"'];
+    const casti = ['<h1>Apartmán s terasou</h1>', '<p class="rd-adresa">Costa del Silencio, Arona <a class="rd-odkaz" href="#mapa">mapa', `<p class="rd-cena">265${NB}000${NB}€</p>`, '<div class="rd-fotky rd-fotky--3" id="fotky" data-galerie>', '<section class="rd-popis"><h2>Apartmán s terasou</h2><p>Krásný byt.</p></section>', '<dt>Číslo nabídky</dt><dd>260244</dd>', 'Kontaktujte makléře nemovitosti', 'Robert Benoni', '<h2 id="zajem-nadpis">Potřebujete poradit/máte zájem o prohlídku?</h2>', '<input type="hidden" name="t" value="1800000000">', '<h2>Podrobné informace</h2>', '<section class="rd-mapa" id="mapa"'];
     const pozice = casti.map((c) => h.indexOf(c));
     expect(pozice.every((i) => i >= 0), JSON.stringify(pozice)).toBe(true);
     expect(pozice).toEqual([...pozice].sort((a, b) => a - b));
@@ -48,7 +48,7 @@ describe.skipIf(!phpAvailable)('render-remax-detail.php – HTML', () => {
   it('všechny fotky jako odkazy a tlačítko s počtem; jedna fotka bez tlačítka, žádná bez galerie', () => {
     const h = html();
     expect(h.match(/<a class="rd-foto"/g)).toHaveLength(5);
-    expect(h).toContain('<a class="rd-foto" href="foto.php?id=260244&amp;f=f0.jpg"><img src="foto.php?id=260244&amp;f=f0.jpg" alt="Apartmán s terasou"');
+    expect(h).toContain('<a class="rd-foto" href="foto.php?id=260244&amp;f=f0.jpg&amp;v=velka"><img src="foto.php?id=260244&amp;f=f0.jpg&amp;v=detail" alt="Apartmán s terasou"');
     expect(h).toContain('href="#fotky" data-galerie-vse>Zobrazit fotografie (5)</a>');
     const jedna = html({ fotky: [foto(0)] });
     expect(jedna).toContain('rd-fotky--1');

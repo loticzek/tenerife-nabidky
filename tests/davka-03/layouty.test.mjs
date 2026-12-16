@@ -9,7 +9,7 @@ for (const soubor of ['src/layouts/BaseLayout.astro', 'src/layouts/RemaxLayout.a
       expect(src).toContain("import '../styles/mapa.css';");
       expect(src).toContain("import '../styles/poptavka.css';");
       // Skript v hlavičce (ne před </body>: gemma v dávce 3 nedokázala opsat řádek </body>); Astro ho stejně vloží jako modul.
-      expect(src).toMatch(/<script>\s*import '\.\.\/scripts\/mapa\.js';\s*(?:import '\.\.\/scripts\/galerie\.js';\s*)?<\/script>/);
+      expect(src).toMatch(/<script>\s*import '\.\.\/scripts\/mapa\.js';\s*(?:import '\.\.\/scripts\/(?:galerie|formular)\.js';\s*)*<\/script>/);
       expect(src.indexOf("import '../scripts/mapa.js';")).toBeLessThan(src.indexOf('</head>'));
       expect(src.indexOf("import '../styles/prepinac.css';")).toBeLessThan(src.indexOf("import '../styles/mapa.css';"));
     });

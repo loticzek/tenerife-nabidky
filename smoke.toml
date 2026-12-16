@@ -38,8 +38,8 @@ expect_after = ["input[name='lokalita[]'][value='Adeje']:checked", ".rw-zrusit",
 # 4) Dávka 4: detail REMAX West (výchozí, kopie detailu remax-west.cz); klik na „Zobrazit fotografie“ otevře prohlížení fotek.
 [[page]]
 path = "/nabidka.php?id=260244"
-expect = ["nav.prepinac", "body.rw", "header.rw-hlavicka", ".rw-drobecky", "h1", ".rd-fotky .rd-foto img", ".rd-popis p", ".rd-makler-foto", ".rd-mapa .mapa", "form.poptavka button[type=submit]", "footer.rw-paticka"]
-text = ["Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago", "Číslo nabídky", "Kontaktujte makléře nemovitosti", "+420 777 990 303", "Podrobné informace"]
+expect = ["nav.prepinac", "body.rw", "header.rw-hlavicka", ".rw-drobecky", "h1", ".rd-fotky .rd-foto img", ".rd-popis p", ".rd-makler-foto", ".rd-makler-profil a", ".rd-mapa .mapa", ".rd-foto img[src*='v=detail']", "form.poptavka textarea[required]", "form.poptavka button[type=submit]", "footer.rw-paticka"]
+text = ["Prodej prostorného apartmánu s terasou a bazénem v srdci Puerto de Santiago", "Číslo nabídky", "Kontaktujte makléře nemovitosti", "+420 777 990 303", "robert.benoni@re-max.cz", "Beru na vědomí", "Podrobné informace"]
 click = ["[data-galerie-vse]", ".prohlizec-dalsi"]
 expect_after = ["dialog.prohlizec[open] img[src*='foto.php']"]
 text_after = ["2 / 21"]

@@ -13,7 +13,7 @@ describe('varianta.php výchozí', () => {
 describe('remax-detail.css', () => {
   it('rozložení jako remax-west.cz, mobil, všechny fotky bez JavaScriptu, prohlížení fotek', () => {
     const css = readSource('src/styles/remax-detail.css');
-    for (const sel of ['.rw-detail {', '.rd-titulek h1 {', '.rd-fotky {', '.rd-foto img {', '.rd-fotky-vse {', '.rd-hlavni {', '.rd-popis {', '.rd-parametry {', '.rd-radek {', '.rd-vpravo {', '.rd .detail-zajem {', '.rd-informace {', '.rd-mapa-plocha {', '.rd-nenalezeno {', '.prohlizec {', '.prohlizec img {']) {
+    for (const sel of ['.rw-detail {', '.rd-titulek h1 {', '.rd-fotky {', '.rd-foto img {', '.rd-fotky-vse {', '.rd-hlavni {', '.rd-popis {', '.rd-parametry {', '.rd-radek {', '.rd-vpravo {', '.rd-zajem h2 {', '.rd-informace {', '.rd-mapa-plocha {', '.rd-nenalezeno {', '.prohlizec {', '.prohlizec img {']) {
       expect(css).toContain(sel);
     }
     expect(css).toMatch(/\.rd-fotky \{[^}]*grid-template-columns: 2fr 1fr;[^}]*grid-template-rows: 280px 280px;/);
