@@ -4,6 +4,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/canarex-data.php';
+require_once __DIR__ . '/foto-velikost.php';
 require_once __DIR__ . '/nabidky-model.php';
 
 const TN_FOTO_TYPY = [IMAGETYPE_JPEG => 'image/jpeg', IMAGETYPE_PNG => 'image/png', IMAGETYPE_WEBP => 'image/webp'];
@@ -63,12 +64,25 @@ function tn_foto_stahni(string $url): string|false
 
 /**
  * Fotka k odeslání: ['cesta' => soubor v mezipaměti, 'typ' => MIME typ], nebo null (neznámá fotka, nebo se ji teď
- * nepodařilo stáhnout). Ukládá se jen skutečný obrázek JPEG, PNG nebo WebP.
+ * nepodařilo stáhnout). Ukládá se jen skutečný obrázek JPEG, PNG nebo WebP. S $velikost (klíč TN_FOTO_VELIKOSTI) vrátí
+ * zmenšenou fotku uloženou vedle původní; když zmenšit nejde, původní.
  *
  * @return array{cesta: string, typ: string}|null
  */
-function tn_foto_nacti(int $id, string $soubor, int $ted): ?array
+function tn_foto_nacti(int $id, string $soubor, int $ted, string $velikost = ''): ?array
 {
+    if ($velikost !== '') {
+        $puvodni = isset(TN_FOTO_VELIKOSTI[$velikost]) ? tn_foto_nacti($id, $soubor, $ted) : null;
+        if ($puvodni === null) {
+            return null;
+        }
+        $mensi = $puvodni['cesta'] . '.' . $velikost . '.jpg';
+        if (!is_file($mensi) && !tn_foto_zmensi($puvodni['cesta'], $mensi, TN_FOTO_VELIKOSTI[$velikost])) {
+            return $puvodni;
+        }
+        $typ = TN_FOTO_TYPY[(int) (@getimagesize($mensi)[2] ?? 0)] ?? '';
+        return $typ === '' ? $puvodni : ['cesta' => $mensi, 'typ' => $typ];
+    }
     if ($id <= 0 || preg_match(TN_FOTO_SOUBOR, $soubor) !== 1) {
         return null;
     }
