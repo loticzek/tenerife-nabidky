@@ -109,10 +109,13 @@ function tn_sprava_csrf_ok(array $relace, mixed $token): bool
     return is_string($token) && $token !== '' && hash_equals($relace['csrf'], $token);
 }
 
-/** Hlavička Set-Cookie pro relaci; prázdný token cookie smaže. */
-function tn_sprava_cookie(string $token, string $cesta): string
+/**
+ * Hlavička Set-Cookie pro relaci; prázdný token cookie smaže. Bez Path: prohlížeč použije složku správy z adresy, kterou
+ * sám otevřel. Cesta podle SCRIPT_NAME nejde, FORPSI do ní přidává složku navíc (/staging/…) a cookie by se neposílala.
+ */
+function tn_sprava_cookie(string $token): string
 {
-    return 'Set-Cookie: tn_sprava=' . $token . '; Path=' . $cesta . '; HttpOnly; Secure; SameSite=Strict'
+    return 'Set-Cookie: tn_sprava=' . $token . '; HttpOnly; Secure; SameSite=Strict'
         . ($token === '' ? '; Max-Age=0' : '');
 }
 
