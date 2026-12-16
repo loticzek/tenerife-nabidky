@@ -28,3 +28,17 @@ if (preg_match('#^(?:/[A-Za-z0-9_.-]+)*/poptavka\.php$#', $cesta) !== 1) {
 }
 $slozka = rtrim(str_replace('\\', '/', dirname($cesta)), '/');
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 10:34:27
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T06-04
+- základ: main
+- commit: 72430cfcd29389f7d97256cc8f62b777b288477c
+- změněné soubory: public/poptavka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

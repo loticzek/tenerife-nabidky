@@ -73,3 +73,17 @@ tímto:
 ```php
             return $presmeruj('seznam', tn_sprava_cookie(''));
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 10:33:30
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T06-02
+- základ: task/T06-01
+- commit: 601fff2530381a5fd7b57fd74a5f4e9463de5943
+- změněné soubory: public/lib/sprava.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

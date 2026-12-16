@@ -32,3 +32,17 @@ function tn_sprava_cookie(string $token): string
 {
     return 'Set-Cookie: tn_sprava=' . $token . '; HttpOnly; Secure; SameSite=Strict'
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 10:32:55
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.3
+- větev: task/T06-01
+- základ: main
+- commit: bf378530ddc0858c9ce447bb2bbacbc0a032e2ad
+- změněné soubory: public/lib/sprava-prihlaseni.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

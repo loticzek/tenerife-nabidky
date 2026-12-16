@@ -28,3 +28,17 @@ if (preg_match('#^(?:/[A-Za-z0-9_.-]+)*/nabidka\.php$#', $cesta) !== 1) {
 }
 $slozka = rtrim(str_replace('\\', '/', dirname($cesta)), '/');
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 10:34:02
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.5
+- větev: task/T06-03
+- základ: main
+- commit: 2bfb91865b5daf7e06ed7daa5d74e0f82fad5209
+- změněné soubory: public/nabidka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)
