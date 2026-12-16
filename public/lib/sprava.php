@@ -9,7 +9,7 @@ require_once __DIR__ . '/sprava-propojeni.php';
 require_once __DIR__ . '/sprava-vzhled.php';
 
 /**
- * @param array<string, mixed> $server údaje požadavku (REQUEST_METHOD, HTTP_HOST, HTTP_ORIGIN, HTTP_REFERER, REMOTE_ADDR, SCRIPT_NAME)
+ * @param array<string, mixed> $server údaje požadavku (REQUEST_METHOD, HTTP_HOST, HTTP_ORIGIN, HTTP_REFERER, REMOTE_ADDR)
  * @param array<string, mixed> $get parametry adresy (a = akce, id, ulozeno, smazano, zmeneno, vstupenka)
  * @param array<string, mixed> $post pole formuláře
  * @param array<string, mixed> $cookies cookies požadavku (tn_sprava)
@@ -36,7 +36,6 @@ function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookie
     $akce = $text($get, 'a') !== '' ? $text($get, 'a') : 'seznam';
     $id = preg_match('/^[1-9]\d{0,9}$/', $text($get, 'id')) === 1 ? (int) $get['id'] : 0;
     $prihlaseni = fn (string $zprava = ''): string => tn_sprava_html_prihlaseni($zprava, $propojeni === null ? '' : $propojeni['odkud'] . '?a=tenerife', $hesla !== []);
-    $cesta = rtrim(str_replace('\\', '/', dirname($text($server, 'SCRIPT_NAME'))), '/') . '/';
 
     if ($odeslano && !tn_ochrana_puvod($text($server, 'HTTP_ORIGIN'), $text($server, 'HTTP_REFERER'), $host)) {
         return $stranka($prihlaseni('Požadavek nepřišel ze správy. Načti stránku znovu.'));
@@ -52,7 +51,7 @@ function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookie
             if ($kdo === null) {
                 return $stranka($prihlaseni('Přihlášení z realitnisuperhrdina.cz už neplatí. Zkus to znovu.'));
             }
-            $cookie = tn_sprava_cookie(tn_sprava_relace_zaloz($dir, $kdo, $ted), $cesta);
+            $cookie = tn_sprava_cookie(tn_sprava_relace_zaloz($dir, $kdo, $ted));
             return [200, ['Content-Type: text/html; charset=utf-8', $cookie], tn_propojeni_mezistranka('?a=seznam')];
         }
 
@@ -65,7 +64,7 @@ function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookie
             if ($kdo === null) {
                 return $stranka($prihlaseni('Přihlášení se nepovedlo.'));
             }
-            return $presmeruj('seznam', tn_sprava_cookie(tn_sprava_relace_zaloz($dir, $kdo, $ted), $cesta));
+            return $presmeruj('seznam', tn_sprava_cookie(tn_sprava_relace_zaloz($dir, $kdo, $ted)));
         }
 
         $token = $text($cookies, 'tn_sprava');
@@ -82,7 +81,7 @@ function tn_sprava_zpracuj(array $server, array $get, array $post, array $cookie
 
         if ($akce === 'odhlasit' && $odeslano) {
             tn_sprava_relace_zrus($dir, $token);
-            return $presmeruj('seznam', tn_sprava_cookie('', $cesta));
+            return $presmeruj('seznam', tn_sprava_cookie(''));
         }
 
         if ($akce === 'heslo' && !array_key_exists($kdo, $hesla)) {
