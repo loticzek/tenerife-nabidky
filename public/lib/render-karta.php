@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/format.php';
+require_once __DIR__ . '/foto-velikost.php';
 
 const TN_STITKY = ['rezervovano' => 'Rezervováno', 'prodano' => 'Prodáno'];
 
@@ -14,7 +15,7 @@ function tn_karta(array $n): string
     $html .= '<a class="karta-odkaz" href="' . tn_e($odkaz) . '">';
     $html .= '<div class="karta-foto">';
     if ($n['foto'] !== '') {
-        $html .= '<img src="' . tn_e($n['foto']) . '" alt="" width="640" height="427" loading="lazy" decoding="async">';
+        $html .= '<img src="' . tn_e(tn_foto_velikost($n['foto'], 'karta')) . '" alt="" width="640" height="427" loading="lazy" decoding="async">';
     }
     if (isset(TN_STITKY[$n['stav']])) {
         $html .= '<span class="karta-stitek">' . TN_STITKY[$n['stav']] . '</span>';
