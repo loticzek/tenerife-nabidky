@@ -53,6 +53,10 @@ for (const soubor of ['dist/index.php', 'dist/nabidka.php', 'dist/lib/canarex-da
 for (const soubor of ['dist/foto.php', 'dist/lib/foto.php', 'dist/lib/bez-partnera.php', 'dist/lib/render-remax-detail.php', 'dist/lib/sprava.php', 'dist/sprava/index.php']) {
   await access(soubor);
 }
+// Dávka 7: zmenšené fotky a formulář makléře podle remax-west.cz.
+for (const soubor of ['dist/lib/foto-velikost.php', 'dist/lib/render-remax-makler.php']) {
+  await access(soubor);
+}
 const chyba404 = await readFile('dist/404.html', 'utf8');
 for (const [nazev, html] of [['vypis', vypis], ['detail', detail], ['vypis-remax', vypisRemax], ['detail-remax', detailRemax], ['ochrana-osobnich-udaju', ochrana], ['404', chyba404]]) {
   if (/canarex/i.test(html)) {
