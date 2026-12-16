@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/lib/canarex-data.php';
+require_once __DIR__ . '/lib/foto-velikost.php';
 require_once __DIR__ . '/lib/nabidky-model.php';
 require_once __DIR__ . '/lib/render-detail.php';
 require_once __DIR__ . '/lib/render-poptavka.php';
@@ -40,7 +41,7 @@ if (preg_match('#^(?:/[A-Za-z0-9_.-]+)*/nabidka\.php$#', $cesta) !== 1) {
 }
 $slozka = rtrim(str_replace('\\', '/', dirname($cesta)), '/');
 $obrazek = $detail['foto'] !== '' && preg_match('/^[A-Za-z0-9.-]+(?::\d{1,5})?$/', $host) === 1
-    ? ($https ? 'https' : 'http') . '://' . $host . $slozka . '/' . $detail['foto']
+    ? ($https ? 'https' : 'http') . '://' . $host . $slozka . '/' . tn_foto_velikost($detail['foto'], 'detail')
     : '';
 $vysledek = tn_poptavka_vysledek($_GET['poptavka'] ?? null);
 $html = $remax ? tn_remax_detail_html($detail, time(), $vysledek) : tn_detail_html($detail, time(), $vysledek);
