@@ -41,7 +41,12 @@ $titulek = function (int $id): ?string {
 
 $https = !in_array($_SERVER['HTTPS'] ?? '', ['', 'off'], true);
 $host = is_string($_SERVER['HTTP_HOST'] ?? null) ? $_SERVER['HTTP_HOST'] : 'localhost';
-$slozka = rtrim(str_replace('\\', '/', dirname((string) ($_SERVER['SCRIPT_NAME'] ?? '/'))), '/');
+// Cesta z adresy, kterou otevřel prohlížeč: do SCRIPT_NAME přidává FORPSI složku navíc (/staging/…).
+$cesta = (string) parse_url((string) ($_SERVER['REQUEST_URI'] ?? ''), PHP_URL_PATH);
+if (preg_match('#^(?:/[A-Za-z0-9_.-]+)*/poptavka\.php$#', $cesta) !== 1) {
+    $cesta = (string) ($_SERVER['SCRIPT_NAME'] ?? '/');
+}
+$slozka = rtrim(str_replace('\\', '/', dirname($cesta)), '/');
 $zaklad = is_string($config['web_url'] ?? null) ? $config['web_url'] : ($https ? 'https' : 'http') . '://' . $host . $slozka . '/';
 
 $vysledek = tn_poptavka_zpracuj($_SERVER, $_POST, $config, time(), $titulek, $zaklad);
