@@ -550,3 +550,17 @@ Přepiš celý soubor `src/styles/remax-detail.css` přesně tímto obsahem. Nic
   }
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-18 16:07:33
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 2.1
+- větev: task/T07-09
+- základ: main
+- commit: c8dc79027a3b347db9c840ee906718226cc9dda7
+- změněné soubory: src/styles/remax-detail.css
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)
