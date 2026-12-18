@@ -5,12 +5,11 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/format.php';
+require_once __DIR__ . '/foto-velikost.php';
 require_once __DIR__ . '/prosemirror.php';
 require_once __DIR__ . '/render-mapa.php';
-require_once __DIR__ . '/render-poptavka.php';
 require_once __DIR__ . '/render-remax-karta.php';
-
-const TN_MAKLER_TELEFON = '+420 777 990 303';
+require_once __DIR__ . '/render-remax-makler.php';
 
 /** $d = tn_detail(); $ted = čas zobrazení formuláře; $poptavka = výsledek odeslání z adresy (tn_poptavka_vysledek). */
 function tn_remax_detail_html(array $d, int $ted, string $poptavka = ''): string
@@ -44,13 +43,7 @@ function tn_remax_detail_html(array $d, int $ted, string $poptavka = ''): string
         'Obec' => $d['obec'],
     ]) . '</dl></div>';
 
-    $html .= '<div class="rd-vpravo"><section class="rd-makler"><h2>Kontaktujte makléře nemovitosti</h2>'
-        . '<div class="rd-makler-foto" role="img" aria-label="Robert Benoni"></div>'
-        . '<p class="rd-makler-jmeno">Robert Benoni</p>'
-        . '<p><a href="tel:' . str_replace(' ', '', TN_MAKLER_TELEFON) . '">' . TN_MAKLER_TELEFON . '</a></p>'
-        . '<p><a href="mailto:' . TN_KONTAKT_EMAIL . '">' . TN_KONTAKT_EMAIL . '</a></p></section>'
-        . tn_poptavka_html($id, $ted, $poptavka, 'Potřebujete poradit / máte zájem o prohlídku?') . '</div>';
-    $html .= '</div></div>';
+    $html .= tn_remax_makler_html($id, $ted, $poptavka) . '</div></div>';
 
     $radky = [
         'Kategorie' => $d['typ'],
@@ -102,7 +95,7 @@ function tn_remax_galerie_html(array $fotky, string $titulek): string
     $html = '<div class="rd-fotky rd-fotky--' . min(3, $celkem) . '" id="fotky" data-galerie>';
     foreach ($fotky as $i => $foto) {
         $alt = $i === 0 ? $titulek : 'Fotka ' . ($i + 1) . ' z ' . $celkem;
-        $html .= '<a class="rd-foto" href="' . tn_e($foto) . '"><img src="' . tn_e($foto) . '" alt="' . tn_e($alt) . '" width="1200" height="800"'
+        $html .= '<a class="rd-foto" href="' . tn_e(tn_foto_velikost($foto, 'velka')) . '"><img src="' . tn_e(tn_foto_velikost($foto, $i === 0 ? 'detail' : 'karta')) . '" alt="' . tn_e($alt) . '" width="1200" height="800"'
             . ($i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') . ' decoding="async"></a>';
     }
     if ($celkem > 1) {
