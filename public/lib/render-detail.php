@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/format.php';
+require_once __DIR__ . '/foto-velikost.php';
 require_once __DIR__ . '/prosemirror.php';
 require_once __DIR__ . '/render-poptavka.php';
 require_once __DIR__ . '/render-mapa.php';
@@ -61,8 +62,8 @@ function tn_galerie_html(array $fotky, string $titulek): string
     }
     $foto = function (int $i) use ($fotky, $titulek): string {
         $alt = $i === 0 ? $titulek : 'Fotka ' . ($i + 1) . ' z ' . count($fotky);
-        return '<a class="galerie-foto' . ($i === 0 ? ' galerie-foto--hlavni' : '') . '" href="' . tn_e($fotky[$i]) . '">'
-            . '<img src="' . tn_e($fotky[$i]) . '" alt="' . tn_e($alt) . '" width="1200" height="800"'
+        return '<a class="galerie-foto' . ($i === 0 ? ' galerie-foto--hlavni' : '') . '" href="' . tn_e(tn_foto_velikost($fotky[$i], 'velka')) . '">'
+            . '<img src="' . tn_e(tn_foto_velikost($fotky[$i], $i === 0 ? 'detail' : 'karta')) . '" alt="' . tn_e($alt) . '" width="1200" height="800"'
             . ($i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') . ' decoding="async"></a>';
     };
     $html = '<div class="galerie">';
