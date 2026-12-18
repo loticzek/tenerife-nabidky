@@ -64,3 +64,17 @@ function tn_foto_nacti(int $id, string $soubor, int $ted, string $velikost = '')
         return $typ === '' ? $puvodni : ['cesta' => $mensi, 'typ' => $typ];
     }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 14:55:35
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.8
+- větev: task/T07-02
+- základ: task/T07-01
+- commit: fa340d1befcd69cce12f31fc318a55b08b71d7d8
+- změněné soubory: public/lib/foto.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

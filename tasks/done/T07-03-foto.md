@@ -52,3 +52,17 @@ tímto:
 ```php
 $etag = '"' . $id . '-' . $soubor . ($velikost !== '' ? '-' . $velikost : '') . '"';
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 14:56:01
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T07-03
+- základ: task/T07-02
+- commit: 97ce9a0cfea11d1074deb6b1ec939773770cf6d8
+- změněné soubory: public/foto.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

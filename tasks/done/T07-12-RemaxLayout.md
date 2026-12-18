@@ -25,3 +25,17 @@ tímto:
       import '../scripts/galerie.js';
       import '../scripts/formular.js';
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 15:06:15
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T07-12
+- základ: task/T07-11
+- commit: 4b593067698ba40084e6e9b4b9722c91fd936196
+- změněné soubory: src/layouts/RemaxLayout.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

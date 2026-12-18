@@ -37,3 +37,17 @@ tímto:
 ```php
         $html .= '<img src="' . tn_e(tn_foto_velikost($n['foto'], 'karta')) . '" alt="" width="415" height="405" loading="lazy" decoding="async">';
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 14:56:52
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T07-05
+- základ: task/T07-01
+- commit: 27f073552e832cc93ce4b408de548bfd09b4b3ee
+- změněné soubory: public/lib/render-remax-karta.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

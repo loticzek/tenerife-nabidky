@@ -65,3 +65,17 @@ function tn_remax_formular_html(int $id, int $ted): string
         . '<p class="rd-odeslat"><button class="rw-tlacitko" type="submit">Odeslat</button></p></form>';
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 14:57:54
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T07-07
+- základ: task/T07-01
+- commit: 14dd9464e65b64b9d44b290f7ac3b98c282a2535
+- změněné soubory: public/lib/render-remax-makler.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

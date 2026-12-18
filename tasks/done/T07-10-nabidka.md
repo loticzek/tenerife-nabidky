@@ -37,3 +37,17 @@ tímto:
 ```php
     ? ($https ? 'https' : 'http') . '://' . $host . $slozka . '/' . tn_foto_velikost($detail['foto'], 'detail')
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 15:05:26
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T07-10
+- základ: task/T07-01
+- commit: 69892e8c5003b13106073e01cb96fe11e94da0c0
+- změněné soubory: public/nabidka.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

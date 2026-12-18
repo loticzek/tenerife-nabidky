@@ -66,3 +66,17 @@ function pripravFormular(formular) {
 
 document.querySelectorAll('form.poptavka').forEach(pripravFormular);
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 15:05:50
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T07-11
+- základ: main
+- commit: c934ae1f3717f38154515a676df45440084fa2e9
+- změněné soubory: src/scripts/formular.js
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

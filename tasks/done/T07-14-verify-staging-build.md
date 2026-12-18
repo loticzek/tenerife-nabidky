@@ -31,3 +31,17 @@ for (const soubor of ['dist/lib/foto-velikost.php', 'dist/lib/render-remax-makle
   await access(soubor);
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 15:07:01
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T07-14
+- základ: main
+- commit: 7e25a8739f9f6d62bb2721cedeb003d071d372b7
+- změněné soubory: scripts/verify-staging-build.mjs
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

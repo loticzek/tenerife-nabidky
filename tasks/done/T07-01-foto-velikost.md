@@ -111,3 +111,17 @@ function tn_foto_zmensi(string $zdroj, string $cil, int $sirka): bool
     return true;
 }
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 14:54:48
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 1.4
+- větev: task/T07-01
+- základ: main
+- commit: addf4ab4e007b067be56056ab1cb905308838e78
+- změněné soubory: public/lib/foto-velikost.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

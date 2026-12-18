@@ -25,3 +25,17 @@ tímto:
       import '../scripts/mapa.js';
       import '../scripts/formular.js';
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 15:06:37
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.4
+- větev: task/T07-13
+- základ: task/T07-11
+- commit: acf804b8208ccacae59867237ffe33423e3ad50e
+- změněné soubory: src/layouts/BaseLayout.astro
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)

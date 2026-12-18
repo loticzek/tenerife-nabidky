@@ -188,6 +188,8 @@ Závislosti: T07-01 → 02 → 03; T07-01 → 04, 05, 06, 10; T07-01 → 07 → 
   na seznam makléřů, protože adresu Robertova profilu neznáme (`TN_MAKLER_PROFIL`).
 Redcheck 14/14 červených, kód ze zadání 14/14 zelených, 297 testů (i bez GD), `astro check` 0 chyb, staging build a verify OK, smoke 6/6. V Chromiu vyzkoušena
 chyba, oprava, uložení poptávky a odeslání bez JavaScriptu.
+Běh 2026-12-16 15:05: 13/14 hotovo; T07-09 selhal (gemma v diffu se 7 změnami vynechala závorku), proto nezelená a B2 nesloučilo. Zadání T07-09
+přepsáno na celý soubor (`whole`) a vráceno k opakování; ostatních 13 větví čeká, po zeleném T07-09 se sloučí všechny.
 
 **Dávka 6 (2026-12-15, připravena Claudem, oprava po nasazení dávky 5):** po přechodu ze správy RSH se na stagingu ukázalo přihlášení místo poptávek
 (nález PO 23:45). Příčina: FORPSI vrací v `SCRIPT_NAME` složku navíc (`/staging/tenerife-nabidky/…`), kterou prohlížeč v adrese nevidí. Cookie správy

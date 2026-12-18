@@ -63,3 +63,17 @@ tímto:
 ```php
         $html .= '<a class="rd-foto" href="' . tn_e(tn_foto_velikost($foto, 'velka')) . '"><img src="' . tn_e(tn_foto_velikost($foto, $i === 0 ? 'detail' : 'karta')) . '" alt="' . tn_e($alt) . '" width="1200" height="800"'
 ```
+
+## Výsledek runneru
+
+- čas: 2026-12-16 14:58:44
+- stav: done
+- důvod: akceptační test prošel
+- pokusy: 1
+- minuty: 0.6
+- větev: task/T07-08
+- základ: task/T07-07
+- commit: d4450888e993d4f4eabf2cd124a268165ee0ba38
+- změněné soubory: public/lib/render-remax-detail.php
+- model: gemma4:12b
+- zasah_cloveka: (vyplní člověk: ne | po_oprave | prepsano_claudem)
