@@ -54,3 +54,8 @@ BEZ NÁLEZŇ
 
 </details>
 
+## Běh 2026-12-16 15:07:47 — nezelená
+
+- nehotové úkoly (1): T07-09
+- celé testy po zkušebním sloučení neprošly
+
