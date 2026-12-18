@@ -4,6 +4,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/format.php';
+require_once __DIR__ . '/foto-velikost.php';
 
 const TN_REMAX_STAVY = ['na-prodej' => 'Prodej', 'rezervovano' => 'Rezervováno', 'prodano' => 'Prodáno'];
 const TN_REMAX_PIN = '<svg class="rw-pin" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">'
@@ -23,7 +24,7 @@ function tn_remax_karta(array $n, string $kotva = ''): string
     // Fotka je druhý odkaz na tutéž nabídku: čtečky ho přeskočí, nadpis níž je hlavní odkaz.
     $html .= '<figure class="rw-karta-foto"><a href="' . $odkaz . '" tabindex="-1" aria-hidden="true">';
     if ($n['foto'] !== '') {
-        $html .= '<img src="' . tn_e($n['foto']) . '" alt="" width="415" height="405" loading="lazy" decoding="async">';
+        $html .= '<img src="' . tn_e(tn_foto_velikost($n['foto'], 'karta')) . '" alt="" width="415" height="405" loading="lazy" decoding="async">';
     }
     $html .= '</a></figure>';
     $html .= '<div class="rw-karta-text">';
